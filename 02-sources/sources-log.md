@@ -12,11 +12,12 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 
 ## Recommended starting points
 
-### Source #2 — Founders Fund, American Dynamism
+### Source #2 — Andreessen Horowitz (a16z), American Dynamism
 
 - **Type:** Investor thesis / portfolio framing.
-- **Link:** [Founders Fund — American Dynamism](https://foundersfund.com/american-dynamism/)
+- **Link:** [a16z — American Dynamism](https://a16z.com/american-dynamism/)
 - **Why it matters:** A useful articulation of the investor case for companies serving national interests and foundational industries. Read as an investor's thesis, not neutral proof of market size or returns.
+- **Attribution note:** “American Dynamism” is a16z's stated practice/thesis; the suggested Founders Fund attribution was not verified. Founders Fund's homepage is [foundersfund.com](https://foundersfund.com/).
 - **Next step:** Identify portfolio companies with actual production exposure and compare claims with customer and operating evidence.
 
 ### Source #3 — U.S. Department of Defense, National Defense Industrial Strategy
@@ -40,12 +41,12 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 - **Why it matters:** A continuing source for conversations on trade, industrial policy, supply chains, commodities, and manufacturing economics.
 - **Next step:** Search the episode archive for reshoring, chips, factory investment, industrial policy, and supply-chain concentration; log specific episode links and dates when selected.
 
-### Source #6 — NIST, Smart Manufacturing Systems
+### Source #6 — NIST, Manufacturing Extension Partnership
 
-- **Type:** U.S. standards and manufacturing-technology research.
-- **Link:** [NIST — Smart Manufacturing Systems](https://www.nist.gov/programs-projects/smart-manufacturing-systems)
-- **Why it matters:** Technical grounding on manufacturing data, interoperability, measurement, and the adoption barriers behind claims that AI or automation will lower factory costs.
-- **Next step:** Separate demonstrated productivity improvements from aspirational “lights-out factory” claims.
+- **Type:** U.S. manufacturing support program.
+- **Link:** [NIST — Manufacturing Extension Partnership](https://www.nist.gov/mep)
+- **Why it matters:** NIST's nationwide program supports small and medium-sized U.S. manufacturers through regional centers and practical manufacturing expertise.
+- **Next step:** Use its resources to understand operational improvement needs among smaller manufacturers; pair with technical research when evaluating specific automation claims.
 
 ## Source-handling checklist
 

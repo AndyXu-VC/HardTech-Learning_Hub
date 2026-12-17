@@ -104,8 +104,8 @@ The diligence test is whether incremental capital converts into durable, profita
 
 ## Selected references and caveats
 
-- [Founders Fund — American Dynamism](https://foundersfund.com/american-dynamism/): investor thesis; interpret as an interested party's framing.
+- [a16z — American Dynamism](https://a16z.com/american-dynamism/): investor thesis; interpret as an interested party's framing. This thesis is attributed to a16z, not Founders Fund.
 - [U.S. Department of Defense — National Defense Industrial Strategy announcement](https://www.defense.gov/News/Releases/Release/Article/3659324/department-of-defense-releases-first-ever-national-defense-industrial-strategy/): primary policy context; not proof of any company's awarded demand.
 - [Acquired — TSMC](https://www.acquired.fm/episodes/tsmc): long-form business history; useful for strategic context, not a substitute for operating data.
-- [NIST — Smart Manufacturing Systems](https://www.nist.gov/programs-projects/smart-manufacturing-systems): technical context for digital manufacturing and interoperability.
+- [NIST — Manufacturing Extension Partnership](https://www.nist.gov/mep): U.S. manufacturing support resource, particularly for smaller manufacturers.
 - See the [sources log](../02-sources/sources-log.md) for links and verification notes, including the unverified Amca and PitchBook claims.
