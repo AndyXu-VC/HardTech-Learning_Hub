@@ -1,0 +1,15 @@
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
+
+# Temporary and generated files
+*.tmp
+*.bak
+*.log
+
+# Local research downloads and credentials
+/02-sources/downloads/
+.env
+.env.*
+!.env.example
