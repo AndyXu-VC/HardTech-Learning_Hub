@@ -76,6 +76,34 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 - **Why it matters:** Primary policy context for faster fielding of attritable autonomous systems and the software layers required to control them.
 - **Verification status:** Policy framing; it does not guarantee any vendor a contract or repeat order.
 
+### Source #11 — Shield AI
+
+- **Type:** Company platform and product description.
+- **Link:** [Shield AI](https://shield.ai/)
+- **Why it matters:** Primary source for the company's positioning across autonomy, simulation, autonomous aircraft, and integrated mission systems.
+- **Verification status:** Company positioning only; validate field reliability, security accreditation, production scale, and customer repeat orders independently.
+
+### Source #12 — Skydio
+
+- **Type:** Company product and use-case description.
+- **Link:** [Skydio](https://www.skydio.com/)
+- **Why it matters:** Primary source for autonomous aerial robotics, obstacle avoidance, and national-security and commercial workflows.
+- **Verification status:** Company positioning only; validate deployment, performance, and recurring workflow adoption independently.
+
+### Source #13 — Saronic
+
+- **Type:** Company product description.
+- **Link:** [Saronic](https://saronic.com/)
+- **Why it matters:** Primary source for the company's autonomous surface-vessel positioning.
+- **Verification status:** Company positioning only; the page was not retrievable in this research pass, so confirm current product claims and deployment evidence before citing them.
+
+### Source #14 — Hadrian
+
+- **Type:** Company operating-model description.
+- **Link:** [Hadrian](https://hadrian.co/)
+- **Why it matters:** Primary source for Hadrian's factory-autonomy operating system, precision manufacturing, manufacturing-as-a-service, and factories-as-a-service model.
+- **Verification status:** Company positioning only; validate yield, utilization, automation coverage, repeat orders, and unit economics independently.
+
 ## Source-handling checklist
 
 - Prefer the original announcement, report, filings, government data, or named interview over reposts.

@@ -12,7 +12,7 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 
 **Working thesis:** Autonomous systems can create value only when sensing, compute, software, and physical actuation form a reliable loop. The moat may come from data, deployment experience, workflow integration, or the ability to operate in environments where human control is expensive or unsafe.
 
-**Proposed paper:** *Autonomy in the Physical World: Edge AI, Unmanned Vehicles, and Autonomous Factories*
+**Published paper:** [04 — Autonomy: Edge AI and Autonomous Factories](../03-explorations/04-autonomy-edge-ai-and-autonomous-factories.md)
 
 **Questions**
 
@@ -148,6 +148,7 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 - [x] Added the four-pillar research structure.
 - [x] Drafted the non-pure-play business-model paper.
 - [x] Drafted the defense-software exploration.
+- [x] Drafted the autonomy exploration.
 - [ ] Verify the Amca financing and PitchBook methodology.
 - [ ] Build the first cross-model unit-economics comparison.
 - [ ] Create a defense/aerospace supplier map.
