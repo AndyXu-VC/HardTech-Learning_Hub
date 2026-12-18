@@ -23,6 +23,7 @@ The deeper question is not whether “manufacturing is back.” It is which phys
 
 - [01 — Why Silicon Valley Fell Back in Love with Factories](./03-explorations/01-why-vc-fell-back-in-love-with-factories.md) — the orientation briefing and 2026 funding hook
 - [02 — Non-Pure-Play Business Models in Hard Tech](./03-explorations/02-non-pure-play-business-models.md) — why hybrid models may escape the ceilings of pure hardware or pure software
+- [03 — Defense Software: The New Operating System](./03-explorations/03-defense-software-the-new-os.md) — C2, digital twins, software-defined hardware, and the defense procurement shift
 
 ### Upcoming explorations
 

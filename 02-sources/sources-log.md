@@ -48,6 +48,34 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 - **Why it matters:** NIST's nationwide program supports small and medium-sized U.S. manufacturers through regional centers and practical manufacturing expertise.
 - **Next step:** Use its resources to understand operational improvement needs among smaller manufacturers; pair with technical research when evaluating specific automation claims.
 
+### Source #7 — Anduril, Lattice
+
+- **Type:** Company platform description.
+- **Link:** [Anduril — Lattice](https://www.anduril.com/lattice/)
+- **Why it matters:** Primary source for the company's framing of Lattice as an integrated mission system connecting sensors, autonomous systems, and operators.
+- **Verification status:** Company positioning only; deployed performance, contract value, and security accreditation require independent evidence.
+
+### Source #8 — Palantir, AIP and Gotham
+
+- **Type:** Company platform descriptions.
+- **Links:** [Palantir AIP](https://www.palantir.com/platforms/aip/) and [Palantir Gotham](https://www.palantir.com/platforms/gotham/)
+- **Why it matters:** Primary sources for private-network AI workflows and operational data integration.
+- **Verification status:** Company positioning only; validate deployment, workflow adoption, and customer outcomes independently.
+
+### Source #9 — Defense Innovation Unit
+
+- **Type:** Government innovation and commercial-engagement program.
+- **Link:** [Defense Innovation Unit](https://www.diu.mil/)
+- **Why it matters:** Primary source for DIU's mission, commercial engagement model, and prototype pathways.
+- **Next step:** Trace individual prototype awards to transition sponsors, appropriations, and repeat production contracts.
+
+### Source #10 — Department of Defense, Replicator
+
+- **Type:** Government initiative / primary policy source.
+- **Link:** [Replicator — fielding autonomous systems](https://www.defense.gov/News/News-Stories/Article/Article/3518060/replicator-dod-unveils-new-initiative-to-field-thousands-of-autonomous-systems/)
+- **Why it matters:** Primary policy context for faster fielding of attritable autonomous systems and the software layers required to control them.
+- **Verification status:** Policy framing; it does not guarantee any vendor a contract or repeat order.
+
 ## Source-handling checklist
 
 - Prefer the original announcement, report, filings, government data, or named interview over reposts.

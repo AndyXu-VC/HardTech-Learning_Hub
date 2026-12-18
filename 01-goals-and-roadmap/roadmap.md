@@ -58,7 +58,7 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 
 **Working thesis:** Defense software becomes more valuable when it integrates multiple tools, controls a mission workflow, or improves decisions across a system. Point solutions may struggle in legacy procurement, while command-and-control, simulation, and digital-twin platforms can become operating infrastructure.
 
-**Proposed paper:** *Defense Software: Command-and-Control, Simulation, Digital Twins, and Mission AI*
+**Published paper:** [03 — Defense Software: The New Operating System](../03-explorations/03-defense-software-the-new-os.md)
 
 **Questions**
 
@@ -147,8 +147,8 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 - [x] Drafted the orientation briefing.
 - [x] Added the four-pillar research structure.
 - [x] Drafted the non-pure-play business-model paper.
+- [x] Drafted the defense-software exploration.
 - [ ] Verify the Amca financing and PitchBook methodology.
 - [ ] Build the first cross-model unit-economics comparison.
 - [ ] Create a defense/aerospace supplier map.
 - [ ] Draft the autonomy exploration.
-- [ ] Draft the defense-software exploration.
