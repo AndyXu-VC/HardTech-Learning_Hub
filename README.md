@@ -25,6 +25,7 @@ The deeper question is not whether “manufacturing is back.” It is which phys
 - [02 — Non-Pure-Play Business Models in Hard Tech](./03-explorations/02-non-pure-play-business-models.md) — why hybrid models may escape the ceilings of pure hardware or pure software
 - [03 — Defense Software: The New Operating System](./03-explorations/03-defense-software-the-new-os.md) — C2, digital twins, software-defined hardware, and the defense procurement shift
 - [04 — Autonomy: Edge AI and Autonomous Factories](./03-explorations/04-autonomy-edge-ai-and-autonomous-factories.md) — attritable systems, GPS-denied edge AI, and autonomous manufacturing
+- [05 — Defense & Aerospace Supply Chains](./03-explorations/05-defense-and-aerospace-supply-chains.md) — primes, neo-primes, Tier-2/3 bottlenecks, reindustrialization, and a synthesis across Papers 1–5
 
 ### Upcoming explorations
 

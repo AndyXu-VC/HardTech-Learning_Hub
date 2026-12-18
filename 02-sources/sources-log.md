@@ -104,6 +104,27 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 - **Why it matters:** Primary source for Hadrian's factory-autonomy operating system, precision manufacturing, manufacturing-as-a-service, and factories-as-a-service model.
 - **Verification status:** Company positioning only; validate yield, utilization, automation coverage, repeat orders, and unit economics independently.
 
+### Source #15 — Legacy defense primes
+
+- **Type:** Company positioning / primary corporate sources.
+- **Links:** [Lockheed Martin](https://www.lockheedmartin.com/), [Northrop Grumman](https://www.northropgrumman.com/), and [RTX](https://www.rtx.com/)
+- **Why it matters:** Primary sources for legacy-prime program, integration, and industrial-base positioning.
+- **Verification status:** Corporate positioning only; validate contract awards, backlog, production, and supplier concentration independently.
+
+### Source #16 — Neo-primes and challengers
+
+- **Type:** Company positioning / primary corporate sources.
+- **Links:** [SpaceX](https://www.spacex.com/), [Anduril](https://www.anduril.com/), [Castelion](https://castelion.com/), and [Impulse Space](https://impulsespace.com/)
+- **Why it matters:** Primary sources for the new entrant model across launch, autonomous defense systems, hypersonics, and in-space logistics.
+- **Verification status:** Company positioning only; validate launch or flight performance, production scale, contract awards, and repeat demand independently.
+
+### Source #17 — Amca
+
+- **Type:** Company description.
+- **Link:** [Amca](https://www.amca.com/)
+- **Why it matters:** Primary source for Amca's public positioning as an engineering system for critical physical industries.
+- **Verification status:** The public homepage does not substantiate the supplied $960M Series C claim or detailed operating model. Obtain a dated financing announcement and independent operating evidence.
+
 ## Source-handling checklist
 
 - Prefer the original announcement, report, filings, government data, or named interview over reposts.

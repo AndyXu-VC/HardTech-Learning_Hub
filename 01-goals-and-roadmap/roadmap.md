@@ -103,12 +103,13 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 
 ## Cross-pillar exploration phases
 
-### 1. Orientation and source verification
+### 1. Orientation and source verification — Complete
 
 - Read [01 — Why VCs Fell Back in Love with Factories](../03-explorations/01-why-vc-fell-back-in-love-with-factories.md).
 - Read [02 — Non-Pure-Play Business Models in Hard Tech](../03-explorations/02-non-pure-play-business-models.md).
-- Verify the Amca financing headline and the reported PitchBook 2026 funding total.
-- Build a shared glossary: qualification, lead time, utilization, working capital, edge inference, digital twin, and mission system.
+- [x] Build the initial four-pillar structure and five-paper orientation set.
+- [ ] Verify the Amca financing headline and the reported PitchBook 2026 funding total.
+- [x] Build a shared glossary: qualification, lead time, utilization, working capital, edge inference, digital twin, and mission system.
 
 ### 2. Unit economics and operating models
 
@@ -149,7 +150,7 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 - [x] Drafted the non-pure-play business-model paper.
 - [x] Drafted the defense-software exploration.
 - [x] Drafted the autonomy exploration.
+- [x] Drafted the defense-and-aerospace supply-chain exploration and five-paper synthesis.
 - [ ] Verify the Amca financing and PitchBook methodology.
 - [ ] Build the first cross-model unit-economics comparison.
 - [ ] Create a defense/aerospace supplier map.
-- [ ] Draft the autonomy exploration.
