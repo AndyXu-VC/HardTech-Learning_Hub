@@ -139,6 +139,12 @@
     .controls { display: grid; gap: 23px; }
     .control label { display: flex; justify-content: space-between; gap: 12px; font-size: .86rem; }
     .control output { color: var(--cyan); font-weight: 800; }
+    .control-help {
+      color: var(--muted);
+      font-size: .76rem;
+      line-height: 1.45;
+      margin: 7px 0 0;
+    }
     input[type="range"] {
       width: 100%;
       accent-color: var(--cyan);
@@ -154,6 +160,35 @@
     .model-card strong { display: block; font-size: 1.15rem; }
     .model-card span { color: var(--muted); font-size: .72rem; }
     .sim-chart { height: 420px; }
+    .key-insight {
+      margin: 16px 0 0;
+      padding: 16px;
+      border: 1px solid rgba(34, 211, 238, .35);
+      border-radius: 12px;
+      background: rgba(34, 211, 238, .07);
+    }
+    .key-insight strong {
+      display: block;
+      color: var(--cyan);
+      margin-bottom: 5px;
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .key-insight p { margin: 0; font-size: .9rem; }
+    .model-guide {
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+    .model-guide h3 {
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+    .guide-item { margin: 10px 0 0; font-size: .76rem; color: var(--muted); }
+    .guide-item strong { color: var(--text); }
     footer { padding: 38px 0 64px; color: var(--muted); font-size: .84rem; }
     @media (max-width: 760px) {
       .nav-links { display: none; }
@@ -221,23 +256,37 @@
             <div class="control">
               <label for="capex">Initial factory CapEx <output id="capexOut">$100M</output></label>
               <input id="capex" type="range" min="10" max="500" value="100" step="5">
+              <p class="control-help">The upfront cash needed to buy the factory, machines, and equipment.</p>
             </div>
             <div class="control">
               <label for="margin">Hardware gross margin <output id="marginOut">35%</output></label>
               <input id="margin" type="range" min="10" max="70" value="35" step="1">
+              <p class="control-help">The share of hardware sales left after direct production costs such as labor and materials.</p>
             </div>
             <div class="control">
               <label for="attach">Software attach rate <output id="attachOut">25%</output></label>
               <input id="attach" type="range" min="0" max="80" value="25" step="1">
+              <p class="control-help">The share of factory customers that also buy recurring software or digital services.</p>
             </div>
             <div class="control">
               <label for="growth">Annual growth rate <output id="growthOut">18%</output></label>
               <input id="growth" type="range" min="5" max="50" value="18" step="1">
+              <p class="control-help">How quickly annual revenue is expected to grow each year.</p>
+            </div>
+            <div class="model-guide">
+              <h3>Quick guide</h3>
+              <p class="guide-item"><strong>CapEx</strong> — cash invested up front to build or buy production capacity.</p>
+              <p class="guide-item"><strong>Gross margin</strong> — the percentage of hardware revenue retained after direct production costs.</p>
+              <p class="guide-item"><strong>Valuation multiple</strong> — the number of times annual revenue used to estimate enterprise value.</p>
             </div>
           </div>
           <div class="panel">
             <div class="model-summary" id="modelSummary"></div>
             <div class="sim-chart"><canvas id="economicsChart" aria-label="Five-year revenue and valuation comparison"></canvas></div>
+            <div class="key-insight" id="keyInsight" aria-live="polite">
+              <strong>Key Insight</strong>
+              <p>Move a slider to see why the Software-Enabled Factory compares with the other models.</p>
+            </div>
             <p class="caveat">Illustrative model: revenue is scenario-generated from CapEx and growth assumptions. Enterprise value applies model-specific revenue multiples; hardware margin and software attach influence the hybrid model.</p>
           </div>
         </div>
@@ -453,11 +502,13 @@
 
       const datasets = [];
       const summary = [];
+      const modelValuations = {};
       Object.entries(models).forEach(([key, model]) => {
         const revenue = Array.from({ length: 5 }, (_, year) =>
           model.base * Math.pow(growth + model.attachBoost * .12, year)
         );
         const valuation = revenue.map(value => value * model.multiple);
+        modelValuations[key] = valuation[4];
         datasets.push({
           label: `${model.label} revenue`,
           data: revenue,
@@ -488,6 +539,20 @@
       economicsChart.data.datasets = datasets;
       economicsChart.update();
       document.getElementById('modelSummary').innerHTML = summary.join('');
+
+      const traditionalValue = modelValuations.traditional;
+      const hybridValue = modelValuations.hybrid;
+      const saasValue = modelValuations.saas;
+      const hybridPremium = ((hybridValue / traditionalValue) - 1) * 100;
+      const saasRatio = (hybridValue / saasValue) * 100;
+      const saasComparison = hybridValue >= saasValue
+        ? `It also exceeds Pure SaaS by $${(hybridValue - saasValue).toFixed(0)}M.`
+        : `It reaches ${saasRatio.toFixed(0)}% of Pure SaaS valuation, a $${(saasValue - hybridValue).toFixed(0)}M gap.`;
+
+      document.getElementById('keyInsight').innerHTML = `
+        <strong>Key Insight</strong>
+        <p>At ${values.margin}% hardware gross margin and ${values.attach}% software attach, the Software-Enabled Factory reaches a Year 5 valuation of $${hybridValue.toFixed(0)}M—${hybridPremium.toFixed(0)}% above the Traditional Shop. It beats the shop because software improves growth and supports a higher valuation multiple, while the factory still earns physical revenue. ${saasComparison}</p>
+      `;
     }
 
     controls.forEach(id => {
