@@ -2,6 +2,8 @@
 
 A source-led research hub for understanding why venture capital is returning to factories, industrial infrastructure, and the systems that power modern defense.
 
+**Live dashboard:** [Explore the four-pillar research dashboard](https://andyxu-vc.github.io/HardTech-Learning_Hub/#pillars)
+
 ## Visuals & Interactive Dashboard
 
 - [Hard Tech Market Map & Supply Chain Diagrams](./assets/hard-tech-market-map.md) — GitHub-native Mermaid maps for the 2026 market and the defense/aerospace bottleneck.
