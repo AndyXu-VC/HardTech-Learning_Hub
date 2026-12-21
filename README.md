@@ -60,3 +60,11 @@ The roadmap tracks the next papers and the questions they will answer:
 - Record publication dates, access dates, scope, taxonomy, and verification status.
 - Treat fundraising totals and market-size figures carefully.
 - Revisit early hypotheses when better evidence emerges.
+
+## About the Author
+
+**Andy Xu — Venture Capital Research Intern at Untapped Capital**
+
+Andy focuses on Hard Tech, industrial manufacturing, and non-pure-play business models at Untapped Capital. His prior experience includes Private Equity diligence at CYMBUL and M&A corporate development at GuardEx. He is a Class of 2027 student at The Loomis Chaffee School.
+
+[Connect on LinkedIn](https://linkedin.com)

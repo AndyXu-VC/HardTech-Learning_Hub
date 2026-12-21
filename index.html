@@ -455,10 +455,46 @@
     }
     .reader-content pre code { background: transparent; }
     .reader-error { color: #b91c1c; }
+    .author-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: end;
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(17, 29, 49, .96), rgba(13, 20, 36, .96));
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .22);
+    }
+    .author-card h2 { margin: 5px 0 12px; font-size: clamp(1.8rem, 4vw, 2.8rem); }
+    .author-card p { color: var(--muted); max-width: 760px; margin: 0; }
+    .author-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: flex-end; }
+    .author-button {
+      display: inline-block;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 14px;
+      color: var(--text);
+      background: rgba(255, 255, 255, .025);
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .author-button.primary {
+      border-color: var(--cyan);
+      background: var(--cyan);
+      color: #041116;
+    }
+    .author-button:hover { text-decoration: none; filter: brightness(1.08); }
+    .hero-byline {
+      color: var(--muted);
+      font-size: .82rem;
+      letter-spacing: .04em;
+      margin: 0 0 14px;
+    }
     footer { padding: 38px 0 64px; color: var(--muted); font-size: .84rem; }
     @media (max-width: 760px) {
       .nav-links { display: none; }
-      .metrics, .pillar-layout, .sim-layout, .paper-library, .company-grid { grid-template-columns: 1fr; }
+      .metrics, .pillar-layout, .sim-layout, .paper-library, .company-grid, .author-card { grid-template-columns: 1fr; }
       .section-head { align-items: start; flex-direction: column; }
       .model-summary { grid-template-columns: 1fr; }
       .hero { padding-top: 48px; }
@@ -468,6 +504,7 @@
       .reader-header { flex-wrap: wrap; }
       .reader-heading { flex-basis: 100%; }
       .reader-scroll { padding: 30px 22px 60px; }
+      .author-actions { justify-content: flex-start; }
     }
   </style>
 </head>
@@ -486,6 +523,7 @@
 
     <header class="hero">
       <div class="eyebrow">2026 industrial technology briefing</div>
+      <p class="hero-byline">By Andy Xu • Untapped Capital Research</p>
       <h1>Where physical bottlenecks become durable value.</h1>
       <p>A research dashboard connecting advanced manufacturing funding, defense supply chains, autonomy, and hybrid business models.</p>
       <div class="metrics">
@@ -584,6 +622,20 @@
         </div>
       </section>
     </main>
+
+    <section id="about-author" aria-labelledby="author-title">
+      <div class="author-card">
+        <div>
+          <div class="eyebrow">About the Author</div>
+          <h2 id="author-title">Andy Xu — Venture Capital Research Intern at Untapped Capital</h2>
+          <p>Andy focuses on Hard Tech, industrial manufacturing, and non-pure-play business models at Untapped Capital. His prior experience includes Private Equity diligence at CYMBUL and M&A corporate development at GuardEx. He is a Class of 2027 student at The Loomis Chaffee School.</p>
+        </div>
+        <div class="author-actions">
+          <a class="author-button primary" href="https://linkedin.com" target="_blank" rel="noopener">Connect on LinkedIn</a>
+          <a class="author-button" href="https://github.com/AndyXu-VC/HardTech-Learning_Hub" target="_blank" rel="noopener">View GitHub Repo</a>
+        </div>
+      </div>
+    </section>
 
     <footer>
       <div>Hard Tech Learning Hub · Source-led research · <a href="./README.md">Repository README</a></div>
