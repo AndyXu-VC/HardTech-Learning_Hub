@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive hard-tech research dashboard for industrial manufacturing, defense, autonomy, and supply chains.">
+  <title>Hard Tech Research Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #0d1424;
+      --panel-2: #111d31;
+      --text: #edf4ff;
+      --muted: #91a2bd;
+      --cyan: #22d3ee;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --purple: #a78bfa;
+      --border: rgba(148, 163, 184, .18);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(34, 211, 238, .10), transparent 30%),
+        radial-gradient(circle at 88% 18%, rgba(167, 139, 250, .10), transparent 26%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .shell { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; }
+    .nav-links { display: flex; gap: 18px; font-size: .9rem; }
+    .hero { padding: 74px 0 46px; }
+    .eyebrow {
+      color: var(--cyan);
+      font-size: .78rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      font-weight: 800;
+    }
+    h1 {
+      font-size: clamp(2.6rem, 7vw, 5.6rem);
+      line-height: .98;
+      max-width: 850px;
+      letter-spacing: -.055em;
+      margin: 16px 0 22px;
+    }
+    .hero p { color: var(--muted); max-width: 740px; font-size: 1.1rem; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin-top: 36px;
+    }
+    .metric, .panel {
+      background: linear-gradient(145deg, rgba(17, 29, 49, .96), rgba(13, 20, 36, .96));
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .22);
+    }
+    .metric { padding: 22px; }
+    .metric strong { display: block; font-size: 2.15rem; line-height: 1; margin-bottom: 8px; }
+    .metric span { color: var(--muted); font-size: .86rem; }
+    .metric:nth-child(1) strong { color: var(--cyan); }
+    .metric:nth-child(2) strong { color: var(--amber); }
+    .metric:nth-child(3) strong { color: var(--green); }
+    section { padding: 48px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
+    h2 { margin: 5px 0 0; font-size: clamp(1.8rem, 4vw, 3rem); letter-spacing: -.035em; }
+    .section-head p { max-width: 530px; color: var(--muted); margin: 0; }
+    .panel { padding: 26px; }
+    .chart-wrap { height: 390px; position: relative; }
+    .caveat {
+      color: var(--muted);
+      font-size: .78rem;
+      margin: 14px 0 0;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .pillar-layout { display: grid; grid-template-columns: 280px 1fr; gap: 16px; }
+    .pillar-tabs { display: grid; gap: 10px; }
+    .pillar-tab {
+      appearance: none;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      background: rgba(13, 20, 36, .72);
+      border-radius: 14px;
+      padding: 16px;
+      text-align: left;
+      cursor: pointer;
+      font: inherit;
+      transition: .2s ease;
+    }
+    .pillar-tab:hover { border-color: rgba(34, 211, 238, .45); color: var(--text); }
+    .pillar-tab.active {
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, .09);
+      color: var(--text);
+      box-shadow: inset 3px 0 var(--cyan);
+    }
+    .pillar-tab strong { display: block; margin-bottom: 4px; }
+    .pillar-tab span { font-size: .76rem; }
+    .pillar-detail { min-height: 330px; }
+    .pillar-detail h3 { font-size: 1.7rem; margin: 0 0 8px; }
+    .pillar-detail p { color: var(--muted); }
+    .tag-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+    .tag {
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, .035);
+      padding: 7px 11px;
+      border-radius: 999px;
+      font-size: .78rem;
+    }
+    .detail-link {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 10px 14px;
+      background: var(--cyan);
+      color: #041116;
+      border-radius: 10px;
+      font-weight: 800;
+    }
+    .detail-link:hover { text-decoration: none; filter: brightness(1.1); }
+    .sim-layout { display: grid; grid-template-columns: 330px 1fr; gap: 16px; }
+    .controls { display: grid; gap: 23px; }
+    .control label { display: flex; justify-content: space-between; gap: 12px; font-size: .86rem; }
+    .control output { color: var(--cyan); font-weight: 800; }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--cyan);
+      margin-top: 10px;
+    }
+    .model-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+    .model-card {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      background: rgba(255,255,255,.025);
+    }
+    .model-card strong { display: block; font-size: 1.15rem; }
+    .model-card span { color: var(--muted); font-size: .72rem; }
+    .sim-chart { height: 420px; }
+    footer { padding: 38px 0 64px; color: var(--muted); font-size: .84rem; }
+    @media (max-width: 760px) {
+      .nav-links { display: none; }
+      .metrics, .pillar-layout, .sim-layout { grid-template-columns: 1fr; }
+      .section-head { align-items: start; flex-direction: column; }
+      .model-summary { grid-template-columns: 1fr; }
+      .hero { padding-top: 48px; }
+      .chart-wrap, .sim-chart { height: 330px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <nav aria-label="Main navigation">
+      <div class="brand">Hard Tech / Research OS</div>
+      <div class="nav-links">
+        <a href="#funding">Funding</a>
+        <a href="#pillars">Pillars</a>
+        <a href="#simulator">Simulator</a>
+        <a href="./assets/hard-tech-market-map.md">Market maps</a>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="eyebrow">2026 industrial technology briefing</div>
+      <h1>Where physical bottlenecks become durable value.</h1>
+      <p>A research dashboard connecting advanced manufacturing funding, defense supply chains, autonomy, and hybrid business models.</p>
+      <div class="metrics">
+        <div class="metric"><strong>$155B</strong><span>2026 U.S. advanced manufacturing surge</span></div>
+        <div class="metric"><strong>2x</strong><span>Prior 10-year cumulative funding combined</span></div>
+        <div class="metric"><strong>$960M</strong><span>Amca Series C hook in the supply-chain thesis</span></div>
+      </div>
+    </header>
+
+    <main>
+      <section id="funding">
+        <div class="section-head">
+          <div><div class="eyebrow">Funding surge</div><h2>Capital is moving toward physical systems.</h2></div>
+          <p>Compare the reported 2026 surge with the prior decade. Category values are illustrative and designed for exploration, not investment conclusions.</p>
+        </div>
+        <div class="panel">
+          <div class="chart-wrap"><canvas id="fundingChart" aria-label="Funding comparison chart"></canvas></div>
+          <p class="caveat">Source caveat: the $155B and $75B figures are user-supplied research hooks and remain unverified. Category splits are illustrative, not PitchBook data.</p>
+        </div>
+      </section>
+
+      <section id="pillars">
+        <div class="section-head">
+          <div><div class="eyebrow">Four-pillar explorer</div><h2>Explore the operating thesis.</h2></div>
+          <p>Select a pillar to view its core thesis, representative companies, and direct path to the repository paper.</p>
+        </div>
+        <div class="pillar-layout">
+          <div class="pillar-tabs" id="pillarTabs" role="tablist" aria-label="Research pillars"></div>
+          <article class="panel pillar-detail" id="pillarDetail" role="tabpanel"></article>
+        </div>
+      </section>
+
+      <section id="simulator">
+        <div class="section-head">
+          <div><div class="eyebrow">Live unit economics</div><h2>Model the hybrid advantage.</h2></div>
+          <p>Adjust the assumptions to compare 5-year revenue and enterprise value. This is a scenario tool, not a forecast.</p>
+        </div>
+        <div class="sim-layout">
+          <div class="panel controls">
+            <div class="control">
+              <label for="capex">Initial factory CapEx <output id="capexOut">$100M</output></label>
+              <input id="capex" type="range" min="10" max="500" value="100" step="5">
+            </div>
+            <div class="control">
+              <label for="margin">Hardware gross margin <output id="marginOut">35%</output></label>
+              <input id="margin" type="range" min="10" max="70" value="35" step="1">
+            </div>
+            <div class="control">
+              <label for="attach">Software attach rate <output id="attachOut">25%</output></label>
+              <input id="attach" type="range" min="0" max="80" value="25" step="1">
+            </div>
+            <div class="control">
+              <label for="growth">Annual growth rate <output id="growthOut">18%</output></label>
+              <input id="growth" type="range" min="5" max="50" value="18" step="1">
+            </div>
+          </div>
+          <div class="panel">
+            <div class="model-summary" id="modelSummary"></div>
+            <div class="sim-chart"><canvas id="economicsChart" aria-label="Five-year revenue and valuation comparison"></canvas></div>
+            <p class="caveat">Illustrative model: revenue is scenario-generated from CapEx and growth assumptions. Enterprise value applies model-specific revenue multiples; hardware margin and software attach influence the hybrid model.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div>Hard Tech Learning Hub · Source-led research · <a href="./README.md">Repository README</a></div>
+    </footer>
+  </div>
+
+  <script>
+    const chartTheme = {
+      color: '#91a2bd',
+      gridColor: 'rgba(148, 163, 184, .12)',
+      font: { family: 'Inter, system-ui, sans-serif' }
+    };
+
+    Chart.defaults.color = chartTheme.color;
+    Chart.defaults.font.family = chartTheme.font.family;
+
+    const fundingChart = new Chart(document.getElementById('fundingChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Autonomy', 'Defense & Aerospace', 'Defense Software', 'Manufacturing'],
+        datasets: [
+          {
+            label: 'Prior 10 years',
+            data: [18, 25, 12, 20],
+            backgroundColor: 'rgba(145, 162, 189, .36)',
+            borderColor: '#91a2bd',
+            borderWidth: 1,
+            borderRadius: 8
+          },
+          {
+            label: '2026 surge',
+            data: [42, 48, 31, 34],
+            backgroundColor: 'rgba(34, 211, 238, .78)',
+            borderColor: '#22d3ee',
+            borderWidth: 1,
+            borderRadius: 8
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { labels: { usePointStyle: true } },
+          tooltip: { callbacks: { label: context => `${context.dataset.label}: $${context.raw}B` } }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: {
+            beginAtZero: true,
+            grid: { color: chartTheme.gridColor },
+            ticks: { callback: value => `$${value}B` }
+          }
+        }
+      }
+    });
+
+    const pillars = [
+      {
+        id: 'autonomy',
+        title: 'Autonomy',
+        subtitle: 'Sense, decide, act, learn',
+        thesis: 'Autonomy creates value when edge decisions work in degraded environments and the resulting data improves future missions or factory operations.',
+        companies: ['Skydio', 'Shield AI', 'Saronic', 'Hadrian'],
+        link: './03-explorations/04-autonomy-edge-ai-and-autonomous-factories.md',
+        linkText: 'Read the autonomy paper'
+      },
+      {
+        id: 'defense',
+        title: 'Defense & Aerospace',
+        subtitle: 'Qualify scarce physical capacity',
+        thesis: 'The deepest bottlenecks often sit in Tier-2 and Tier-3 precision parts, materials, and qualified production—not only at the final prime.',
+        companies: ['Amca', 'Castelion', 'Impulse Space', 'Anduril'],
+        link: './03-explorations/05-defense-and-aerospace-supply-chains.md',
+        linkText: 'Read the supply-chain paper'
+      },
+      {
+        id: 'software',
+        title: 'Defense Software',
+        subtitle: 'The mission operating system',
+        thesis: 'C2, simulation, digital twins, and software-defined hardware can compress decision and development cycles when they are embedded in real workflows.',
+        companies: ['Palantir', 'Anduril Lattice', 'Digital Twins', 'C2 Platforms'],
+        link: './03-explorations/03-defense-software-the-new-os.md',
+        linkText: 'Read the defense software paper'
+      },
+      {
+        id: 'hybrid',
+        title: 'Non-Pure-Play Models',
+        subtitle: 'Combine physical + recurring value',
+        thesis: 'Hardware, software, services, and customer relationships can form a hybrid model with higher switching costs and better utilization.',
+        companies: ['Amca', 'Hadrian', 'Anduril', 'Hardware-as-a-Service'],
+        link: './03-explorations/02-non-pure-play-business-models.md',
+        linkText: 'Read the hybrid-model paper'
+      }
+    ];
+
+    const tabs = document.getElementById('pillarTabs');
+    const detail = document.getElementById('pillarDetail');
+
+    function renderPillar(index) {
+      const pillar = pillars[index];
+      tabs.querySelectorAll('button').forEach((button, i) => {
+        button.classList.toggle('active', i === index);
+        button.setAttribute('aria-selected', i === index ? 'true' : 'false');
+      });
+      detail.innerHTML = `
+        <div class="eyebrow">${pillar.subtitle}</div>
+        <h3>${pillar.title}</h3>
+        <p>${pillar.thesis}</p>
+        <div class="tag-row">${pillar.companies.map(company => `<span class="tag">${company}</span>`).join('')}</div>
+        <a class="detail-link" href="${pillar.link}">${pillar.linkText} →</a>
+      `;
+    }
+
+    pillars.forEach((pillar, index) => {
+      const button = document.createElement('button');
+      button.className = 'pillar-tab';
+      button.type = 'button';
+      button.setAttribute('role', 'tab');
+      button.setAttribute('aria-selected', 'false');
+      button.innerHTML = `<strong>${pillar.title}</strong><span>${pillar.subtitle}</span>`;
+      button.addEventListener('click', () => renderPillar(index));
+      tabs.appendChild(button);
+    });
+    renderPillar(0);
+
+    const controls = ['capex', 'margin', 'attach', 'growth'];
+    const outputs = {
+      capex: document.getElementById('capexOut'),
+      margin: document.getElementById('marginOut'),
+      attach: document.getElementById('attachOut'),
+      growth: document.getElementById('growthOut')
+    };
+    const values = {};
+
+    const economicsChart = new Chart(document.getElementById('economicsChart'), {
+      type: 'bar',
+      data: {
+        labels: ['Year 1', 'Year 2', 'Year 3', 'Year 4', 'Year 5'],
+        datasets: []
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { labels: { usePointStyle: true } },
+          tooltip: {
+            callbacks: {
+              label: context => `${context.dataset.label}: $${context.raw.toFixed(1)}M`
+            }
+          }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          revenue: {
+            type: 'linear',
+            position: 'left',
+            beginAtZero: true,
+            grid: { color: chartTheme.gridColor },
+            title: { display: true, text: 'Revenue ($M)' }
+          },
+          valuation: {
+            type: 'linear',
+            position: 'right',
+            beginAtZero: true,
+            grid: { display: false },
+            title: { display: true, text: 'Enterprise value ($M)' }
+          }
+        }
+      }
+    });
+
+    function calculateEconomics() {
+      controls.forEach(id => {
+        values[id] = Number(document.getElementById(id).value);
+      });
+      outputs.capex.textContent = `$${values.capex}M`;
+      outputs.margin.textContent = `${values.margin}%`;
+      outputs.attach.textContent = `${values.attach}%`;
+      outputs.growth.textContent = `${values.growth}%`;
+
+      const growth = 1 + values.growth / 100;
+      const models = {
+        traditional: {
+          label: 'Traditional Machine Shop',
+          base: values.capex * .32,
+          multiple: 2.2,
+          color: '#91a2bd',
+          attachBoost: 0
+        },
+        hybrid: {
+          label: 'Software-Enabled Factory',
+          base: values.capex * (.35 + values.margin / 500),
+          multiple: 4.2 + values.attach / 35,
+          color: '#22d3ee',
+          attachBoost: values.attach / 100
+        },
+        saas: {
+          label: 'Pure SaaS',
+          base: values.capex * .22,
+          multiple: 8.0,
+          color: '#a78bfa',
+          attachBoost: .10
+        }
+      };
+
+      const datasets = [];
+      const summary = [];
+      Object.entries(models).forEach(([key, model]) => {
+        const revenue = Array.from({ length: 5 }, (_, year) =>
+          model.base * Math.pow(growth + model.attachBoost * .12, year)
+        );
+        const valuation = revenue.map(value => value * model.multiple);
+        datasets.push({
+          label: `${model.label} revenue`,
+          data: revenue,
+          backgroundColor: model.color,
+          borderRadius: 6,
+          yAxisID: 'revenue',
+          order: 2
+        });
+        datasets.push({
+          label: `${model.label} value`,
+          data: valuation,
+          type: 'line',
+          borderColor: model.color,
+          backgroundColor: model.color,
+          borderWidth: 2,
+          pointRadius: 3,
+          tension: .25,
+          yAxisID: 'valuation',
+          order: 1
+        });
+        summary.push(`
+          <div class="model-card">
+            <strong>$${valuation[4].toFixed(0)}M</strong>
+            <span>${model.label} · Year 5 value</span>
+          </div>
+        `);
+      });
+      economicsChart.data.datasets = datasets;
+      economicsChart.update();
+      document.getElementById('modelSummary').innerHTML = summary.join('');
+    }
+
+    controls.forEach(id => {
+      document.getElementById(id).addEventListener('input', calculateEconomics);
+    });
+    calculateEconomics();
+  </script>
+</body>
+</html>

@@ -2,6 +2,11 @@
 
 A source-led research hub for understanding why venture capital is returning to factories, industrial infrastructure, and the systems that power modern defense.
 
+## Visuals & Interactive Dashboard
+
+- [Hard Tech Market Map & Supply Chain Diagrams](./assets/hard-tech-market-map.md) — GitHub-native Mermaid maps for the 2026 market and the defense/aerospace bottleneck.
+- [Interactive Research Dashboard](./index.html) — a standalone dark-mode dashboard with funding charts, the four-pillar explorer, and a live unit-economics simulator.
+
 ## Core thesis
 
 The 2026 hard-tech and industrial-manufacturing boom is being driven by a convergence of geopolitical risk, defense and aerospace bottlenecks, reshoring, automation, and the strategic value of reliable physical production.
