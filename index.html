@@ -6,6 +6,7 @@
   <meta name="description" content="Interactive hard-tech research dashboard for industrial manufacturing, defense, autonomy, and supply chains.">
   <title>Hard Tech Research Dashboard</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
   <style>
     :root {
       --bg: #070b14;
@@ -127,16 +128,76 @@
     }
     .detail-link {
       display: inline-block;
+      appearance: none;
+      border: 0;
       margin-top: 14px;
       padding: 10px 14px;
       background: var(--cyan);
       color: #041116;
       border-radius: 10px;
       font-weight: 800;
+      cursor: pointer;
+      font: inherit;
     }
     .detail-link:hover { text-decoration: none; filter: brightness(1.1); }
+    .paper-library-title {
+      color: var(--muted);
+      font-size: .78rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin: 24px 0 10px;
+    }
+    .paper-library {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .paper-card {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(13, 20, 36, .72);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 14px;
+      text-align: left;
+      cursor: pointer;
+      font: inherit;
+      transition: .2s ease;
+    }
+    .paper-card:hover {
+      border-color: rgba(34, 211, 238, .45);
+      transform: translateY(-2px);
+    }
+    .paper-card strong { display: block; margin-bottom: 5px; }
+    .paper-card span { color: var(--muted); font-size: .74rem; }
     .sim-layout { display: grid; grid-template-columns: 330px 1fr; gap: 16px; }
     .controls { display: grid; gap: 23px; }
+    .preset-row {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .preset-button {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, .025);
+      color: var(--muted);
+      border-radius: 10px;
+      padding: 10px;
+      cursor: pointer;
+      font: inherit;
+      font-size: .74rem;
+      line-height: 1.35;
+      transition: .2s ease;
+    }
+    .preset-button:hover { color: var(--text); border-color: rgba(34, 211, 238, .45); }
+    .preset-button.active {
+      color: var(--text);
+      border-color: var(--cyan);
+      background: rgba(34, 211, 238, .09);
+    }
     .control label { display: flex; justify-content: space-between; gap: 12px; font-size: .86rem; }
     .control output { color: var(--cyan); font-weight: 800; }
     .control-help {
@@ -189,14 +250,127 @@
     }
     .guide-item { margin: 10px 0 0; font-size: .76rem; color: var(--muted); }
     .guide-item strong { color: var(--text); }
+    .reader-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: rgba(2, 6, 23, .82);
+      backdrop-filter: blur(10px);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .2s ease, visibility .2s ease;
+    }
+    .reader-backdrop.open { opacity: 1; visibility: visible; }
+    .reader-modal {
+      width: min(920px, 100%);
+      height: min(88vh, 900px);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      background: #f8fafc;
+      color: #172033;
+      border-radius: 18px;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, .48);
+      transform: translateY(12px);
+      transition: transform .2s ease;
+    }
+    .reader-backdrop.open .reader-modal { transform: translateY(0); }
+    .reader-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 20px;
+      border-bottom: 1px solid #d9e1ec;
+      background: #fff;
+    }
+    .reader-heading { flex: 1; min-width: 0; }
+    .reader-heading span {
+      display: block;
+      color: #64748b;
+      font-size: .72rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .reader-heading h2 {
+      margin: 2px 0 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      font-size: 1.1rem;
+      letter-spacing: normal;
+    }
+    .reader-raw {
+      color: #475569;
+      font-size: .78rem;
+      white-space: nowrap;
+    }
+    .reader-close {
+      appearance: none;
+      border: 0;
+      border-radius: 9px;
+      padding: 9px 12px;
+      background: #172033;
+      color: #fff;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 700;
+    }
+    .reader-scroll { overflow-y: auto; padding: 42px clamp(24px, 7vw, 78px) 72px; }
+    .reader-content { max-width: 760px; margin: 0 auto; font-size: 1.02rem; line-height: 1.72; }
+    .reader-content h1 { font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.12; letter-spacing: -.04em; }
+    .reader-content h2 { margin-top: 2.2em; font-size: 1.65rem; }
+    .reader-content h3 { margin-top: 1.8em; font-size: 1.25rem; }
+    .reader-content a { color: #0369a1; }
+    .reader-content table {
+      display: block;
+      width: 100%;
+      overflow-x: auto;
+      border-collapse: collapse;
+      margin: 1.5em 0;
+    }
+    .reader-content th, .reader-content td {
+      border: 1px solid #cbd5e1;
+      padding: 8px 10px;
+      text-align: left;
+    }
+    .reader-content th { background: #e2e8f0; }
+    .reader-content blockquote {
+      margin: 1.5em 0;
+      padding: 4px 18px;
+      border-left: 4px solid #22d3ee;
+      color: #475569;
+      background: #f1f5f9;
+    }
+    .reader-content code {
+      padding: 2px 5px;
+      border-radius: 4px;
+      background: #e2e8f0;
+    }
+    .reader-content pre {
+      overflow-x: auto;
+      padding: 16px;
+      border-radius: 10px;
+      background: #172033;
+      color: #e2e8f0;
+    }
+    .reader-content pre code { background: transparent; }
+    .reader-error { color: #b91c1c; }
     footer { padding: 38px 0 64px; color: var(--muted); font-size: .84rem; }
     @media (max-width: 760px) {
       .nav-links { display: none; }
-      .metrics, .pillar-layout, .sim-layout { grid-template-columns: 1fr; }
+      .metrics, .pillar-layout, .sim-layout, .paper-library { grid-template-columns: 1fr; }
       .section-head { align-items: start; flex-direction: column; }
       .model-summary { grid-template-columns: 1fr; }
       .hero { padding-top: 48px; }
       .chart-wrap, .sim-chart { height: 330px; }
+      .reader-backdrop { padding: 0; }
+      .reader-modal { width: 100%; height: 100vh; border-radius: 0; }
+      .reader-header { flex-wrap: wrap; }
+      .reader-heading { flex-basis: 100%; }
+      .reader-scroll { padding: 30px 22px 60px; }
     }
   </style>
 </head>
@@ -244,6 +418,8 @@
           <div class="pillar-tabs" id="pillarTabs" role="tablist" aria-label="Research pillars"></div>
           <article class="panel pillar-detail" id="pillarDetail" role="tabpanel"></article>
         </div>
+        <h3 class="paper-library-title">Read the five research papers</h3>
+        <div class="paper-library" id="paperLibrary" aria-label="Research papers"></div>
       </section>
 
       <section id="simulator">
@@ -253,9 +429,15 @@
         </div>
         <div class="sim-layout">
           <div class="panel controls">
+            <div class="preset-row" id="presetButtons" aria-label="Unit economics presets">
+              <button class="preset-button" type="button" data-preset="legacy" aria-pressed="false">Legacy Machine Shop</button>
+              <button class="preset-button" type="button" data-preset="amca" aria-pressed="false">Amca / Hadrian Automated Factory</button>
+              <button class="preset-button" type="button" data-preset="anduril" aria-pressed="false">Anduril Full-Stack Neo-Prime</button>
+              <button class="preset-button" type="button" data-preset="saas" aria-pressed="false">Pure-Play SaaS</button>
+            </div>
             <div class="control">
               <label for="capex">Initial factory CapEx <output id="capexOut">$100M</output></label>
-              <input id="capex" type="range" min="10" max="500" value="100" step="5">
+              <input id="capex" type="range" min="0" max="500" value="100" step="5">
               <p class="control-help">The upfront cash needed to buy the factory, machines, and equipment.</p>
             </div>
             <div class="control">
@@ -270,7 +452,7 @@
             </div>
             <div class="control">
               <label for="growth">Annual growth rate <output id="growthOut">18%</output></label>
-              <input id="growth" type="range" min="5" max="50" value="18" step="1">
+              <input id="growth" type="range" min="5" max="60" value="18" step="1">
               <p class="control-help">How quickly annual revenue is expected to grow each year.</p>
             </div>
             <div class="model-guide">
@@ -298,12 +480,126 @@
     </footer>
   </div>
 
+  <div class="reader-backdrop" id="paperReader" aria-hidden="true">
+    <section class="reader-modal" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+      <header class="reader-header">
+        <div class="reader-heading">
+          <span>Research paper</span>
+          <h2 id="readerTitle">Paper Reader</h2>
+        </div>
+        <a class="reader-raw" id="readerRaw" href="#" target="_blank" rel="noopener">View Raw on GitHub</a>
+        <button class="reader-close" id="closeReader" type="button">Close Reader</button>
+      </header>
+      <div class="reader-scroll">
+        <article class="reader-content" id="readerContent" aria-live="polite"></article>
+      </div>
+    </section>
+  </div>
+
   <script>
     const chartTheme = {
       color: '#91a2bd',
       gridColor: 'rgba(148, 163, 184, .12)',
       font: { family: 'Inter, system-ui, sans-serif' }
     };
+
+    const readerBackdrop = document.getElementById('paperReader');
+    const readerTitle = document.getElementById('readerTitle');
+    const readerRaw = document.getElementById('readerRaw');
+    const readerContent = document.getElementById('readerContent');
+    const closeReaderButton = document.getElementById('closeReader');
+    let lastReaderTrigger = null;
+
+    marked.setOptions({ gfm: true, breaks: false });
+
+    function closeReader() {
+      readerBackdrop.classList.remove('open');
+      readerBackdrop.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+      if (lastReaderTrigger) lastReaderTrigger.focus();
+    }
+
+    async function openReader(path, title, trigger) {
+      lastReaderTrigger = trigger || document.activeElement;
+      readerTitle.textContent = title;
+      readerRaw.href = `https://github.com/AndyXu-VC/HardTech-Learning_Hub/blob/master/${path.replace('./', '')}`;
+      readerContent.setAttribute('aria-busy', 'true');
+      readerContent.innerHTML = '<p>Loading the research paper…</p>';
+      readerBackdrop.classList.add('open');
+      readerBackdrop.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      closeReaderButton.focus();
+      readerContent.closest('.reader-scroll').scrollTop = 0;
+
+      try {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const markdown = await response.text();
+        readerContent.innerHTML = marked.parse(markdown);
+      } catch (error) {
+        readerContent.innerHTML = '<p class="reader-error">This paper could not be loaded inside the dashboard. Use “View Raw on GitHub” to read it.</p>';
+      } finally {
+        readerContent.setAttribute('aria-busy', 'false');
+      }
+    }
+
+    closeReaderButton.addEventListener('click', closeReader);
+    readerBackdrop.addEventListener('click', event => {
+      if (event.target === readerBackdrop) closeReader();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && readerBackdrop.classList.contains('open')) closeReader();
+    });
+    document.addEventListener('click', event => {
+      const launcher = event.target.closest('[data-paper]');
+      if (!launcher) return;
+      event.preventDefault();
+      openReader(launcher.dataset.paper, launcher.dataset.title, launcher);
+    });
+
+    const paperCards = [
+      {
+        number: '01',
+        title: 'Why VCs Fell Back in Love with Factories',
+        description: 'The orientation briefing and 2026 funding hook.',
+        path: './03-explorations/01-why-vc-fell-back-in-love-with-factories.md'
+      },
+      {
+        number: '02',
+        title: 'Non-Pure-Play Business Models',
+        description: 'Hybrid models, recurring value, and industrial roll-ups.',
+        path: './03-explorations/02-non-pure-play-business-models.md'
+      },
+      {
+        number: '03',
+        title: 'Defense Software',
+        description: 'C2, simulation, digital twins, and software-defined hardware.',
+        path: './03-explorations/03-defense-software-the-new-os.md'
+      },
+      {
+        number: '04',
+        title: 'Autonomy and Autonomous Factories',
+        description: 'Edge AI, attritable systems, and the factory loop.',
+        path: './03-explorations/04-autonomy-edge-ai-and-autonomous-factories.md'
+      },
+      {
+        number: '05',
+        title: 'Defense & Aerospace Supply Chains',
+        description: 'Primes, neo-primes, and Tier-2/3 bottlenecks.',
+        path: './03-explorations/05-defense-and-aerospace-supply-chains.md'
+      }
+    ];
+
+    const paperLibrary = document.getElementById('paperLibrary');
+    paperCards.forEach(paper => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'paper-card';
+      button.dataset.paper = paper.path;
+      button.dataset.title = paper.title;
+      button.innerHTML = `<strong>${paper.number} · ${paper.title}</strong><span>${paper.description}</span>`;
+      paperLibrary.appendChild(button);
+    });
 
     Chart.defaults.color = chartTheme.color;
     Chart.defaults.font.family = chartTheme.font.family;
@@ -403,7 +699,7 @@
         <h3>${pillar.title}</h3>
         <p>${pillar.thesis}</p>
         <div class="tag-row">${pillar.companies.map(company => `<span class="tag">${company}</span>`).join('')}</div>
-        <a class="detail-link" href="${pillar.link}">${pillar.linkText} →</a>
+        <button class="detail-link" type="button" data-paper="${pillar.link}" data-title="${pillar.title}">${pillar.linkText} →</button>
       `;
     }
 
@@ -427,6 +723,30 @@
       growth: document.getElementById('growthOut')
     };
     const values = {};
+    const presetValues = {
+      legacy: { capex: 25, margin: 25, attach: 0, growth: 12 },
+      amca: { capex: 30, margin: 48, attach: 30, growth: 45 },
+      anduril: { capex: 20, margin: 60, attach: 50, growth: 55 },
+      saas: { capex: 0, margin: 80, attach: 100, growth: 40 }
+    };
+    const presetButtons = document.getElementById('presetButtons');
+
+    function setActivePreset(key) {
+      presetButtons.querySelectorAll('[data-preset]').forEach(button => {
+        const active = button.dataset.preset === key;
+        button.classList.toggle('active', active);
+        button.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+    }
+
+    function applyPreset(key) {
+      const preset = presetValues[key];
+      controls.forEach(id => {
+        document.getElementById(id).value = preset[id];
+      });
+      setActivePreset(key);
+      calculateEconomics();
+    }
 
     const economicsChart = new Chart(document.getElementById('economicsChart'), {
       type: 'bar',
@@ -493,7 +813,7 @@
         },
         saas: {
           label: 'Pure SaaS',
-          base: values.capex * .22,
+          base: values.capex === 0 ? 22 : values.capex * .22,
           multiple: 8.0,
           color: '#a78bfa',
           attachBoost: .10
@@ -543,20 +863,33 @@
       const traditionalValue = modelValuations.traditional;
       const hybridValue = modelValuations.hybrid;
       const saasValue = modelValuations.saas;
-      const hybridPremium = ((hybridValue / traditionalValue) - 1) * 100;
-      const saasRatio = (hybridValue / saasValue) * 100;
-      const saasComparison = hybridValue >= saasValue
-        ? `It also exceeds Pure SaaS by $${(hybridValue - saasValue).toFixed(0)}M.`
-        : `It reaches ${saasRatio.toFixed(0)}% of Pure SaaS valuation, a $${(saasValue - hybridValue).toFixed(0)}M gap.`;
+      let insight;
+
+      if (traditionalValue === 0 || hybridValue === 0) {
+        insight = `At $0M factory CapEx, the factory models have no modeled production revenue. Pure SaaS reaches a Year 5 valuation of $${saasValue.toFixed(0)}M, showing the software-only path without factory assets.`;
+      } else {
+        const hybridPremium = ((hybridValue / traditionalValue) - 1) * 100;
+        const saasRatio = (hybridValue / saasValue) * 100;
+        const saasComparison = hybridValue >= saasValue
+          ? `It also exceeds Pure SaaS by $${(hybridValue - saasValue).toFixed(0)}M.`
+          : `It reaches ${saasRatio.toFixed(0)}% of Pure SaaS valuation, a $${(saasValue - hybridValue).toFixed(0)}M gap.`;
+        insight = `At ${values.margin}% hardware gross margin and ${values.attach}% software attach, the Software-Enabled Factory reaches a Year 5 valuation of $${hybridValue.toFixed(0)}M—${hybridPremium.toFixed(0)}% above the Traditional Shop. It beats the shop because software improves growth and supports a higher valuation multiple, while the factory still earns physical revenue. ${saasComparison}`;
+      }
 
       document.getElementById('keyInsight').innerHTML = `
         <strong>Key Insight</strong>
-        <p>At ${values.margin}% hardware gross margin and ${values.attach}% software attach, the Software-Enabled Factory reaches a Year 5 valuation of $${hybridValue.toFixed(0)}M—${hybridPremium.toFixed(0)}% above the Traditional Shop. It beats the shop because software improves growth and supports a higher valuation multiple, while the factory still earns physical revenue. ${saasComparison}</p>
+        <p>${insight}</p>
       `;
     }
 
     controls.forEach(id => {
-      document.getElementById(id).addEventListener('input', calculateEconomics);
+      document.getElementById(id).addEventListener('input', () => {
+        setActivePreset(null);
+        calculateEconomics();
+      });
+    });
+    presetButtons.querySelectorAll('[data-preset]').forEach(button => {
+      button.addEventListener('click', () => applyPreset(button.dataset.preset));
     });
     calculateEconomics();
   </script>
