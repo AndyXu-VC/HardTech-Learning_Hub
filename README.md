@@ -67,4 +67,4 @@ The roadmap tracks the next papers and the questions they will answer:
 
 Andy focuses on Hard Tech, industrial manufacturing, and non-pure-play business models at Untapped Capital. His prior experience includes Private Equity diligence at CYMBUL and M&A corporate development at GuardEx. He is a Class of 2027 student at The Loomis Chaffee School.
 
-[Connect on LinkedIn](https://linkedin.com)
+[Connect on LinkedIn](https://www.linkedin.com/in/andy-xu-profile/)
