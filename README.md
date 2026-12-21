@@ -2,7 +2,7 @@
 
 A source-led research hub for understanding why venture capital is returning to factories, industrial infrastructure, and the systems that power modern defense.
 
-**Live dashboard:** [Explore the four-pillar research dashboard](https://andyxu-vc.github.io/HardTech-Learning_Hub/#pillars)
+**Live dashboard:** [Explore the four-pillar research dashboard](https://andyxu-vc.github.io/HardTech-Learning_Hub/)
 
 ## Visuals & Interactive Dashboard
 
