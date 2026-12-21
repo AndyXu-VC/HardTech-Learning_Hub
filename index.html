@@ -170,6 +170,103 @@
     }
     .paper-card strong { display: block; margin-bottom: 5px; }
     .paper-card span { color: var(--muted); font-size: .74rem; }
+    .explorer-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+    .filter-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .filter-pill {
+      appearance: none;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: rgba(13, 20, 36, .72);
+      color: var(--muted);
+      padding: 8px 12px;
+      cursor: pointer;
+      font: inherit;
+      font-size: .78rem;
+      transition: .2s ease;
+    }
+    .filter-pill:hover { color: var(--text); border-color: rgba(34, 211, 238, .45); }
+    .filter-pill.active {
+      color: #041116;
+      background: var(--cyan);
+      border-color: var(--cyan);
+      font-weight: 800;
+    }
+    .company-search {
+      width: min(330px, 100%);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: rgba(13, 20, 36, .72);
+      color: var(--text);
+      padding: 11px 13px;
+      font: inherit;
+    }
+    .company-search::placeholder { color: var(--muted); }
+    .company-search:focus { outline: 2px solid rgba(34, 211, 238, .35); border-color: var(--cyan); }
+    .company-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .company-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 290px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(17, 29, 49, .96), rgba(13, 20, 36, .96));
+      transition: .2s ease;
+    }
+    .company-card:hover {
+      border-color: rgba(34, 211, 238, .38);
+      transform: translateY(-3px);
+    }
+    .company-card.hidden { display: none; }
+    .company-card h3 { margin: 14px 0 8px; font-size: 1.35rem; }
+    .company-card p { color: var(--muted); margin: 0; font-size: .86rem; }
+    .company-card .milestone {
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      color: var(--text);
+      font-size: .78rem;
+      font-weight: 700;
+    }
+    .company-card .milestone-label,
+    .company-card .why-label {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: .65rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .company-card .why-it-matters { margin-top: auto; padding-top: 14px; }
+    .company-badges { display: flex; flex-wrap: wrap; gap: 7px; }
+    .company-badge {
+      border: 1px solid rgba(34, 211, 238, .28);
+      border-radius: 999px;
+      padding: 5px 8px;
+      color: var(--cyan);
+      background: rgba(34, 211, 238, .06);
+      font-size: .68rem;
+    }
+    .company-badge.model { color: var(--amber); border-color: rgba(251, 191, 36, .28); background: rgba(251, 191, 36, .06); }
+    .explorer-empty {
+      grid-column: 1 / -1;
+      padding: 34px;
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--muted);
+      text-align: center;
+    }
     .sim-layout { display: grid; grid-template-columns: 330px 1fr; gap: 16px; }
     .controls { display: grid; gap: 23px; }
     .preset-row {
@@ -361,7 +458,7 @@
     footer { padding: 38px 0 64px; color: var(--muted); font-size: .84rem; }
     @media (max-width: 760px) {
       .nav-links { display: none; }
-      .metrics, .pillar-layout, .sim-layout, .paper-library { grid-template-columns: 1fr; }
+      .metrics, .pillar-layout, .sim-layout, .paper-library, .company-grid { grid-template-columns: 1fr; }
       .section-head { align-items: start; flex-direction: column; }
       .model-summary { grid-template-columns: 1fr; }
       .hero { padding-top: 48px; }
@@ -381,6 +478,7 @@
       <div class="nav-links">
         <a href="#funding">Funding</a>
         <a href="#pillars">Pillars</a>
+        <a href="#company-explorer">Companies</a>
         <a href="#simulator">Simulator</a>
         <a href="./assets/hard-tech-market-map.md">Market maps</a>
       </div>
@@ -420,6 +518,18 @@
         </div>
         <h3 class="paper-library-title">Read the five research papers</h3>
         <div class="paper-library" id="paperLibrary" aria-label="Research papers"></div>
+      </section>
+
+      <section id="company-explorer">
+        <div class="section-head">
+          <div><div class="eyebrow">2026 company & deal explorer</div><h2>Track the companies shaping the boom.</h2></div>
+          <p>Search by company, technology, business model, or thesis keyword, or filter by research pillar.</p>
+        </div>
+        <div class="explorer-controls">
+          <div class="filter-pills" id="filterPills" aria-label="Filter companies by pillar"></div>
+          <input class="company-search" id="companySearch" type="search" placeholder="Search companies, technology, or thesis…" aria-label="Search companies">
+        </div>
+        <div class="company-grid" id="companyGrid" aria-live="polite"></div>
       </section>
 
       <section id="simulator">
@@ -600,6 +710,152 @@
       button.innerHTML = `<strong>${paper.number} · ${paper.title}</strong><span>${paper.description}</span>`;
       paperLibrary.appendChild(button);
     });
+
+    const companies = [
+      {
+        name: 'Amca',
+        category: 'Non-Pure-Play Manufacturing',
+        model: 'Software-Enabled Factory',
+        milestone: 'Reported $960M Series C',
+        technology: 'bespoke aerospace defense hardware bolts precision parts supply chain consolidation',
+        thesis: 'A modern manufacturing platform could aggregate scarce shops and turn qualified parts, traceability, and faster delivery into a strategic supply-chain moat.',
+        why: 'Amca represents the thesis that software-enabled production and consolidation can solve hard-to-source defense and aerospace component bottlenecks.'
+      },
+      {
+        name: 'Hadrian',
+        category: 'Non-Pure-Play Manufacturing',
+        model: 'Automated Precision Factory',
+        milestone: 'Automated CNC factories',
+        technology: 'precision CNC machining automation factories space defense components robotics',
+        thesis: 'Automated precision CNC factories building space and defense components',
+        why: 'Hadrian aims to convert precision machining into a repeatable, software-driven production system for demanding aerospace and defense parts.'
+      },
+      {
+        name: 'Anduril',
+        category: 'Autonomy',
+        model: 'Full-Stack Neo-Prime',
+        milestone: 'Lattice OS and autonomous systems',
+        technology: 'autonomous defense systems full-stack prime lattice OS sensors mission software',
+        thesis: 'Autonomous defense systems powered by Lattice OS',
+        why: 'Anduril combines hardware, software, and mission integration so autonomous systems can share data and act as a coordinated defense network.'
+      },
+      {
+        name: 'Shield AI',
+        category: 'Autonomy',
+        model: 'Autonomy Software Stack',
+        milestone: 'Hivemind AI pilot',
+        technology: 'hivemind AI pilot autonomous aircraft GPS denied comms denied edge AI',
+        thesis: 'Hivemind AI pilot enabling autonomous aircraft in GPS- and comms-denied environments',
+        why: 'Shield AI focuses on resilient edge autonomy, allowing aircraft to navigate and execute missions when satellite or communications links fail.'
+      },
+      {
+        name: 'Palantir',
+        category: 'Defense Software',
+        model: 'Defense OS',
+        milestone: 'Gotham, Foundry, and AIP',
+        technology: 'Gotham Foundry AIP battlefield industrial operating systems data AI C2',
+        thesis: 'Gotham, Foundry, and AIP battlefield/industrial operating systems',
+        why: 'Palantir connects governed data, workflows, and AI to help operators make and execute decisions across defense and industrial environments.'
+      },
+      {
+        name: 'Skydio',
+        category: 'Autonomy',
+        model: 'Autonomous Drone Platform',
+        milestone: 'AI computer-vision navigation',
+        technology: 'autonomous enterprise defense drones AI computer vision obstacle avoidance',
+        thesis: 'Autonomous enterprise and defense drones with AI computer-vision navigation',
+        why: 'Skydio uses onboard perception to fly complex missions with less manual piloting, creating recurring value across inspection and defense workflows.'
+      },
+      {
+        name: 'Castelion',
+        category: 'Defense & Aerospace',
+        model: 'Rapid Manufacturing Prime',
+        milestone: 'Affordable hypersonic systems',
+        technology: 'rapid manufacturing affordable hypersonic strike systems propulsion',
+        thesis: 'Rapidly manufactured, affordable hypersonic strike systems',
+        why: 'Castelion is testing whether rapid manufacturing and simpler system architecture can make hypersonic capability more producible and affordable.'
+      },
+      {
+        name: 'Impulse Space',
+        category: 'Defense & Aerospace',
+        model: 'Orbital Logistics Platform',
+        milestone: 'High-agility orbital transfer',
+        technology: 'orbital transfer vehicles in-space logistics maneuvering satellites',
+        thesis: 'High-agility orbital transfer vehicles and in-space logistics',
+        why: 'Impulse Space adds maneuverability and logistics to orbit, helping satellites reach desired positions and supporting more flexible space missions.'
+      },
+      {
+        name: 'Saronic',
+        category: 'Autonomy',
+        model: 'Autonomous Maritime Platform',
+        milestone: 'Autonomous surface vessels',
+        technology: 'autonomous surface vessels USV maritime defense navigation fleet',
+        thesis: 'Autonomous surface vessels (USVs) for maritime defense',
+        why: 'Saronic develops unmanned vessels that can extend maritime sensing, patrol, and mission coverage while keeping crews away from high-risk areas.'
+      },
+      {
+        name: 'Apex',
+        category: 'Defense & Aerospace',
+        model: 'Productized Satellite Bus',
+        milestone: 'Mass-manufactured satellite buses',
+        technology: 'satellite buses mass manufacturing software-driven assembly lines space',
+        thesis: 'Productized, mass-manufactured satellite buses built on software-driven assembly lines',
+        why: 'Apex standardizes satellite buses to shorten procurement and integration timelines, turning spacecraft platforms into repeatable production programs.'
+      }
+    ];
+
+    const filterCategories = ['All', 'Autonomy', 'Defense & Aerospace', 'Defense Software', 'Non-Pure-Play Manufacturing'];
+    const filterPills = document.getElementById('filterPills');
+    const companySearch = document.getElementById('companySearch');
+    const companyGrid = document.getElementById('companyGrid');
+    let activeCategory = 'All';
+
+    function renderCompanies() {
+      const query = companySearch.value.trim().toLowerCase();
+      const visibleCompanies = companies.filter(company => {
+        const categoryMatches = activeCategory === 'All' || company.category === activeCategory;
+        const searchText = `${company.name} ${company.category} ${company.model} ${company.milestone} ${company.technology} ${company.thesis} ${company.why}`.toLowerCase();
+        return categoryMatches && (!query || searchText.includes(query));
+      });
+
+      if (!visibleCompanies.length) {
+        companyGrid.innerHTML = '<div class="explorer-empty">No companies match this search and category.</div>';
+        return;
+      }
+
+      companyGrid.innerHTML = visibleCompanies.map(company => `
+        <article class="company-card">
+          <div class="company-badges">
+            <span class="company-badge">${company.category}</span>
+            <span class="company-badge model">${company.model}</span>
+          </div>
+          <h3>${company.name}</h3>
+          <p class="milestone"><span class="milestone-label">Key milestone / funding hook</span>${company.milestone}</p>
+          <p class="why-it-matters"><span class="why-label">Why it matters</span>${company.why}</p>
+        </article>
+      `).join('');
+    }
+
+    filterCategories.forEach(category => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'filter-pill';
+      button.textContent = category;
+      button.setAttribute('aria-pressed', category === 'All' ? 'true' : 'false');
+      if (category === 'All') button.classList.add('active');
+      button.addEventListener('click', () => {
+        activeCategory = category;
+        filterPills.querySelectorAll('.filter-pill').forEach(pill => {
+          const active = pill.textContent === category;
+          pill.classList.toggle('active', active);
+          pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        renderCompanies();
+      });
+      filterPills.appendChild(button);
+    });
+    companySearch.addEventListener('input', renderCompanies);
+    renderCompanies();
 
     Chart.defaults.color = chartTheme.color;
     Chart.defaults.font.family = chartTheme.font.family;
