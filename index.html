@@ -3,8 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Interactive hard-tech research dashboard for industrial manufacturing, defense, autonomy, and supply chains.">
-  <title>Hard Tech Research Dashboard</title>
+  <meta name="description" content="Explore the 2026 Hard Tech and Industrial Manufacturing Research Lab: the $155B manufacturing boom, autonomy, defense software, and non-pure-play business models.">
+  <meta property="og:title" content="2026 Hard Tech & Industrial Manufacturing Research Lab — By Andy Xu (Untapped Capital Research)">
+  <meta property="og:description" content="A source-led research lab on the $155B manufacturing boom, autonomy, defense software, and non-pure-play business models.">
+  <meta property="og:type" content="website">
+  <title>2026 Hard Tech & Industrial Manufacturing Research Lab — By Andy Xu (Untapped Capital Research)</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
   <style>
@@ -45,6 +48,20 @@
     }
     .brand { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .82rem; }
     .nav-links { display: flex; gap: 18px; font-size: .9rem; }
+    .share-button {
+      appearance: none;
+      border: 1px solid rgba(34, 211, 238, .38);
+      border-radius: 9px;
+      background: rgba(34, 211, 238, .08);
+      color: var(--cyan);
+      padding: 8px 11px;
+      cursor: pointer;
+      font: inherit;
+      font-size: .78rem;
+      font-weight: 750;
+      white-space: nowrap;
+    }
+    .share-button:hover { background: rgba(34, 211, 238, .14); }
     .hero { padding: 74px 0 46px; }
     .eyebrow {
       color: var(--cyan);
@@ -267,6 +284,58 @@
       color: var(--muted);
       text-align: center;
     }
+    .evidence-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .evidence-table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(13, 20, 36, .72);
+    }
+    .evidence-table {
+      width: 100%;
+      min-width: 820px;
+      border-collapse: collapse;
+      font-size: .84rem;
+    }
+    .evidence-table th,
+    .evidence-table td {
+      padding: 15px 16px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+    .evidence-table th {
+      color: var(--muted);
+      background: rgba(255, 255, 255, .025);
+      font-size: .72rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .evidence-table tr:last-child td { border-bottom: 0; }
+    .evidence-table td:nth-child(2) { width: 145px; }
+    .evidence-table td:nth-child(3) { width: 245px; }
+    .status-badge {
+      display: inline-flex;
+      border-radius: 999px;
+      padding: 5px 9px;
+      font-size: .68rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+    .status-badge.verified {
+      color: #052e24;
+      background: var(--green);
+    }
+    .status-badge.thesis {
+      color: #422006;
+      background: var(--amber);
+    }
+    .source-link { color: var(--cyan); }
     .sim-layout { display: grid; grid-template-columns: 330px 1fr; gap: 16px; }
     .controls { display: grid; gap: 23px; }
     .preset-row {
@@ -519,6 +588,7 @@
         <a href="#simulator">Simulator</a>
         <a href="./assets/hard-tech-market-map.md">Market maps</a>
       </div>
+      <button class="share-button" type="button" data-share aria-label="Copy lab link">Share / Copy Lab Link</button>
     </nav>
 
     <header class="hero">
@@ -568,6 +638,27 @@
           <input class="company-search" id="companySearch" type="search" placeholder="Search companies, technology, or thesis…" aria-label="Search companies">
         </div>
         <div class="company-grid" id="companyGrid" aria-live="polite"></div>
+      </section>
+
+      <section id="source-log">
+        <div class="section-head">
+          <div><div class="eyebrow">Evidence discipline</div><h2>Research Methodology & Source Log</h2></div>
+          <p>Separate verified source claims from analytical theses. Every row shows the evidence status and its source attribution.</p>
+        </div>
+        <div class="evidence-controls" id="evidenceFilters" aria-label="Filter evidence claims"></div>
+        <div class="evidence-table-wrap">
+          <table class="evidence-table">
+            <thead>
+              <tr>
+                <th>Claim / Research Question</th>
+                <th>Status</th>
+                <th>Source Attribution</th>
+                <th>How It Is Used</th>
+              </tr>
+            </thead>
+            <tbody id="evidenceRows"></tbody>
+          </table>
+        </div>
       </section>
 
       <section id="simulator">
@@ -633,6 +724,7 @@
         <div class="author-actions">
           <a class="author-button primary" href="https://www.linkedin.com/in/andy-xu-profile/" target="_blank" rel="noopener">Connect on LinkedIn</a>
           <a class="author-button" href="https://github.com/AndyXu-VC/HardTech-Learning_Hub" target="_blank" rel="noopener">View GitHub Repo</a>
+          <button class="author-button" type="button" data-share>Share / Copy Lab Link</button>
         </div>
       </div>
     </section>
@@ -664,6 +756,36 @@
       gridColor: 'rgba(148, 163, 184, .12)',
       font: { family: 'Inter, system-ui, sans-serif' }
     };
+
+    async function copyLabLink(button) {
+      const originalText = button.textContent;
+      const link = window.location.href;
+      let copied = false;
+
+      try {
+        await navigator.clipboard.writeText(link);
+        copied = true;
+      } catch (clipboardError) {
+        const fallback = document.createElement('textarea');
+        fallback.value = link;
+        fallback.setAttribute('readonly', '');
+        fallback.style.position = 'fixed';
+        fallback.style.opacity = '0';
+        document.body.appendChild(fallback);
+        fallback.select();
+        copied = document.execCommand('copy');
+        fallback.remove();
+      }
+
+      button.textContent = copied ? 'Link Copied!' : 'Copy failed';
+      setTimeout(() => {
+        button.textContent = originalText;
+      }, 1800);
+    }
+
+    document.querySelectorAll('[data-share]').forEach(button => {
+      button.addEventListener('click', () => copyLabLink(button));
+    });
 
     const readerBackdrop = document.getElementById('paperReader');
     const readerTitle = document.getElementById('readerTitle');
@@ -908,6 +1030,111 @@
     });
     companySearch.addEventListener('input', renderCompanies);
     renderCompanies();
+
+    const evidenceClaims = [
+      {
+        claim: 'Amca raised a $960M Series C.',
+        status: 'Analytical Thesis',
+        category: 'Thesis / Extrapolation',
+        source: 'Repository source log',
+        sourceUrl: './02-sources/sources-log.md#source-1--amca-series-c-and-2026-pitchbook-funding-claim',
+        use: 'Used as a user-supplied research hook, not as an independently established financing fact.'
+      },
+      {
+        claim: 'Amca reached a $3.65B valuation.',
+        status: 'Analytical Thesis',
+        category: 'Thesis / Extrapolation',
+        source: 'No primary source in repository',
+        sourceUrl: './02-sources/sources-log.md#source-1--amca-series-c-and-2026-pitchbook-funding-claim',
+        use: 'A valuation claim to verify before use; it is not supported by the current evidence log.'
+      },
+      {
+        claim: 'PitchBook reported $155B in 2026 U.S. advanced-manufacturing funding.',
+        status: 'Analytical Thesis',
+        category: 'Thesis / Extrapolation',
+        source: 'Repository source log',
+        sourceUrl: './02-sources/sources-log.md#source-1--amca-series-c-and-2026-pitchbook-funding-claim',
+        use: 'A research prompt requiring a dated PitchBook methodology, taxonomy, geography, and deal-status rules.'
+      },
+      {
+        claim: 'The DoD National Defense Industrial Strategy prioritizes resilient supply chains and flexible acquisition.',
+        status: 'Verified',
+        category: 'Verified Fact',
+        source: 'U.S. Department of Defense',
+        sourceUrl: 'https://www.defense.gov/News/Releases/Release/Article/3659324/department-of-defense-releases-first-ever-national-defense-industrial-strategy/',
+        use: 'Primary policy context; it does not prove any specific company received funded demand.'
+      },
+      {
+        claim: 'The Defense Innovation Unit connects the DoD with commercial and non-traditional technology.',
+        status: 'Verified',
+        category: 'Verified Fact',
+        source: 'Defense Innovation Unit',
+        sourceUrl: 'https://www.diu.mil/',
+        use: 'Primary source for DIU’s commercial-engagement mission and prototype pathways.'
+      },
+      {
+        claim: 'Replicator is a DoD initiative to field thousands of attritable autonomous systems.',
+        status: 'Verified',
+        category: 'Verified Fact',
+        source: 'U.S. Department of Defense',
+        sourceUrl: 'https://www.defense.gov/News/News-Stories/Article/Article/3518060/replicator-dod-unveils-new-initiative-to-field-thousands-of-autonomous-systems/',
+        use: 'Primary policy framing; it does not guarantee a specific vendor a contract or repeat order.'
+      },
+      {
+        claim: 'A software-enabled factory may earn a higher valuation multiple than a traditional machine shop.',
+        status: 'Analytical Thesis',
+        category: 'Thesis / Extrapolation',
+        source: 'Hybrid-model research paper',
+        sourceUrl: './03-explorations/02-non-pure-play-business-models.md',
+        use: 'A scenario hypothesis based on recurring software, switching costs, and better utilization—not a market multiple observation.'
+      },
+      {
+        claim: 'Tier-2 and Tier-3 precision parts can constrain a larger defense or aerospace platform.',
+        status: 'Analytical Thesis',
+        category: 'Thesis / Extrapolation',
+        source: 'Supply-chain research paper',
+        sourceUrl: './03-explorations/05-defense-and-aerospace-supply-chains.md',
+        use: 'A structural thesis to test with qualification status, lead times, second-source availability, and customer evidence.'
+      }
+    ];
+
+    const evidenceFilters = document.getElementById('evidenceFilters');
+    const evidenceRows = document.getElementById('evidenceRows');
+    let activeEvidenceFilter = 'All';
+
+    function renderEvidence() {
+      const visibleClaims = evidenceClaims.filter(claim =>
+        activeEvidenceFilter === 'All' || claim.category === activeEvidenceFilter
+      );
+      evidenceRows.innerHTML = visibleClaims.map(claim => `
+        <tr>
+          <td>${claim.claim}</td>
+          <td><span class="status-badge ${claim.status === 'Verified' ? 'verified' : 'thesis'}">${claim.status}</span></td>
+          <td><a class="source-link" href="${claim.sourceUrl}" target="_blank" rel="noopener">${claim.source}</a></td>
+          <td>${claim.use}</td>
+        </tr>
+      `).join('');
+    }
+
+    ['All', 'Verified Fact', 'Thesis / Extrapolation'].forEach(filter => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'filter-pill';
+      button.textContent = filter;
+      button.setAttribute('aria-pressed', filter === 'All' ? 'true' : 'false');
+      if (filter === 'All') button.classList.add('active');
+      button.addEventListener('click', () => {
+        activeEvidenceFilter = filter;
+        evidenceFilters.querySelectorAll('.filter-pill').forEach(pill => {
+          const active = pill.textContent === filter;
+          pill.classList.toggle('active', active);
+          pill.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        renderEvidence();
+      });
+      evidenceFilters.appendChild(button);
+    });
+    renderEvidence();
 
     Chart.defaults.color = chartTheme.color;
     Chart.defaults.font.family = chartTheme.font.family;
