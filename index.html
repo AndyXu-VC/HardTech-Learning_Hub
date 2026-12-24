@@ -10,6 +10,7 @@
   <title>2026 Hard Tech & Industrial Manufacturing Research Lab — By Andy Xu (Untapped Capital Research)</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked@12.0.0/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
   <style>
     :root {
       --bg: #070b14;
@@ -523,6 +524,20 @@
       color: #e2e8f0;
     }
     .reader-content pre code { background: transparent; }
+    .reader-content .mermaid {
+      overflow-x: auto;
+      margin: 1.5em 0;
+      padding: 18px;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      background: #0d1424;
+      text-align: center;
+    }
+    .reader-content .mermaid svg {
+      display: inline-block;
+      max-width: none;
+      min-width: 640px;
+    }
     .reader-error { color: #b91c1c; }
     .author-card {
       display: grid;
@@ -586,7 +601,7 @@
         <a href="#pillars">Pillars</a>
         <a href="#company-explorer">Companies</a>
         <a href="#simulator">Simulator</a>
-        <a href="./assets/hard-tech-market-map.md">Market maps</a>
+        <a href="./assets/hard-tech-market-map.md" data-paper="./assets/hard-tech-market-map.md" data-title="Hard Tech Market Maps">Market maps</a>
       </div>
       <button class="share-button" type="button" data-share aria-label="Copy lab link">Share / Copy Lab Link</button>
     </nav>
@@ -757,6 +772,11 @@
       font: { family: 'Inter, system-ui, sans-serif' }
     };
 
+    mermaid.initialize({
+      startOnLoad: false,
+      theme: 'dark'
+    });
+
     async function copyLabLink(button) {
       const originalText = button.textContent;
       const link = window.location.href;
@@ -796,6 +816,22 @@
 
     marked.setOptions({ gfm: true, breaks: false });
 
+    async function renderMermaidDiagrams(container) {
+      const mermaidNodes = [];
+      container.querySelectorAll('code.language-mermaid').forEach(code => {
+        const mermaidContainer = document.createElement('div');
+        mermaidContainer.className = 'mermaid';
+        mermaidContainer.textContent = code.textContent.trim();
+        const block = code.closest('pre') || code;
+        block.replaceWith(mermaidContainer);
+        mermaidNodes.push(mermaidContainer);
+      });
+
+      if (mermaidNodes.length) {
+        await mermaid.run({ nodes: mermaidNodes });
+      }
+    }
+
     function closeReader() {
       readerBackdrop.classList.remove('open');
       readerBackdrop.setAttribute('aria-hidden', 'true');
@@ -820,6 +856,7 @@
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         const markdown = await response.text();
         readerContent.innerHTML = marked.parse(markdown);
+        await renderMermaidDiagrams(readerContent);
       } catch (error) {
         readerContent.innerHTML = '<p class="reader-error">This paper could not be loaded inside the dashboard. Use “View Raw on GitHub” to read it.</p>';
       } finally {
