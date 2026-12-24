@@ -277,6 +277,124 @@
       font-size: .68rem;
     }
     .company-badge.model { color: var(--amber); border-color: rgba(251, 191, 36, .28); background: rgba(251, 191, 36, .06); }
+    .company-card-button {
+      appearance: none;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .025);
+      color: var(--text);
+      padding: 9px 11px;
+      margin-top: 15px;
+      cursor: pointer;
+      font: inherit;
+      font-size: .76rem;
+      font-weight: 750;
+    }
+    .company-card-button:hover { border-color: var(--cyan); color: var(--cyan); }
+    .show-all-wrap { text-align: center; margin-top: 18px; }
+    .show-all-button {
+      appearance: none;
+      border: 1px solid var(--cyan);
+      border-radius: 10px;
+      background: rgba(34, 211, 238, .08);
+      color: var(--cyan);
+      padding: 11px 15px;
+      cursor: pointer;
+      font: inherit;
+      font-weight: 800;
+    }
+    .underwriter-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .underwriter-controls,
+    .underwriter-output {
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(17, 29, 49, .96), rgba(13, 20, 36, .96));
+      padding: 22px;
+    }
+    .underwriter-input-wrap { position: relative; }
+    .underwriter-input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: rgba(13, 20, 36, .72);
+      color: var(--text);
+      padding: 12px 13px;
+      font: inherit;
+    }
+    .underwriter-input:focus { outline: 2px solid rgba(34, 211, 238, .35); border-color: var(--cyan); }
+    .autocomplete {
+      position: absolute;
+      z-index: 20;
+      top: calc(100% + 6px);
+      left: 0;
+      right: 0;
+      max-height: 260px;
+      overflow-y: auto;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #0d1424;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, .35);
+    }
+    .autocomplete:empty { display: none; }
+    .autocomplete-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+      width: 100%;
+      border: 0;
+      border-bottom: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 12px;
+      cursor: pointer;
+      text-align: left;
+      font: inherit;
+    }
+    .autocomplete-item:hover { background: rgba(34, 211, 238, .08); }
+    .autocomplete-item span { color: var(--muted); font-size: .72rem; }
+    .autocomplete-item strong { color: var(--cyan); }
+    .underwriter-label {
+      display: inline-block;
+      margin: 16px 0 8px;
+      color: var(--muted);
+      font-size: .72rem;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .underwriter-select-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .underwriter-select label { display: block; color: var(--muted); font-size: .72rem; margin-bottom: 6px; }
+    .underwriter-select select {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: #0d1424;
+      color: var(--text);
+      padding: 9px;
+      font: inherit;
+    }
+    .underwriter-score { margin: 0; font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: 1; }
+    .underwriter-archetype { color: var(--muted); margin: 8px 0 15px; }
+    .underwriter-chart { height: 300px; }
+    .underwriter-memo {
+      margin: 16px 0 0;
+      padding: 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, .025);
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.55;
+    }
+    .underwriter-memo strong { color: var(--text); }
     .bottleneck-pipeline {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -692,7 +810,8 @@
     @media (max-width: 760px) {
       .nav-links { display: none; }
       .metrics, .pillar-layout, .sim-layout, .paper-library, .company-grid, .author-card,
-      .bottleneck-pipeline, .bottleneck-detail, .thesis-layout { grid-template-columns: 1fr; }
+      .bottleneck-pipeline, .bottleneck-detail, .thesis-layout, .underwriter-layout,
+      .underwriter-select-grid { grid-template-columns: 1fr; }
       .section-head { align-items: start; flex-direction: column; }
       .model-summary { grid-template-columns: 1fr; }
       .hero { padding-top: 48px; }
@@ -757,6 +876,38 @@
         <div class="paper-library" id="paperLibrary" aria-label="Research papers"></div>
       </section>
 
+      <section id="startup-underwriter">
+        <div class="section-head">
+          <div><div class="eyebrow">100-company VC rubric</div><h2>Startup Underwriter</h2></div>
+          <p>Search the 100-company database, or enter a one-line pitch for a deterministic live heuristic estimate. Manual 0–25 overrides remain available.</p>
+        </div>
+        <div class="underwriter-layout">
+          <div class="underwriter-controls">
+            <div class="underwriter-input-wrap">
+              <label for="startupSearchInput" class="underwriter-label">Company or startup</label>
+              <input class="underwriter-input" id="startupSearchInput" type="search" placeholder="Search 100 companies or type an unknown startup…" autocomplete="off">
+              <div class="autocomplete" id="startupAutocomplete" role="listbox"></div>
+            </div>
+            <label for="startupPitchInput" class="underwriter-label">Optional 1-line description</label>
+            <input class="underwriter-input" id="startupPitchInput" type="text" placeholder="Example: AI factory software for defense components">
+            <div class="underwriter-select-grid">
+              <div class="underwriter-select"><label for="unitEconomicsOverride">Unit Economics</label><select id="unitEconomicsOverride"></select></div>
+              <div class="underwriter-select"><label for="supplyChainMoatOverride">Supply Chain Moat</label><select id="supplyChainMoatOverride"></select></div>
+              <div class="underwriter-select"><label for="softwareLeverageOverride">Software Leverage</label><select id="softwareLeverageOverride"></select></div>
+              <div class="underwriter-select"><label for="demandVelocityOverride">Demand Velocity</label><select id="demandVelocityOverride"></select></div>
+            </div>
+          </div>
+          <div class="underwriter-output">
+            <div class="underwriter-label" id="startupMatchLabel">Live Heuristic Estimate</div>
+            <p class="underwriter-score" id="underwriterScore">0 / 100</p>
+            <p class="underwriter-archetype" id="underwriterArchetype">Traditional CapEx-Heavy Hardware</p>
+            <div class="underwriter-chart"><canvas id="underwriterRadarChart" aria-label="Startup rubric radar chart"></canvas></div>
+            <div class="underwriter-memo" id="underwriterMemo">Enter a company or description to generate a diligence memo.</div>
+            <button class="evaluator-button primary" id="copyDiligenceMemo" type="button">Copy Diligence Memo</button>
+          </div>
+        </div>
+      </section>
+
       <section id="company-explorer">
         <div class="section-head">
           <div><div class="eyebrow">2026 company & deal explorer</div><h2>Track the companies shaping the boom.</h2></div>
@@ -767,6 +918,7 @@
           <input class="company-search" id="companySearch" type="search" placeholder="Search companies, technology, or thesis…" aria-label="Search companies">
         </div>
         <div class="company-grid" id="companyGrid" aria-live="polite"></div>
+        <div class="show-all-wrap"><button class="show-all-button" id="showAllCompanies" type="button">Show All 100 Companies</button></div>
       </section>
 
       <section id="supply-chain-bottleneck">
@@ -1080,151 +1232,417 @@
       paperLibrary.appendChild(button);
     });
 
-    const companies = [
+    const fallbackCompanies = [
       {
         name: 'Amca',
-        category: 'Non-Pure-Play Manufacturing',
-        model: 'Software-Enabled Factory',
-        milestone: 'Reported $960M Series C',
-        technology: 'bespoke aerospace defense hardware bolts precision parts supply chain consolidation',
-        thesis: 'A modern manufacturing platform could aggregate scarce shops and turn qualified parts, traceability, and faster delivery into a strategic supply-chain moat.',
-        why: 'Amca represents the thesis that software-enabled production and consolidation can solve hard-to-source defense and aerospace component bottlenecks.'
+        aliases: ['advanced manufacturing company of america', 'amca aerospace', 'amca'],
+        hq: 'El Segundo, CA',
+        pillar: 'Non-Pure-Play Manufacturing',
+        businessModel: 'Software-Enabled Factory / AI Roll-Up',
+        fundingHighlight: '$960M Series C ($3.65B valuation)',
+        subScores: { unitEconomics: 21, supplyChainMoat: 25, softwareLeverage: 21, demandVelocity: 24 },
+        totalScore: 91,
+        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
+        closestComp: 'Hadrian / TransDigm (AI-Enhanced)',
+        thesisSummary: 'AI-enabled roll-up and modernization of Tier-2/3 defense/aero parts suppliers.',
+        diligenceRisks: ['Post-merger integration execution', 'Capital intensity and debt service management']
       },
       {
         name: 'Hadrian',
-        category: 'Non-Pure-Play Manufacturing',
-        model: 'Automated Precision Factory',
-        milestone: 'Automated CNC factories',
-        technology: 'precision CNC machining automation factories space defense components robotics',
-        thesis: 'Automated precision CNC factories building space and defense components',
-        why: 'Hadrian aims to convert precision machining into a repeatable, software-driven production system for demanding aerospace and defense parts.'
+        aliases: ['hadrian'],
+        hq: 'Torrance, CA',
+        pillar: 'Non-Pure-Play Manufacturing',
+        businessModel: 'Automated Precision Factory',
+        fundingHighlight: 'Automated CNC factory platform',
+        subScores: { unitEconomics: 19, supplyChainMoat: 21, softwareLeverage: 21, demandVelocity: 11 },
+        totalScore: 72,
+        valuationMultipleBand: '5x-8x Hybrid Industrial-Tech Multiple',
+        closestComp: 'Hadrian / TransDigm (AI-Enhanced)',
+        thesisSummary: 'Automated precision CNC factories for space and defense hardware.',
+        diligenceRisks: ['Factory utilization and yield', 'Repeat-customer qualification']
       },
       {
         name: 'Anduril',
-        category: 'Autonomy',
-        model: 'Full-Stack Neo-Prime',
-        milestone: 'Lattice OS and autonomous systems',
-        technology: 'autonomous defense systems full-stack prime lattice OS sensors mission software',
-        thesis: 'Autonomous defense systems powered by Lattice OS',
-        why: 'Anduril combines hardware, software, and mission integration so autonomous systems can share data and act as a coordinated defense network.'
+        aliases: ['anduril'],
+        hq: 'Costa Mesa, CA',
+        pillar: 'Autonomy',
+        businessModel: 'Full-Stack Neo-Prime',
+        fundingHighlight: 'Lattice OS and autonomous systems',
+        subScores: { unitEconomics: 22, supplyChainMoat: 24, softwareLeverage: 24, demandVelocity: 23 },
+        totalScore: 93,
+        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
+        closestComp: 'Shield AI / Applied Intuition',
+        thesisSummary: 'Autonomous defense systems, drones, and Lattice OS.',
+        diligenceRisks: ['Field reliability and production scaling', 'Contract concentration']
       },
       {
         name: 'Shield AI',
-        category: 'Autonomy',
-        model: 'Autonomy Software Stack',
-        milestone: 'Hivemind AI pilot',
-        technology: 'hivemind AI pilot autonomous aircraft GPS denied comms denied edge AI',
-        thesis: 'Hivemind AI pilot enabling autonomous aircraft in GPS- and comms-denied environments',
-        why: 'Shield AI focuses on resilient edge autonomy, allowing aircraft to navigate and execute missions when satellite or communications links fail.'
-      },
-      {
-        name: 'Palantir',
-        category: 'Defense Software',
-        model: 'Defense OS',
-        milestone: 'Gotham, Foundry, and AIP',
-        technology: 'Gotham Foundry AIP battlefield industrial operating systems data AI C2',
-        thesis: 'Gotham, Foundry, and AIP battlefield/industrial operating systems',
-        why: 'Palantir connects governed data, workflows, and AI to help operators make and execute decisions across defense and industrial environments.'
-      },
-      {
-        name: 'Skydio',
-        category: 'Autonomy',
-        model: 'Autonomous Drone Platform',
-        milestone: 'AI computer-vision navigation',
-        technology: 'autonomous enterprise defense drones AI computer vision obstacle avoidance',
-        thesis: 'Autonomous enterprise and defense drones with AI computer-vision navigation',
-        why: 'Skydio uses onboard perception to fly complex missions with less manual piloting, creating recurring value across inspection and defense workflows.'
+        aliases: ['shield ai', 'shieldai'],
+        hq: 'San Diego, CA',
+        pillar: 'Autonomy',
+        businessModel: 'Autonomy Software Stack',
+        fundingHighlight: 'Hivemind AI pilot',
+        subScores: { unitEconomics: 21, supplyChainMoat: 22, softwareLeverage: 25, demandVelocity: 20 },
+        totalScore: 88,
+        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
+        closestComp: 'Shield AI / Applied Intuition',
+        thesisSummary: 'Hivemind AI pilot for GPS- and comms-denied autonomous aircraft.',
+        diligenceRisks: ['Degraded-environment reliability', 'Defense contract conversion']
       },
       {
         name: 'Castelion',
-        category: 'Defense & Aerospace',
-        model: 'Rapid Manufacturing Prime',
-        milestone: 'Affordable hypersonic systems',
-        technology: 'rapid manufacturing affordable hypersonic strike systems propulsion',
-        thesis: 'Rapidly manufactured, affordable hypersonic strike systems',
-        why: 'Castelion is testing whether rapid manufacturing and simpler system architecture can make hypersonic capability more producible and affordable.'
+        aliases: ['castelion'],
+        hq: 'El Segundo, CA',
+        pillar: 'Defense & Aerospace',
+        businessModel: 'Rapid Manufacturing Prime',
+        fundingHighlight: 'Affordable hypersonic strike systems',
+        subScores: { unitEconomics: 16, supplyChainMoat: 24, softwareLeverage: 18, demandVelocity: 18 },
+        totalScore: 76,
+        valuationMultipleBand: '5x-8x Hybrid Industrial-Tech Multiple',
+        closestComp: 'SpaceX / L3Harris',
+        thesisSummary: 'Rapidly manufactured, low-cost hypersonic strike missiles.',
+        diligenceRisks: ['Qualification and test schedule', 'Production and customer concentration']
       },
       {
-        name: 'Impulse Space',
-        category: 'Defense & Aerospace',
-        model: 'Orbital Logistics Platform',
-        milestone: 'High-agility orbital transfer',
-        technology: 'orbital transfer vehicles in-space logistics maneuvering satellites',
-        thesis: 'High-agility orbital transfer vehicles and in-space logistics',
-        why: 'Impulse Space adds maneuverability and logistics to orbit, helping satellites reach desired positions and supporting more flexible space missions.'
-      },
-      {
-        name: 'Saronic',
-        category: 'Autonomy',
-        model: 'Autonomous Maritime Platform',
-        milestone: 'Autonomous surface vessels',
-        technology: 'autonomous surface vessels USV maritime defense navigation fleet',
-        thesis: 'Autonomous surface vessels (USVs) for maritime defense',
-        why: 'Saronic develops unmanned vessels that can extend maritime sensing, patrol, and mission coverage while keeping crews away from high-risk areas.'
-      },
-      {
-        name: 'Apex',
-        category: 'Defense & Aerospace',
-        model: 'Productized Satellite Bus',
-        milestone: 'Mass-manufactured satellite buses',
-        technology: 'satellite buses mass manufacturing software-driven assembly lines space',
-        thesis: 'Productized, mass-manufactured satellite buses built on software-driven assembly lines',
-        why: 'Apex standardizes satellite buses to shorten procurement and integration timelines, turning spacecraft platforms into repeatable production programs.'
+        name: 'Palantir',
+        aliases: ['palantir'],
+        hq: 'Denver, CO',
+        pillar: 'Defense Software',
+        businessModel: 'Defense OS',
+        fundingHighlight: 'Gotham, Foundry, and AIP',
+        subScores: { unitEconomics: 24, supplyChainMoat: 22, softwareLeverage: 25, demandVelocity: 25 },
+        totalScore: 96,
+        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
+        closestComp: 'Palantir / C3.ai',
+        thesisSummary: 'Gotham, Foundry, and AIP battlefield and industrial operating systems.',
+        diligenceRisks: ['Procurement conversion', 'Data security and adoption']
       }
     ];
 
-    const filterCategories = ['All', 'Autonomy', 'Defense & Aerospace', 'Defense Software', 'Non-Pure-Play Manufacturing'];
+    let companyDatabase = fallbackCompanies;
+    let activeCompany = null;
+    let showAllCompanies = false;
+    let radarChart = null;
+
     const filterPills = document.getElementById('filterPills');
     const companySearch = document.getElementById('companySearch');
     const companyGrid = document.getElementById('companyGrid');
+    const showAllButton = document.getElementById('showAllCompanies');
     let activeCategory = 'All';
+
+    function companySearchText(company) {
+      return [
+        company.name,
+        ...(company.aliases || []),
+        company.pillar,
+        company.businessModel,
+        company.fundingHighlight,
+        company.thesisSummary,
+        company.hq
+      ].join(' ').toLowerCase();
+    }
 
     function renderCompanies() {
       const query = companySearch.value.trim().toLowerCase();
-      const visibleCompanies = companies.filter(company => {
-        const categoryMatches = activeCategory === 'All' || company.category === activeCategory;
-        const searchText = `${company.name} ${company.category} ${company.model} ${company.milestone} ${company.technology} ${company.thesis} ${company.why}`.toLowerCase();
-        return categoryMatches && (!query || searchText.includes(query));
+      const visibleCompanies = companyDatabase.filter(company => {
+        const categoryMatches = activeCategory === 'All' || company.pillar === activeCategory;
+        return categoryMatches && (!query || companySearchText(company).includes(query));
       });
+      const cardsToRender = showAllCompanies ? visibleCompanies : visibleCompanies.slice(0, 12);
 
-      if (!visibleCompanies.length) {
+      if (!cardsToRender.length) {
         companyGrid.innerHTML = '<div class="explorer-empty">No companies match this search and category.</div>';
-        return;
+      } else {
+        companyGrid.innerHTML = cardsToRender.map(company => `
+          <article class="company-card">
+            <div class="company-badges">
+              <span class="company-badge">${company.pillar}</span>
+              <span class="company-badge model">${company.businessModel}</span>
+            </div>
+            <h3>${company.name}</h3>
+            <p class="milestone"><span class="milestone-label">Key milestone / funding hook</span>${company.fundingHighlight}</p>
+            <p class="why-it-matters"><span class="why-label">Why it matters</span>${company.thesisSummary}</p>
+            <button class="company-card-button" type="button" data-load-company="${company.name}">Load in Underwriter</button>
+          </article>
+        `).join('');
       }
 
-      companyGrid.innerHTML = visibleCompanies.map(company => `
-        <article class="company-card">
-          <div class="company-badges">
-            <span class="company-badge">${company.category}</span>
-            <span class="company-badge model">${company.model}</span>
-          </div>
-          <h3>${company.name}</h3>
-          <p class="milestone"><span class="milestone-label">Key milestone / funding hook</span>${company.milestone}</p>
-          <p class="why-it-matters"><span class="why-label">Why it matters</span>${company.why}</p>
-        </article>
+      showAllButton.hidden = visibleCompanies.length <= 12;
+      showAllButton.textContent = showAllCompanies ? 'Show 12 Companies' : 'Show All 100 Companies';
+    }
+
+    function renderFilterPills() {
+      const categories = [
+        ['All', companyDatabase.length],
+        ['Autonomy', companyDatabase.filter(company => company.pillar === 'Autonomy').length],
+        ['Defense & Aerospace', companyDatabase.filter(company => company.pillar === 'Defense & Aerospace').length],
+        ['Defense Software', companyDatabase.filter(company => company.pillar === 'Defense Software').length],
+        ['Non-Pure-Play Manufacturing', companyDatabase.filter(company => company.pillar === 'Non-Pure-Play Manufacturing').length]
+      ];
+      filterPills.innerHTML = '';
+      categories.forEach(([category, count]) => {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'filter-pill';
+        button.textContent = category === 'All' ? `All (${count})` : `${category} (${count})`;
+        button.dataset.category = category;
+        button.setAttribute('aria-pressed', category === activeCategory ? 'true' : 'false');
+        if (category === activeCategory) button.classList.add('active');
+        button.addEventListener('click', () => {
+          activeCategory = category;
+          showAllCompanies = false;
+          renderFilterPills();
+          renderCompanies();
+        });
+        filterPills.appendChild(button);
+      });
+    }
+
+    showAllButton.addEventListener('click', () => {
+      showAllCompanies = !showAllCompanies;
+      renderCompanies();
+    });
+    companySearch.addEventListener('input', renderCompanies);
+    companyGrid.addEventListener('click', event => {
+      const button = event.target.closest('[data-load-company]');
+      if (!button) return;
+      const company = companyDatabase.find(item => item.name === button.dataset.loadCompany);
+      if (!company) return;
+      loadCompanyUnderwriter(company);
+      document.getElementById('startup-underwriter').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+
+    async function loadCompanyDatabase() {
+      try {
+        const response = await fetch('./assets/companies-db.json');
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const database = await response.json();
+        if (!Array.isArray(database) || database.length !== 100) throw new Error('Invalid company database');
+        companyDatabase = database;
+      } catch (error) {
+        companyDatabase = fallbackCompanies;
+      }
+      renderFilterPills();
+      renderCompanies();
+    }
+
+    const startupSearchInput = document.getElementById('startupSearchInput');
+    const startupPitchInput = document.getElementById('startupPitchInput');
+    const startupAutocomplete = document.getElementById('startupAutocomplete');
+    const startupMatchLabel = document.getElementById('startupMatchLabel');
+    const underwriterScore = document.getElementById('underwriterScore');
+    const underwriterArchetype = document.getElementById('underwriterArchetype');
+    const underwriterMemo = document.getElementById('underwriterMemo');
+    const scoreSelectIds = [
+      'unitEconomicsOverride',
+      'supplyChainMoatOverride',
+      'softwareLeverageOverride',
+      'demandVelocityOverride'
+    ];
+    const scoreSelects = scoreSelectIds.map(id => document.getElementById(id));
+    let memoText = '';
+
+    scoreSelects.forEach(select => {
+      for (let score = 0; score <= 25; score += 1) {
+        const option = document.createElement('option');
+        option.value = score;
+        option.textContent = score;
+        select.appendChild(option);
+      }
+      select.addEventListener('change', renderUnderwriter);
+    });
+
+    function getUnderwriterScores() {
+      return {
+        unitEconomics: Number(document.getElementById('unitEconomicsOverride').value),
+        supplyChainMoat: Number(document.getElementById('supplyChainMoatOverride').value),
+        softwareLeverage: Number(document.getElementById('softwareLeverageOverride').value),
+        demandVelocity: Number(document.getElementById('demandVelocityOverride').value)
+      };
+    }
+
+    function setUnderwriterScores(scores) {
+      scoreSelectIds.forEach(id => {
+        document.getElementById(id).value = scores[id.replace('Override', '')];
+      });
+    }
+
+    function renderUnderwriter() {
+      const scores = getUnderwriterScores();
+      const total = Object.values(scores).reduce((sum, value) => sum + value, 0);
+      let archetype;
+      let color;
+
+      if (total >= 80) {
+        archetype = 'Full-Stack Category Leader / Neo-Prime';
+        color = '#34d399';
+      } else if (total >= 70) {
+        archetype = 'Software-Enabled Industrial / Hybrid';
+        color = '#22d3ee';
+      } else {
+        archetype = 'Traditional CapEx-Heavy Hardware';
+        color = '#fbbf24';
+      }
+
+      underwriterScore.textContent = `${total} / 100`;
+      underwriterScore.style.color = color;
+      underwriterArchetype.textContent = archetype;
+      startupMatchLabel.textContent = activeCompany
+        ? 'Model Rubric Score • 100-Company DB'
+        : 'Live Heuristic Estimate';
+
+      const companyName = activeCompany ? activeCompany.name : (startupSearchInput.value.trim() || 'Unknown startup');
+      const riskSummary = activeCompany
+        ? activeCompany.diligenceRisks.join('; ')
+        : 'Validate the bottleneck, proof of recurring revenue, and production evidence.';
+      memoText = `${companyName} — ${total}/100 VC Thesis Fit\nArchetype: ${archetype}\nUnit Economics: ${scores.unitEconomics}/25\nSupply Chain Moat: ${scores.supplyChainMoat}/25\nSoftware Leverage: ${scores.softwareLeverage}/25\nDemand Velocity: ${scores.demandVelocity}/25\nKey diligence risks: ${riskSummary}`;
+      underwriterMemo.innerHTML = `<strong>${companyName} — ${total}/100</strong><br>${archetype}<br><br>${memoText.split('\n').slice(3).join('<br>')}`;
+
+      if (radarChart) radarChart.destroy();
+      radarChart = new Chart(document.getElementById('underwriterRadarChart'), {
+        type: 'radar',
+        data: {
+          labels: ['Unit Economics', 'Supply Chain Moat', 'Software Leverage', 'Demand Velocity'],
+          datasets: [{
+            label: companyName,
+            data: [
+              scores.unitEconomics,
+              scores.supplyChainMoat,
+              scores.softwareLeverage,
+              scores.demandVelocity
+            ],
+            borderColor: color,
+            backgroundColor: `${color}33`,
+            pointBackgroundColor: color,
+            borderWidth: 2
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          scales: {
+            r: {
+              beginAtZero: true,
+              min: 0,
+              max: 25,
+              ticks: { stepSize: 5, backdropColor: 'transparent', color: '#91a2bd' },
+              grid: { color: 'rgba(148, 163, 184, .18)' },
+              angleLines: { color: 'rgba(148, 163, 184, .18)' },
+              pointLabels: { color: '#edf4ff', font: { size: 11 } }
+            }
+          },
+          plugins: { legend: { display: false } }
+        }
+      });
+    }
+
+    function inferUnknownScores() {
+      const text = `${startupSearchInput.value} ${startupPitchInput.value}`.toLowerCase();
+      const scores = {
+        unitEconomics: 12,
+        supplyChainMoat: 12,
+        softwareLeverage: 10,
+        demandVelocity: 12
+      };
+      const add = (key, value) => {
+        scores[key] = Math.min(25, Math.max(0, scores[key] + value));
+      };
+
+      if (/software|ai|data|saas|platform|os\b/.test(text)) {
+        add('softwareLeverage', 8);
+        add('unitEconomics', 3);
+        add('demandVelocity', 2);
+      }
+      if (/factory|manufactur|machine|cnc|hardware|parts/.test(text)) {
+        add('unitEconomics', 3);
+        add('supplyChainMoat', 5);
+        add('softwareLeverage', 2);
+      }
+      if (/defense|aero|military|hypersonic|missile|satellite/.test(text)) {
+        add('supplyChainMoat', 4);
+        add('demandVelocity', 4);
+      }
+      if (/recurring|subscription|maintenance|data revenue/.test(text)) {
+        add('unitEconomics', 4);
+        add('demandVelocity', 2);
+      }
+      if (/prototype|pilot|seed|early stage/.test(text)) {
+        add('demandVelocity', -4);
+      }
+      setUnderwriterScores(scores);
+      renderUnderwriter();
+    }
+
+    function loadCompanyUnderwriter(company) {
+      activeCompany = company;
+      startupSearchInput.value = company.name;
+      startupPitchInput.value = '';
+      startupAutocomplete.innerHTML = '';
+      setUnderwriterScores(company.subScores);
+      renderUnderwriter();
+    }
+
+    function renderAutocomplete() {
+      const query = startupSearchInput.value.trim().toLowerCase();
+      if (!query) {
+        startupAutocomplete.innerHTML = '';
+        return;
+      }
+      const matches = companyDatabase.filter(company =>
+        company.name.toLowerCase().includes(query) ||
+        (company.aliases || []).some(alias => alias.toLowerCase().includes(query))
+      ).slice(0, 8);
+
+      startupAutocomplete.innerHTML = matches.map(company => `
+        <button class="autocomplete-item" type="button" role="option" data-company="${company.name}">
+          <span>${company.name}<br>${company.pillar}</span>
+          <strong>${company.totalScore}</strong>
+        </button>
       `).join('');
     }
 
-    filterCategories.forEach(category => {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'filter-pill';
-      button.textContent = category;
-      button.setAttribute('aria-pressed', category === 'All' ? 'true' : 'false');
-      if (category === 'All') button.classList.add('active');
-      button.addEventListener('click', () => {
-        activeCategory = category;
-        filterPills.querySelectorAll('.filter-pill').forEach(pill => {
-          const active = pill.textContent === category;
-          pill.classList.toggle('active', active);
-          pill.setAttribute('aria-pressed', active ? 'true' : 'false');
-        });
-        renderCompanies();
-      });
-      filterPills.appendChild(button);
+    startupSearchInput.addEventListener('input', () => {
+      activeCompany = null;
+      renderAutocomplete();
+      inferUnknownScores();
     });
-    companySearch.addEventListener('input', renderCompanies);
+    startupPitchInput.addEventListener('input', () => {
+      activeCompany = null;
+      inferUnknownScores();
+    });
+    startupAutocomplete.addEventListener('click', event => {
+      const item = event.target.closest('[data-company]');
+      if (!item) return;
+      const company = companyDatabase.find(entry => entry.name === item.dataset.company);
+      if (company) loadCompanyUnderwriter(company);
+    });
+    document.addEventListener('click', event => {
+      if (!event.target.closest('.underwriter-input-wrap')) startupAutocomplete.innerHTML = '';
+    });
+
+    document.getElementById('copyDiligenceMemo').addEventListener('click', async event => {
+      const button = event.currentTarget;
+      const originalText = button.textContent;
+      try {
+        await navigator.clipboard.writeText(memoText);
+      } catch (error) {
+        const fallback = document.createElement('textarea');
+        fallback.value = memoText;
+        fallback.style.position = 'fixed';
+        fallback.style.opacity = '0';
+        document.body.appendChild(fallback);
+        fallback.select();
+        document.execCommand('copy');
+        fallback.remove();
+      }
+      button.textContent = 'Memo Copied!';
+      setTimeout(() => { button.textContent = originalText; }, 1800);
+    });
+
+    renderFilterPills();
     renderCompanies();
+    loadCompanyDatabase();
+    inferUnknownScores();
 
     const bottleneckStages = [
       {
