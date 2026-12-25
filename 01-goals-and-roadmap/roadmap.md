@@ -35,7 +35,7 @@ The repository explores four connected tracks. Each track has a proposed paper, 
 
 **Working thesis:** Strategic value is concentrated where a component or process is hard to qualify, slow to replace, or essential to a higher-value platform. The supplier may be attractive not because it serves defense, but because it solves a scarce production bottleneck.
 
-**Proposed paper:** *Defense & Aerospace Supply Chains: Bottlenecks, Qualification, and the Supplier Stack*
+**Published paper:** [05 — Defense & Aerospace Supply Chains](../03-explorations/05-defense-and-aerospace-supply-chains.md)
 
 **Questions**
 
