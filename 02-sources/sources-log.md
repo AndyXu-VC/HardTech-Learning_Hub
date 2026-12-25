@@ -5,10 +5,10 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 ## Source #1 — Amca Series C and 2026 PitchBook funding claim
 
 - **Claim as supplied:** On December 14, Los Angeles-based Amca raised a $960M Series C; PitchBook data says U.S. advanced-manufacturing startups raised $155B in 2026, more than twice the sector's total for the prior ten years combined.
-- **Primary link supplied:** None.
-- **Verification status:** **Unverified in this research pass.** An exact-phrase web search did not surface credible coverage of the financing or an attributable PitchBook release. Amca's official website is [amca.com](https://www.amca.com/), but its public homepage alone does not substantiate either number. The PitchBook dataset/report and its definitions were not accessible here.
-- **Research note:** Before citing these figures as fact, obtain the dated announcement or reputable reporting, and the PitchBook source with its category definitions, period, geography, deal-status rules, and comparison methodology. “Raised in 2026” also needs a clear cutoff date if it is a year-to-date figure.
-- **How used in the briefing:** Treated as the user's news hook and a hypothesis to test, not independently established evidence.
+- **Primary link (Amca only):** [Amca press release, December 9, 2026](https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html). Also covered by [Manufacturing Dive via Yahoo Finance](https://finance.yahoo.com/technology/articles/boeing-supplier-raises-960m-plans-170359609.html).
+- **Verification status:** **Amca round: verified. PitchBook figure: still unverified.** The release confirms $960M, made up of $660M in equity led by Andreessen Horowitz and $300M in debt. It is dated December 9, not December 14 as first supplied. The $3.65B valuation comes from press reports and was not found in the release. No attributable PitchBook source for the $155B has been found.
+- **Research note:** Before citing the $155B as fact, obtain the PitchBook source with its category definitions, period, geography, deal-status rules, and comparison methodology. “Raised in 2026” also needs a clear cutoff date if it is a year-to-date figure.
+- **How used in the briefing:** Papers 1 and 5 were written before the Amca round was confirmed, so they still treat both figures as unverified.
 
 ## Recommended starting points
 
@@ -123,7 +123,7 @@ Use this log to distinguish confirmed primary evidence from leads that still nee
 - **Type:** Company description.
 - **Link:** [Amca](https://www.amca.com/)
 - **Why it matters:** Primary source for Amca's public positioning as an engineering system for critical physical industries.
-- **Verification status:** The public homepage does not substantiate the supplied $960M Series C claim or detailed operating model. Obtain a dated financing announcement and independent operating evidence.
+- **Verification status:** The $960M Series C is confirmed by the press release in Source #1. The detailed operating model still needs independent evidence.
 
 ## Source-handling checklist
 
