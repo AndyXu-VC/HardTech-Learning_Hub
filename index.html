@@ -395,6 +395,36 @@
       line-height: 1.55;
     }
     .underwriter-memo strong { color: var(--text); }
+    .attribute-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 14px 0 10px;
+    }
+    .attribute-tag {
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 5px 8px;
+      color: var(--muted);
+      background: rgba(255, 255, 255, .025);
+      font-size: .68rem;
+    }
+    .scoring-formula {
+      margin-top: 10px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, .025);
+      color: var(--muted);
+      font-size: .78rem;
+    }
+    .scoring-formula summary {
+      padding: 10px 12px;
+      cursor: pointer;
+      color: var(--cyan);
+      font-weight: 750;
+    }
+    .formula-breakdown { padding: 0 12px 12px; }
+    .formula-breakdown p { margin: 7px 0 0; }
     .bottleneck-pipeline {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -855,6 +885,11 @@
             <div class="underwriter-label" id="startupMatchLabel">Live Heuristic Estimate</div>
             <p class="underwriter-score" id="underwriterScore">0 / 100</p>
             <p class="underwriter-archetype" id="underwriterArchetype">Traditional CapEx-Heavy Hardware</p>
+            <div class="attribute-tags" id="attributeTags"></div>
+            <details class="scoring-formula" id="scoringFormula">
+              <summary>Scoring Formula</summary>
+              <div class="formula-breakdown" id="formulaBreakdown"></div>
+            </details>
             <div class="underwriter-chart"><canvas id="underwriterRadarChart" aria-label="Startup rubric radar chart"></canvas></div>
             <div class="underwriter-memo" id="underwriterMemo">Enter a company or description to generate a diligence memo.</div>
             <button class="evaluator-button primary" id="copyDiligenceMemo" type="button">Copy Diligence Memo</button>
@@ -1158,12 +1193,13 @@
         aliases: ['advanced manufacturing company of america', 'amca aerospace', 'amca'],
         hq: 'El Segundo, CA',
         pillar: 'Non-Pure-Play Manufacturing',
-        businessModel: 'Software-Enabled Factory / AI Roll-Up',
+        businessModel: 'Software-Enabled Factory / Roll-Up',
+        supplyChainPosition: 'Tier-2/3 Bottleneck Solver',
+        softwareDepth: 'Core AI / Autonomy / OS',
+        tractionStage: 'Scale ($100M+ ARR / Program of Record)',
+        hasCertifiedMoat: true,
+        isDualUse: true,
         fundingHighlight: '$960M Series C ($3.65B valuation)',
-        subScores: { unitEconomics: 21, supplyChainMoat: 25, softwareLeverage: 21, demandVelocity: 24 },
-        totalScore: 91,
-        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
-        closestComp: 'Hadrian / TransDigm (AI-Enhanced)',
         thesisSummary: 'AI-enabled roll-up and modernization of Tier-2/3 defense/aero parts suppliers.',
         diligenceRisks: ['Post-merger integration execution', 'Capital intensity and debt service management']
       },
@@ -1172,12 +1208,13 @@
         aliases: ['hadrian'],
         hq: 'Torrance, CA',
         pillar: 'Non-Pure-Play Manufacturing',
-        businessModel: 'Automated Precision Factory',
+        businessModel: 'Software-Enabled Factory / Roll-Up',
+        supplyChainPosition: 'Tier-2/3 Bottleneck Solver',
+        softwareDepth: 'Heavy Automation / Digital Twin',
+        tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
+        hasCertifiedMoat: true,
+        isDualUse: true,
         fundingHighlight: 'Automated CNC factory platform',
-        subScores: { unitEconomics: 19, supplyChainMoat: 21, softwareLeverage: 21, demandVelocity: 11 },
-        totalScore: 72,
-        valuationMultipleBand: '5x-8x Hybrid Industrial-Tech Multiple',
-        closestComp: 'Hadrian / TransDigm (AI-Enhanced)',
         thesisSummary: 'Automated precision CNC factories for space and defense hardware.',
         diligenceRisks: ['Factory utilization and yield', 'Repeat-customer qualification']
       },
@@ -1187,11 +1224,12 @@
         hq: 'Costa Mesa, CA',
         pillar: 'Autonomy',
         businessModel: 'Full-Stack Neo-Prime',
+        supplyChainPosition: 'Final System Integrator',
+        softwareDepth: 'Core AI / Autonomy / OS',
+        tractionStage: 'Scale ($100M+ ARR / Program of Record)',
+        hasCertifiedMoat: true,
+        isDualUse: true,
         fundingHighlight: 'Lattice OS and autonomous systems',
-        subScores: { unitEconomics: 22, supplyChainMoat: 24, softwareLeverage: 24, demandVelocity: 23 },
-        totalScore: 93,
-        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
-        closestComp: 'Shield AI / Applied Intuition',
         thesisSummary: 'Autonomous defense systems, drones, and Lattice OS.',
         diligenceRisks: ['Field reliability and production scaling', 'Contract concentration']
       },
@@ -1200,12 +1238,13 @@
         aliases: ['shield ai', 'shieldai'],
         hq: 'San Diego, CA',
         pillar: 'Autonomy',
-        businessModel: 'Autonomy Software Stack',
+        businessModel: 'Full-Stack Neo-Prime',
+        supplyChainPosition: 'Final System Integrator',
+        softwareDepth: 'Core AI / Autonomy / OS',
+        tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
+        hasCertifiedMoat: true,
+        isDualUse: true,
         fundingHighlight: 'Hivemind AI pilot',
-        subScores: { unitEconomics: 21, supplyChainMoat: 22, softwareLeverage: 25, demandVelocity: 20 },
-        totalScore: 88,
-        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
-        closestComp: 'Shield AI / Applied Intuition',
         thesisSummary: 'Hivemind AI pilot for GPS- and comms-denied autonomous aircraft.',
         diligenceRisks: ['Degraded-environment reliability', 'Defense contract conversion']
       },
@@ -1214,12 +1253,13 @@
         aliases: ['castelion'],
         hq: 'El Segundo, CA',
         pillar: 'Defense & Aerospace',
-        businessModel: 'Rapid Manufacturing Prime',
+        businessModel: 'Full-Stack Neo-Prime',
+        supplyChainPosition: 'Final System Integrator',
+        softwareDepth: 'Heavy Automation / Digital Twin',
+        tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
+        hasCertifiedMoat: true,
+        isDualUse: false,
         fundingHighlight: 'Affordable hypersonic strike systems',
-        subScores: { unitEconomics: 16, supplyChainMoat: 24, softwareLeverage: 18, demandVelocity: 18 },
-        totalScore: 76,
-        valuationMultipleBand: '5x-8x Hybrid Industrial-Tech Multiple',
-        closestComp: 'SpaceX / L3Harris',
         thesisSummary: 'Rapidly manufactured, low-cost hypersonic strike missiles.',
         diligenceRisks: ['Qualification and test schedule', 'Production and customer concentration']
       },
@@ -1228,12 +1268,13 @@
         aliases: ['palantir'],
         hq: 'Denver, CO',
         pillar: 'Defense Software',
-        businessModel: 'Defense OS',
+        businessModel: 'Pure Software / AI OS',
+        supplyChainPosition: 'Final System Integrator',
+        softwareDepth: 'Core AI / Autonomy / OS',
+        tractionStage: 'Scale ($100M+ ARR / Program of Record)',
+        hasCertifiedMoat: true,
+        isDualUse: true,
         fundingHighlight: 'Gotham, Foundry, and AIP',
-        subScores: { unitEconomics: 24, supplyChainMoat: 22, softwareLeverage: 25, demandVelocity: 25 },
-        totalScore: 96,
-        valuationMultipleBand: '7x-10x Hybrid Industrial-Tech Multiple',
-        closestComp: 'Palantir / C3.ai',
         thesisSummary: 'Gotham, Foundry, and AIP battlefield and industrial operating systems.',
         diligenceRisks: ['Procurement conversion', 'Data security and adoption']
       }
@@ -1353,6 +1394,9 @@
     const underwriterScore = document.getElementById('underwriterScore');
     const underwriterArchetype = document.getElementById('underwriterArchetype');
     const underwriterMemo = document.getElementById('underwriterMemo');
+    const attributeTags = document.getElementById('attributeTags');
+    const formulaBreakdown = document.getElementById('formulaBreakdown');
+    const scoringFormula = document.getElementById('scoringFormula');
     const scoreSelectIds = [
       'unitEconomicsOverride',
       'supplyChainMoatOverride',
@@ -1387,6 +1431,55 @@
       });
     }
 
+    function calculateCompanyScore(company) {
+      const businessModelPoints = {
+        'Pure Software / AI OS': 24,
+        'Full-Stack Neo-Prime': 20,
+        'Software-Enabled Factory / Roll-Up': 19,
+        'Hardware-as-a-Service': 17,
+        'Pure Hardware / Materials': 11
+      };
+      const supplyChainPoints = {
+        'Tier-2/3 Bottleneck Solver': 21,
+        'Critical Sub-System / Propulsion': 18,
+        'Final System Integrator': 15,
+        'Commodity / Early Materials': 10
+      };
+      const softwareDepthPoints = {
+        'Core AI / Autonomy / OS': 24,
+        'Heavy Automation / Digital Twin': 19,
+        'Supporting Firmware / Analytics': 14,
+        'Minimal Software': 9
+      };
+      const tractionStagePoints = {
+        'Scale ($100M+ ARR / Program of Record)': 23,
+        'Growth (Series B/C+ / Active DoD Contracts)': 18,
+        'Emerging (Series A / Pilots)': 13,
+        'Early R&D (Seed / Pre-Revenue)': 8
+      };
+
+      const unitEconomicsBase = businessModelPoints[company.businessModel];
+      const supplyChainMoatBase = supplyChainPoints[company.supplyChainPosition];
+      const softwareLeverage = softwareDepthPoints[company.softwareDepth];
+      const demandVelocityBase = tractionStagePoints[company.tractionStage];
+      const unitEconomics = Math.min(25, unitEconomicsBase + (company.isDualUse ? 1 : 0));
+      const supplyChainMoat = Math.min(25, supplyChainMoatBase + (company.hasCertifiedMoat ? 4 : 0));
+      const demandVelocity = Math.min(25, demandVelocityBase + (company.isDualUse ? 2 : 0));
+      const subScores = { unitEconomics, supplyChainMoat, softwareLeverage, demandVelocity };
+      const totalScore = Object.values(subScores).reduce((sum, score) => sum + score, 0);
+
+      return {
+        subScores,
+        totalScore,
+        breakdown: {
+          unitEconomics: `${unitEconomicsBase} business model + ${company.isDualUse ? 1 : 0} dual-use`,
+          supplyChainMoat: `${supplyChainMoatBase} supply position + ${company.hasCertifiedMoat ? 4 : 0} certified moat`,
+          softwareLeverage: `${softwareLeverage} software depth`,
+          demandVelocity: `${demandVelocityBase} traction stage + ${company.isDualUse ? 2 : 0} dual-use`
+        }
+      };
+    }
+
     function renderUnderwriter() {
       const scores = getUnderwriterScores();
       const total = Object.values(scores).reduce((sum, value) => sum + value, 0);
@@ -1410,6 +1503,28 @@
       startupMatchLabel.textContent = activeCompany
         ? 'Model Rubric Score • 100-Company DB'
         : 'Live Heuristic Estimate';
+
+      if (activeCompany) {
+        const modelScore = calculateCompanyScore(activeCompany);
+        attributeTags.innerHTML = [
+          activeCompany.businessModel,
+          activeCompany.supplyChainPosition,
+          activeCompany.tractionStage.replace(' ($100M+ ARR / Program of Record)', ' Stage'),
+          activeCompany.isDualUse ? 'Dual-Use' : 'Defense-Only'
+        ].map(tag => `<span class="attribute-tag">${tag}</span>`).join('');
+        formulaBreakdown.innerHTML = `
+          <p><strong>Unit Economics:</strong> ${modelScore.breakdown.unitEconomics} = ${modelScore.subScores.unitEconomics}/25</p>
+          <p><strong>Supply Chain Moat:</strong> ${modelScore.breakdown.supplyChainMoat} = ${modelScore.subScores.supplyChainMoat}/25</p>
+          <p><strong>Software Leverage:</strong> ${modelScore.breakdown.softwareLeverage} = ${modelScore.subScores.softwareLeverage}/25</p>
+          <p><strong>Demand Velocity:</strong> ${modelScore.breakdown.demandVelocity} = ${modelScore.subScores.demandVelocity}/25</p>
+          <p><strong>Total:</strong> ${modelScore.totalScore}/100</p>
+        `;
+        scoringFormula.hidden = false;
+      } else {
+        attributeTags.innerHTML = '';
+        formulaBreakdown.innerHTML = '';
+        scoringFormula.hidden = true;
+      }
 
       const companyName = activeCompany ? activeCompany.name : (startupSearchInput.value.trim() || 'Unknown startup');
       const riskSummary = activeCompany
@@ -1498,7 +1613,7 @@
       startupSearchInput.value = company.name;
       startupPitchInput.value = '';
       startupAutocomplete.innerHTML = '';
-      setUnderwriterScores(company.subScores);
+      setUnderwriterScores(calculateCompanyScore(company).subScores);
       renderUnderwriter();
     }
 
@@ -1516,7 +1631,7 @@
       startupAutocomplete.innerHTML = matches.map(company => `
         <button class="autocomplete-item" type="button" role="option" data-company="${company.name}">
           <span>${company.name}<br>${company.pillar}</span>
-          <strong>${company.totalScore}</strong>
+          <strong>${calculateCompanyScore(company).totalScore}</strong>
         </button>
       `).join('');
     }
