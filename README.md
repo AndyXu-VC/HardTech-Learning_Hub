@@ -34,9 +34,9 @@ The deeper question is not whether “manufacturing is back.” It is which phys
 - [04 — Autonomy: Edge AI and Autonomous Factories](./03-explorations/04-autonomy-edge-ai-and-autonomous-factories.md) — attritable systems, GPS-denied edge AI, and autonomous manufacturing
 - [05 — Defense & Aerospace Supply Chains](./03-explorations/05-defense-and-aerospace-supply-chains.md) — primes, neo-primes, Tier-2/3 bottlenecks, reindustrialization, and a synthesis across Papers 1–5
 
-### Upcoming explorations
+### Open questions by pillar
 
-The roadmap tracks the next papers and the questions they will answer:
+All five papers are published. The roadmap tracks the questions still open for each pillar:
 
 - [Autonomy: systems, edge AI, and the factory loop](./01-goals-and-roadmap/roadmap.md#autonomy)
 - [Defense & Aerospace: bottlenecks and the supplier stack](./01-goals-and-roadmap/roadmap.md#defense--aerospace)

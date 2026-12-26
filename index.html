@@ -960,12 +960,12 @@
             </div>
             <div class="control">
               <label for="margin">Hardware gross margin <output id="marginOut">35%</output></label>
-              <input id="margin" type="range" min="10" max="70" value="35" step="1">
+              <input id="margin" type="range" min="10" max="80" value="35" step="1">
               <p class="control-help">The share of hardware sales left after direct production costs such as labor and materials.</p>
             </div>
             <div class="control">
               <label for="attach">Software attach rate <output id="attachOut">25%</output></label>
-              <input id="attach" type="range" min="0" max="80" value="25" step="1">
+              <input id="attach" type="range" min="0" max="100" value="25" step="1">
               <p class="control-help">The share of factory customers that also buy recurring software or digital services.</p>
             </div>
             <div class="control">
@@ -1531,7 +1531,7 @@
         ? activeCompany.diligenceRisks.join('; ')
         : 'Validate the bottleneck, proof of recurring revenue, and production evidence.';
       memoText = `${companyName} — ${total}/100 VC Thesis Fit\nArchetype: ${archetype}\nUnit Economics: ${scores.unitEconomics}/25\nSupply Chain Moat: ${scores.supplyChainMoat}/25\nSoftware Leverage: ${scores.softwareLeverage}/25\nDemand Velocity: ${scores.demandVelocity}/25\nKey diligence risks: ${riskSummary}`;
-      underwriterMemo.innerHTML = `<strong>${companyName} — ${total}/100</strong><br>${archetype}<br><br>${memoText.split('\n').slice(3).join('<br>')}`;
+      underwriterMemo.innerHTML = `<strong>${companyName} — ${total}/100</strong><br>${archetype}<br><br>${memoText.split('\n').slice(2).join('<br>')}`;
 
       if (radarChart) radarChart.destroy();
       radarChart = new Chart(document.getElementById('underwriterRadarChart'), {
