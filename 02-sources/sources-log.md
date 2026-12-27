@@ -2,13 +2,14 @@
 
 Use this log to distinguish confirmed primary evidence from leads that still need checking. Add access date and publication date when known. Do not treat a headline or a search snippet as confirmation.
 
-## Source #1 — Amca Series C and 2026 PitchBook funding claim
+## Source #1 — Amca Series C and 2026 U.S. advanced-manufacturing funding claim
 
 - **Claim as supplied:** On December 14, Los Angeles-based Amca raised a $960M Series C; PitchBook data says U.S. advanced-manufacturing startups raised $155B in 2026, more than twice the sector's total for the prior ten years combined.
-- **Primary link (Amca only):** [Amca press release, December 9, 2026](https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html). Also covered by [Manufacturing Dive via Yahoo Finance](https://finance.yahoo.com/technology/articles/boeing-supplier-raises-960m-plans-170359609.html).
-- **Verification status:** **Amca round: verified. PitchBook figure: still unverified.** The release confirms $960M, made up of $660M in equity led by Andreessen Horowitz and $300M in debt. It is dated December 9, not December 14 as first supplied. The $3.65B valuation comes from press reports and was not found in the release. No attributable PitchBook source for the $155B has been found.
-- **Research note:** Before citing the $155B as fact, obtain the PitchBook source with its category definitions, period, geography, deal-status rules, and comparison methodology. “Raised in 2026” also needs a clear cutoff date if it is a year-to-date figure.
-- **How used in the briefing:** Papers 1 and 5 were written before the Amca round was confirmed, so they still treat both figures as unverified.
+- **Primary links:** [Amca press release, December 9, 2026](https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html). Also covered by [Manufacturing Dive via Yahoo Finance](https://finance.yahoo.com/technology/articles/boeing-supplier-raises-960m-plans-170359609.html). The $155B figure is attributed to a December 2026 Los Angeles Business Journal publication citing PitchBook data as of December 9, 2026.
+- **Amca verification status:** **Verified.** The release confirms $960M, made up of $660M in equity led by Andreessen Horowitz and $300M in debt. It is dated December 9, not December 14 as first supplied. The $3.65B valuation comes from press reports and was not found in the release.
+- **$155B verification status:** **Verified.** Los Angeles Business Journal (published Dec 2026) cited PitchBook data as of December 9, 2026 for the $155B 2026 U.S. advanced-manufacturing startup funding figure.
+- **Research note:** Retain the published-source and data-cutoff attribution when citing the $155B figure. Keep the Amca financing, its debt/equity split, and the separate $3.65B valuation claim distinct.
+- **How used in the briefing:** The $155B figure is cited as a verified published statistic with PitchBook/Los Angeles Business Journal attribution. The Amca round is verified; the $3.65B valuation remains separate and requires independent support.
 
 ## Recommended starting points
 

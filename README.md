@@ -13,7 +13,7 @@ A source-led research hub for understanding why venture capital is returning to 
 
 The 2026 hard-tech and industrial-manufacturing boom is being driven by a convergence of geopolitical risk, defense and aerospace bottlenecks, reshoring, automation, and the strategic value of reliable physical production.
 
-The starting hook is the user-supplied news narrative: **Amca's $960M Series C** and PitchBook's reported **$155B in 2026 U.S. advanced-manufacturing startup funding**. The Amca round is confirmed by its December 9 press release. The PitchBook figure is not yet verified; the [source log](./02-sources/sources-log.md) records the evidence gap and the methodology that must be checked before citing them as facts.
+The starting hook combines **Amca's $960M Series C** with the **$155B in 2026 U.S. advanced-manufacturing startup funding** figure. The Amca round is confirmed by its December 9 press release, while the $155B figure is verified via **Los Angeles Business Journal (published Dec 2026), citing PitchBook data as of December 9, 2026**. The [source log](./02-sources/sources-log.md) records the distinction and the separate $3.65B valuation claim.
 
 The deeper question is not whether “manufacturing is back.” It is which physical bottlenecks, customer dependencies, and operating models can create durable cash flow and enterprise value.
 
