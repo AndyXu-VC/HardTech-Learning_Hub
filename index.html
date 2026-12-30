@@ -1490,8 +1490,8 @@
         const yScale = chart.scales.y;
         if (!xScale || !yScale) return;
 
-        const xCenter = xScale.getPixelForValue(25);
-        const yCenter = yScale.getPixelForValue(25);
+        const xCenter = xScale.getPixelForValue(32);
+        const yCenter = yScale.getPixelForValue(32);
         const context = chart.ctx;
         context.save();
         context.strokeStyle = 'rgba(148, 163, 184, .28)';
@@ -1524,19 +1524,29 @@
         'Defense & Aerospace': '#f59e0b',
         'Defense Software': '#8b5cf6'
       };
+      function nameJitter(name) {
+        const hash = Array.from(name).reduce((sum, character) =>
+          ((sum * 31) + character.charCodeAt(0)) >>> 0, 0
+        );
+        const signed = (hash % 91) / 90 * 0.9 - 0.45;
+        return Math.abs(signed) < 0.05 ? 0.05 : signed;
+      }
       const datasets = Object.entries(pillarStyles).map(([pillar, color]) => ({
         label: pillar,
         data: companyDatabase
           .filter(company => company.pillar === pillar)
           .map(company => {
             const scores = calculateCompanyScore(company);
+            const jitter = nameJitter(company.name);
             return {
-              x: scores.subScores.softwareLeverage + scores.subScores.demandVelocity,
-              y: scores.subScores.supplyChainMoat + scores.subScores.unitEconomics,
+              x: scores.subScores.softwareLeverage + scores.subScores.demandVelocity + jitter,
+              y: scores.subScores.supplyChainMoat + scores.subScores.unitEconomics - jitter,
+              trueX: scores.subScores.softwareLeverage + scores.subScores.demandVelocity,
+              trueY: scores.subScores.supplyChainMoat + scores.subScores.unitEconomics,
               company
             };
           }),
-        backgroundColor: color,
+        backgroundColor: color + 'D9',
         borderColor: color,
         pointRadius: 5,
         pointHoverRadius: 8,
@@ -1562,21 +1572,21 @@
                 label: item => {
                   const company = item.raw.company;
                   const score = calculateCompanyScore(company).totalScore;
-                  return `${score}/100 • ${company.businessModel} — Click to Underwrite`;
+                  return `${item.raw.trueX}, ${item.raw.trueY} • ${score}/100 • ${company.businessModel} — Click to Underwrite`;
                 }
               }
             }
           },
           scales: {
             x: {
-              min: 0,
+              min: 15,
               max: 50,
               title: { display: true, text: 'Software & Commercial Velocity →', color: '#91a2bd' },
               grid: { color: 'rgba(148, 163, 184, .12)' },
               ticks: { color: '#91a2bd' }
             },
             y: {
-              min: 0,
+              min: 15,
               max: 50,
               title: { display: true, text: 'Physical Moat & Unit Economics →', color: '#91a2bd' },
               grid: { color: 'rgba(148, 163, 184, .12)' },
