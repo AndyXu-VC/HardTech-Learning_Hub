@@ -1362,7 +1362,7 @@
     function companySearchText(company) {
       return [
         company.name,
-        ...(company.aliases || []),
+        ...(Array.isArray(company.aliases) ? company.aliases : []),
         company.pillar,
         company.businessModel,
         company.fundingHighlight,
@@ -1594,7 +1594,9 @@
       };
     }
 
-    function renderUnderwriter() {
+    function renderUnderwriter(primaryCompany = activeCompany, compareCompany = comparisonCompany) {
+      activeCompany = primaryCompany;
+      comparisonCompany = compareCompany;
       const scores = getUnderwriterScores();
       const total = Object.values(scores).reduce((sum, value) => sum + value, 0);
       let archetype;
@@ -1649,7 +1651,7 @@
 
       const companyName = activeCompany ? activeCompany.name : (startupSearchInput.value.trim() || 'Unknown startup');
       const riskSummary = activeCompany
-        ? activeCompany.diligenceRisks.join('; ')
+        ? (Array.isArray(activeCompany.diligenceRisks) ? activeCompany.diligenceRisks : []).join('; ') || 'Validate the core diligence risks.'
         : 'Validate the bottleneck, proof of recurring revenue, and production evidence.';
       const primaryModel = activeCompany ? calculateCompanyScore(activeCompany) : null;
       const comparisonModel = comparisonCompany ? calculateCompanyScore(comparisonCompany) : null;
@@ -1726,7 +1728,11 @@
         ['Software Leverage', primaryModel.subScores.softwareLeverage, comparisonModel.subScores.softwareLeverage],
         ['Demand Velocity', primaryModel.subScores.demandVelocity, comparisonModel.subScores.demandVelocity]
       ];
-      deltaStrip.innerHTML = rows.map(([label, primary, comparison]) => {
+      deltaStrip.innerHTML = `
+        <div class="delta-pill" style="grid-column:1/-1;background:rgba(34,211,238,.07);">
+          <strong style="margin:0;color:var(--text)">${activeCompany.name} (${primaryModel.totalScore}/100) vs. ${comparisonCompany.name} (${comparisonModel.totalScore}/100)</strong>
+        </div>
+      ` + rows.map(([label, primary, comparison]) => {
         const delta = primary - comparison;
         const tone = delta > 0 ? 'positive' : delta < 0 ? 'negative' : 'neutral';
         const sign = delta > 0 ? '+' : '';
@@ -1777,7 +1783,7 @@
       startupPitchInput.value = '';
       startupAutocomplete.innerHTML = '';
       setUnderwriterScores(calculateCompanyScore(company).subScores);
-      renderUnderwriter();
+      renderUnderwriter(activeCompany, comparisonCompany);
       if (updateUrl) updateCompanyUrl();
     }
 
@@ -1789,7 +1795,9 @@
       }
       const matches = companyDatabase.filter(company =>
         company.name.toLowerCase().includes(query) ||
-        (company.aliases || []).some(alias => alias.toLowerCase().includes(query))
+        (Array.isArray(company.aliases) ? company.aliases : []).some(alias =>
+          String(alias || '').toLowerCase().includes(query)
+        )
       ).slice(0, 8);
 
       startupAutocomplete.innerHTML = matches.map(company => `
@@ -1819,10 +1827,10 @@
       if (company) loadCompanyUnderwriter(company);
     });
     compareCompanySelect.addEventListener('change', () => {
-      comparisonCompany = compareCompanySelect.value
-        ? companyDatabase.find(company => company.name === compareCompanySelect.value)
+      const selectedCompany = compareCompanySelect.value
+        ? companyDatabase.find(company => company.name.toLowerCase() === compareCompanySelect.value.toLowerCase())
         : null;
-      renderUnderwriter();
+      renderUnderwriter(activeCompany, selectedCompany);
       updateCompanyUrl();
     });
     document.addEventListener('click', event => {

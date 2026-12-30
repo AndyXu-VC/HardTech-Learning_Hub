@@ -1,2629 +1,2479 @@
 [
-    {
-        "name":  "Amca",
-        "aliases":  [
-                        "advanced manufacturing company of america",
-                        "amca aerospace",
-                        "amca"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "Lightspeed Venture Partners"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html",
-        "fundingHighlight":  "$960M Series C ($3.65B valuation, led by a16z \u0026 Lightspeed)",
-        "thesisSummary":  "AI-enabled roll-up and modernization of Tier-2/3 defense/aero parts suppliers",
-        "diligenceRisks":  [
-                               "Post-merger integration execution across multiple acquired legacy machine shops",
-                               "Capital intensity and debt service management"
-                           ]
-    },
-    {
-        "name":  "Hadrian",
-        "aliases":  [
-                        "hadrian",
-                        "hadrian"
-                    ],
-        "hq":  "Torrance, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Founders Fund",
-                             "a16z"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://hadrian.co/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Automated precision CNC factories for space and defense hardware",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Re:Build Manufacturing",
-        "aliases":  [
-                        "re:build manufacturing",
-                        "rebuildmanufacturing"
-                    ],
-        "hq":  "Framingham, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Industrial manufacturing conglomerate scaling domestic production",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "VulcanForms",
-        "aliases":  [
-                        "vulcanforms",
-                        "vulcanforms"
-                    ],
-        "hq":  "Burlington, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Foundry",
-                             "Eclipse",
-                             "Lockheed Martin Ventures"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://vulcanforms.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Industrial-scale digital metal additive manufacturing",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Divergent",
-        "aliases":  [
-                        "divergent",
-                        "divergent"
-                    ],
-        "hq":  "Torrance, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Lux Capital",
-                             "Founders Fund"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.divergent3d.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Adaptive production software and 3D-printed aerospace/auto structures",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Rangeview",
-        "aliases":  [
-                        "rangeview",
-                        "rangeview"
-                    ],
-        "hq":  "San Leandro, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Digital investment casting foundry printing superalloy patterns without hard tooling",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Arda Industries",
-        "aliases":  [
-                        "arda industries",
-                        "ardaindustries"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI agents generating assembly plans and updating manufacturing lines",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Bright Machines",
-        "aliases":  [
-                        "bright machines",
-                        "brightmachines"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Software-defined robotic assembly lines",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Velo3D",
-        "aliases":  [
-                        "velo3d",
-                        "velo3d"
-                    ],
-        "hq":  "Fremont, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Support-free metal 3D printing for aerospace and rocket components",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Formlabs",
-        "aliases":  [
-                        "formlabs",
-                        "formlabs"
-                    ],
-        "hq":  "Somerville, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-throughput industrial 3D printing ecosystem",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Carbon",
-        "aliases":  [
-                        "carbon",
-                        "carbon"
-                    ],
-        "hq":  "Redwood City, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Digital Light Synthesis polymer manufacturing",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Desktop Metal",
-        "aliases":  [
-                        "desktop metal",
-                        "desktopmetal"
-                    ],
-        "hq":  "Burlington, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Binder-jetting additive metal mass production",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Markforged",
-        "aliases":  [
-                        "markforged",
-                        "markforged"
-                    ],
-        "hq":  "Waltham, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Industrial carbon-fiber and metal 3D printing",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "SendCutSend",
-        "aliases":  [
-                        "sendcutsend",
-                        "sendcutsend"
-                    ],
-        "hq":  "Reno, NV",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Hardware-as-a-Service",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Instant-quote automated sheet metal and CNC fabrication",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Freeform",
-        "aliases":  [
-                        "freeform",
-                        "freeform"
-                    ],
-        "hq":  "Hawthorne, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Software-Enabled Factory / Roll-Up",
-        "supplyChainPosition":  "Tier-2/3 Bottleneck Solver",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Founders Fund",
-                             "AE Industrial Partners"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://freeform.co/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous multi-laser metal 3D printing factories",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Foundation Alloy",
-        "aliases":  [
-                        "foundation alloy",
-                        "foundationalloy"
-                    ],
-        "hq":  "Boston, MA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-performance metal alloy design and parts manufacturing",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Cambium",
-        "aliases":  [
-                        "cambium",
-                        "cambium"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Biomaterial and advanced defense composite manufacturing",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Redwood Materials",
-        "aliases":  [
-                        "redwood materials",
-                        "redwoodmaterials"
-                    ],
-        "hq":  "Carson City, NV",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Amazon Climate Pledge Fund",
-                             "Goldman Sachs"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.redwoodmaterials.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Closed-loop battery recycling and domestic cathode/anode refining",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "KoBold Metals",
-        "aliases":  [
-                        "kobold metals",
-                        "koboldmetals"
-                    ],
-        "hq":  "Berkeley, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "Breakthrough Energy Ventures"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.koboldmetals.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-driven exploration for critical battery and defense minerals",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Electra",
-        "aliases":  [
-                        "electra",
-                        "electra"
-                    ],
-        "hq":  "Boulder, CO",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Electrochemical low-temperature pure iron refining",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Hertha Metals",
-        "aliases":  [
-                        "hertha metals",
-                        "herthametals"
-                    ],
-        "hq":  "Houston, TX",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Single-step clean steel and high-purity iron production",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "General Flash",
-        "aliases":  [
-                        "general flash",
-                        "generalflash"
-                    ],
-        "hq":  "Houston, TX",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Commodity / Early Materials",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Solid-state flash electrolysis converting oxides into critical metals",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Valar Atomics",
-        "aliases":  [
-                        "valar atomics",
-                        "valaratomics"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Mass-manufactured modular nuclear fission reactors for industrial energy",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Instrumental",
-        "aliases":  [
-                        "instrumental",
-                        "instrumental"
-                    ],
-        "hq":  "Palo Alto, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI manufacturing quality optimization and failure discovery",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Sight Machine",
-        "aliases":  [
-                        "sight machine",
-                        "sightmachine"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Non-Pure-Play Manufacturing",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Industrial AI data platform and factory digital twins",
-        "diligenceRisks":  [
-                               "Capex, utilization, and working-capital execution",
-                               "Quality certification and repeat-customer retention"
-                           ]
-    },
-    {
-        "name":  "Anduril",
-        "aliases":  [
-                        "anduril",
-                        "anduril"
-                    ],
-        "hq":  "Costa Mesa, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Founders Fund",
-                             "Andreessen Horowitz (a16z)"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.anduril.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous defense systems, drones, and Lattice OS",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Shield AI",
-        "aliases":  [
-                        "shield ai",
-                        "shieldai"
-                    ],
-        "hq":  "San Diego, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "5Y Capital"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://shield.ai/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Hivemind AI pilot for GPS- and comms-denied autonomous aircraft",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Saronic",
-        "aliases":  [
-                        "saronic",
-                        "saronic"
-                    ],
-        "hq":  "Austin, TX",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "General Catalyst"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.saronic.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous surface vessels and naval shipbuilding",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Skydio",
-        "aliases":  [
-                        "skydio",
-                        "skydio"
-                    ],
-        "hq":  "San Mateo, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "IVP"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.skydio.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous computer-vision defense and enterprise drones",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Helsing",
-        "aliases":  [
-                        "helsing",
-                        "helsing"
-                    ],
-        "hq":  "Munich, Germany",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "European defense AI and autonomous strike drones",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Quantum Systems",
-        "aliases":  [
-                        "quantum systems",
-                        "quantumsystems"
-                    ],
-        "hq":  "Gilching, Germany",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Multi-domain AI reconnaissance and eVTOL drones",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Forterra",
-        "aliases":  [
-                        "forterra",
-                        "forterra"
-                    ],
-        "hq":  "Clarksburg, MD",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous ground vehicle systems for defense and logistics",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Overland AI",
-        "aliases":  [
-                        "overland ai",
-                        "overlandai"
-                    ],
-        "hq":  "Seattle, WA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Off-road autonomous ground vehicles for military operations",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Saildrone",
-        "aliases":  [
-                        "saildrone",
-                        "saildrone"
-                    ],
-        "hq":  "Alameda, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous ocean surveillance and maritime data vessels",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Neros Technologies",
-        "aliases":  [
-                        "neros technologies",
-                        "nerostechnologies"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-volume FPV drones and autonomous interceptors",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Performance Drone Works (PDW)",
-        "aliases":  [
-                        "performance drone works (pdw)",
-                        "performancedroneworkspdw"
-                    ],
-        "hq":  "Huntsville, AL",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Tactical military drone manufacturing",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Merlin",
-        "aliases":  [
-                        "merlin",
-                        "merlin"
-                    ],
-        "hq":  "Boston, MA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous flight pilot systems for military transport aircraft",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "TEKEVER",
-        "aliases":  [
-                        "tekever",
-                        "tekever"
-                    ],
-        "hq":  "Lisbon, Portugal",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Long-endurance autonomous surveillance drones",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "STARK Defence",
-        "aliases":  [
-                        "stark defence",
-                        "starkdefence"
-                    ],
-        "hq":  "Berlin, Germany",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-enabled unmanned systems and munitions production",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "HavocAI",
-        "aliases":  [
-                        "havocai",
-                        "havocai"
-                    ],
-        "hq":  "Providence, RI",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Collaborative autonomous maritime vessels",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Harmattan AI",
-        "aliases":  [
-                        "harmattan ai",
-                        "harmattanai"
-                    ],
-        "hq":  "Paris, France",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-powered autonomous defense systems",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Allen Control Systems",
-        "aliases":  [
-                        "allen control systems",
-                        "allencontrolsystems"
-                    ],
-        "hq":  "Austin, TX",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous robotic counter-drone weapon stations",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Gecko Robotics",
-        "aliases":  [
-                        "gecko robotics",
-                        "geckorobotics"
-                    ],
-        "hq":  "Pittsburgh, PA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Wall-climbing industrial/defense inspection robots and AI",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Applied Intuition",
-        "aliases":  [
-                        "applied intuition",
-                        "appliedintuition"
-                    ],
-        "hq":  "Mountain View, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "Lux Capital"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.appliedintuition.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomy simulation and vehicle operating systems",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Figure AI",
-        "aliases":  [
-                        "figure ai",
-                        "figureai"
-                    ],
-        "hq":  "Sunnyvale, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Microsoft",
-                             "OpenAI Startup Fund"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.figure.ai/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "General-purpose humanoid robots for manufacturing",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Agility Robotics",
-        "aliases":  [
-                        "agility robotics",
-                        "agilityrobotics"
-                    ],
-        "hq":  "Salem, OR",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Amazon Industrial Innovation Fund",
-                             "DCVC"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.agilityrobotics.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Digit bipedal robots for factory and warehouse logistics",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Apptronik",
-        "aliases":  [
-                        "apptronik",
-                        "apptronik"
-                    ],
-        "hq":  "Austin, TX",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Apollo humanoid robots for industrial workflows",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Covariant",
-        "aliases":  [
-                        "covariant",
-                        "covariant"
-                    ],
-        "hq":  "Emeryville, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI robotics foundation models for automated manipulation",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Zipline",
-        "aliases":  [
-                        "zipline",
-                        "zipline"
-                    ],
-        "hq":  "South San Francisco, CA",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous commercial and medical drone logistics",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "Beta Technologies",
-        "aliases":  [
-                        "beta technologies",
-                        "betatechnologies"
-                    ],
-        "hq":  "South Burlington, VT",
-        "pillar":  "Autonomy",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "All-electric autonomous-ready aircraft and charging infrastructure",
-        "diligenceRisks":  [
-                               "Field reliability and degraded-environment performance",
-                               "Contract concentration and production scaling"
-                           ]
-    },
-    {
-        "name":  "SpaceX",
-        "aliases":  [
-                        "spacex",
-                        "spacex"
-                    ],
-        "hq":  "Hawthorne, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Reusable orbital launch and Starlink communications",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Castelion",
-        "aliases":  [
-                        "castelion",
-                        "castelion"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "Lavrock Ventures"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://castelion.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Rapidly manufactured, low-cost hypersonic strike missiles",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Impulse Space",
-        "aliases":  [
-                        "impulse space",
-                        "impulsespace"
-                    ],
-        "hq":  "Redondo Beach, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Founders Fund",
-                             "Lux Capital"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.impulsespace.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-agility orbital transfer vehicles and in-space logistics",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Apex",
-        "aliases":  [
-                        "apex",
-                        "apex"
-                    ],
-        "hq":  "Los Angeles, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Andreessen Horowitz (a16z)",
-                             "Y Combinator"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.apexspace.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Standardized, mass-manufactured satellite buses",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "K2 Space",
-        "aliases":  [
-                        "k2 space",
-                        "k2space"
-                    ],
-        "hq":  "Torrance, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-power, large-class satellite platforms",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Rocket Lab",
-        "aliases":  [
-                        "rocket lab",
-                        "rocketlab"
-                    ],
-        "hq":  "Long Beach, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Khosla Ventures",
-                             "Bessemer Venture Partners"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.rocketlabusa.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Electron/Neutron launch vehicles and end-to-end space systems",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Firefly Aerospace",
-        "aliases":  [
-                        "firefly aerospace",
-                        "fireflyaerospace"
-                    ],
-        "hq":  "Cedar Park, TX",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Orbital launch vehicles and lunar landers",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Stoke Space",
-        "aliases":  [
-                        "stoke space",
-                        "stokespace"
-                    ],
-        "hq":  "Kent, WA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Breakthrough Energy Ventures",
-                             "University of Michigan"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.stokespace.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "100% reusable orbital rockets",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Relativity Space",
-        "aliases":  [
-                        "relativity space",
-                        "relativityspace"
-                    ],
-        "hq":  "Long Beach, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Large-scale 3D-printed orbital rockets",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Isar Aerospace",
-        "aliases":  [
-                        "isar aerospace",
-                        "isaraerospace"
-                    ],
-        "hq":  "Ottobrunn, Germany",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "European orbital launch vehicles",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "True Anomaly",
-        "aliases":  [
-                        "true anomaly",
-                        "trueanomaly"
-                    ],
-        "hq":  "Centennial, CO",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Autonomous spacecraft for orbital defense and space domain awareness",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Muon Space",
-        "aliases":  [
-                        "muon space",
-                        "muonspace"
-                    ],
-        "hq":  "Mountain View, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "National security satellite constellations and intelligence payloads",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Astranis",
-        "aliases":  [
-                        "astranis",
-                        "astranis"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Small, low-cost geostationary telecommunications satellites",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "ICEYE",
-        "aliases":  [
-                        "iceye",
-                        "iceye"
-                    ],
-        "hq":  "Espoo, Finland",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Synthetic aperture radar satellite constellation",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "HawkEye 360",
-        "aliases":  [
-                        "hawkeye 360",
-                        "hawkeye360"
-                    ],
-        "hq":  "Herndon, VA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Radio-frequency geolocation intelligence satellites",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Capella Space",
-        "aliases":  [
-                        "capella space",
-                        "capellaspace"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Commercial SAR reconnaissance satellites",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Planet Labs",
-        "aliases":  [
-                        "planet labs",
-                        "planetlabs"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Daily Earth-imaging satellite data feeds",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Northwood Space",
-        "aliases":  [
-                        "northwood space",
-                        "northwoodspace"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Phased-array satellite ground stations and command links",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "CesiumAstro",
-        "aliases":  [
-                        "cesiumastro",
-                        "cesiumastro"
-                    ],
-        "hq":  "Austin, TX",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Active phased-array communications for space and defense",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Epirus",
-        "aliases":  [
-                        "epirus",
-                        "epirus"
-                    ],
-        "hq":  "Torrance, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "8VC",
-                             "Bedrock"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.epirusinc.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Solid-state high-power microwave counter-drone systems",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Mach Industries",
-        "aliases":  [
-                        "mach industries",
-                        "machindustries"
-                    ],
-        "hq":  "Huntington Beach, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  [
-                             "Sequoia Capital",
-                             "Bedrock"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.machindustries.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Hydrogen-powered tactical defense systems and propulsion",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Hermeus",
-        "aliases":  [
-                        "hermeus",
-                        "hermeus"
-                    ],
-        "hq":  "Atlanta, GA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  [
-                             "Khosla Ventures",
-                             "Sam Altman"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.hermeus.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Reusable hypersonic aircraft development",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Ursa Major",
-        "aliases":  [
-                        "ursa major",
-                        "ursamajor"
-                    ],
-        "hq":  "Berthoud, CO",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Liquid rocket propulsion and hypersonic engines",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Firehawk Aerospace",
-        "aliases":  [
-                        "firehawk aerospace",
-                        "firehawkaerospace"
-                    ],
-        "hq":  "Addison, TX",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Heavy Automation / Digital Twin",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "3D-printed solid rocket propellant and tactical missiles",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Covenant",
-        "aliases":  [
-                        "covenant",
-                        "covenant"
-                    ],
-        "hq":  "Los Angeles, CA",
-        "pillar":  "Defense \u0026 Aerospace",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Supporting Firmware / Analytics",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Low-cost, long-range precision strike munitions",
-        "diligenceRisks":  [
-                               "Launch or production schedule risk",
-                               "Qualification, certification, and customer concentration"
-                           ]
-    },
-    {
-        "name":  "Palantir",
-        "aliases":  [
-                        "palantir",
-                        "palantir"
-                    ],
-        "hq":  "Denver, CO",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Founders Fund",
-                             "In-Q-Tel"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://www.palantir.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Gotham, Foundry, and AIP battlefield/industrial operating systems",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "CHAOS Industries",
-        "aliases":  [
-                        "chaos industries",
-                        "chaosindustries"
-                    ],
-        "hq":  "Los Angeles, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Coherent distributed radar and multi-domain defense sensing",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Scale AI",
-        "aliases":  [
-                        "scale ai",
-                        "scaleai"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Accel",
-                             "Index Ventures"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://scale.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Defense AI data infrastructure and Donovan mission LLM platform",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Nominal",
-        "aliases":  [
-                        "nominal",
-                        "nominal"
-                    ],
-        "hq":  "Los Angeles, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Software testing and telemetry observability for hardware engineering",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Second Front Systems",
-        "aliases":  [
-                        "second front systems",
-                        "secondfrontsystems"
-                    ],
-        "hq":  "Arlington, VA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  [
-                             "Lux Capital",
-                             "Battle Investment Group"
-                         ],
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  "https://secondfront.com/",
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Game Warden DevSecOps platform for accredited DoD software",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Primer AI",
-        "aliases":  [
-                        "primer ai",
-                        "primerai"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "NLP intelligence analysis and mission decision software",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Vannevar Labs",
-        "aliases":  [
-                        "vannevar labs",
-                        "vannevarlabs"
-                    ],
-        "hq":  "Palo Alto, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI intelligence collection and operational software for defense",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Rebellion Defense",
-        "aliases":  [
-                        "rebellion defense",
-                        "rebelliondefense"
-                    ],
-        "hq":  "Washington, DC",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Mission-focused AI software for national security",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Air Space Intelligence",
-        "aliases":  [
-                        "air space intelligence",
-                        "airspaceintelligence"
-                    ],
-        "hq":  "Boston, MA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI dynamic planning and command-and-control software",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Govini",
-        "aliases":  [
-                        "govini",
-                        "govini"
-                    ],
-        "hq":  "Arlington, VA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Defense acquisition and supply chain intelligence platform",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Exiger",
-        "aliases":  [
-                        "exiger",
-                        "exiger"
-                    ],
-        "hq":  "McLean, VA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI supply chain risk management and third-party diligence",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Shift5",
-        "aliases":  [
-                        "shift5",
-                        "shift5"
-                    ],
-        "hq":  "Arlington, VA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Operational technology cybersecurity for defense and rail fleets",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "CX2",
-        "aliases":  [
-                        "cx2",
-                        "cx2"
-                    ],
-        "hq":  "El Segundo, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Next-generation electronic warfare and spectrum dominance systems",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Echodyne",
-        "aliases":  [
-                        "echodyne",
-                        "echodyne"
-                    ],
-        "hq":  "Kirkland, WA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Metamaterial electronically scanned array radar",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "SensoFusion",
-        "aliases":  [
-                        "sensofusion",
-                        "sensofusion"
-                    ],
-        "hq":  "Vantaa, Finland",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Counter-drone RF detection and electronic warfare",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Array Labs",
-        "aliases":  [
-                        "array labs",
-                        "arraylabs"
-                    ],
-        "hq":  "Palo Alto, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "High-resolution 3D radar imaging satellites and sensing",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Mesa Quantum",
-        "aliases":  [
-                        "mesa quantum",
-                        "mesaquantum"
-                    ],
-        "hq":  "Boulder, CO",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Hardware / Materials",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Minimal Software",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  false,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Chip-scale quantum sensors for GPS-denied navigation",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "GetReal Security",
-        "aliases":  [
-                        "getreal security",
-                        "getrealsecurity"
-                    ],
-        "hq":  "San Mateo, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-generated media and deepfake detection for national security",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Keychain",
-        "aliases":  [
-                        "keychain",
-                        "keychain"
-                    ],
-        "hq":  "New York, NY",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-native manufacturing ERP and supplier sourcing platform",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Acerta AI",
-        "aliases":  [
-                        "acerta ai",
-                        "acertaai"
-                    ],
-        "hq":  "Kitchener, Canada",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Machine learning quality diagnostics for precision manufacturing",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Averroes.ai",
-        "aliases":  [
-                        "averroes.ai",
-                        "averroesai"
-                    ],
-        "hq":  "Santa Clara, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Growth (Series B/C+ / Active DoD Contracts)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI visual defect inspection for semiconductors and industrial lines",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "AutoPCB",
-        "aliases":  [
-                        "autopcb",
-                        "autopcb"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "AI-automated printed circuit board routing and hardware design",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Nimble Precision",
-        "aliases":  [
-                        "nimble precision",
-                        "nimbleprecision"
-                    ],
-        "hq":  "San Francisco, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Software workflows for electronic circuit manufacturing",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "SirenOpt",
-        "aliases":  [
-                        "sirenopt",
-                        "sirenopt"
-                    ],
-        "hq":  "Berkeley, CA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Pure Software / AI OS",
-        "supplyChainPosition":  "Critical Sub-System / Propulsion",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Emerging (Series A / Pilots)",
-        "hasCertifiedMoat":  false,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Manufacturing intelligence for nanoscale materials and batteries",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    },
-    {
-        "name":  "Flock Safety",
-        "aliases":  [
-                        "flock safety",
-                        "flocksafety"
-                    ],
-        "hq":  "Atlanta, GA",
-        "pillar":  "Defense Software",
-        "businessModel":  "Full-Stack Neo-Prime",
-        "supplyChainPosition":  "Final System Integrator",
-        "softwareDepth":  "Core AI / Autonomy / OS",
-        "tractionStage":  "Scale ($100M+ ARR / Program of Record)",
-        "hasCertifiedMoat":  true,
-        "isDualUse":  true,
-        "keyInvestors":  {
-
-                         },
-        "lastVerified":  "Dec 2026",
-        "sourceUrl":  null,
-        "fundingHighlight":  "Funding details not specified in provided research brief",
-        "thesisSummary":  "Public safety sensor networks and operating system",
-        "diligenceRisks":  [
-                               "Procurement conversion and accreditation",
-                               "Model accuracy, data security, and adoption"
-                           ]
-    }
+  {
+    "name": "Amca",
+    "aliases": [
+      "advanced manufacturing company of america",
+      "amca aerospace",
+      "amca"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "Lightspeed Venture Partners"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html",
+    "fundingHighlight": "$960M Series C ($3.65B valuation, led by a16z & Lightspeed)",
+    "thesisSummary": "AI-enabled roll-up and modernization of Tier-2/3 defense/aero parts suppliers",
+    "diligenceRisks": [
+      "Post-merger integration execution across multiple acquired legacy machine shops",
+      "Capital intensity and debt service management"
+    ]
+  },
+  {
+    "name": "Hadrian",
+    "aliases": [
+      "hadrian",
+      "hadrian"
+    ],
+    "hq": "Torrance, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Founders Fund",
+      "a16z"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://hadrian.co/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Automated precision CNC factories for space and defense hardware",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Re:Build Manufacturing",
+    "aliases": [
+      "re:build manufacturing",
+      "rebuildmanufacturing"
+    ],
+    "hq": "Framingham, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Industrial manufacturing conglomerate scaling domestic production",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "VulcanForms",
+    "aliases": [
+      "vulcanforms",
+      "vulcanforms"
+    ],
+    "hq": "Burlington, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Foundry",
+      "Eclipse",
+      "Lockheed Martin Ventures"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://vulcanforms.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Industrial-scale digital metal additive manufacturing",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Divergent",
+    "aliases": [
+      "divergent",
+      "divergent"
+    ],
+    "hq": "Torrance, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Lux Capital",
+      "Founders Fund"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.divergent3d.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Adaptive production software and 3D-printed aerospace/auto structures",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Rangeview",
+    "aliases": [
+      "rangeview",
+      "rangeview"
+    ],
+    "hq": "San Leandro, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Digital investment casting foundry printing superalloy patterns without hard tooling",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Arda Industries",
+    "aliases": [
+      "arda industries",
+      "ardaindustries"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI agents generating assembly plans and updating manufacturing lines",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Bright Machines",
+    "aliases": [
+      "bright machines",
+      "brightmachines"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Software-defined robotic assembly lines",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Velo3D",
+    "aliases": [
+      "velo3d",
+      "velo3d"
+    ],
+    "hq": "Fremont, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Support-free metal 3D printing for aerospace and rocket components",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Formlabs",
+    "aliases": [
+      "formlabs",
+      "formlabs"
+    ],
+    "hq": "Somerville, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-throughput industrial 3D printing ecosystem",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Carbon",
+    "aliases": [
+      "carbon",
+      "carbon"
+    ],
+    "hq": "Redwood City, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Digital Light Synthesis polymer manufacturing",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Desktop Metal",
+    "aliases": [
+      "desktop metal",
+      "desktopmetal"
+    ],
+    "hq": "Burlington, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Binder-jetting additive metal mass production",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Markforged",
+    "aliases": [
+      "markforged",
+      "markforged"
+    ],
+    "hq": "Waltham, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Industrial carbon-fiber and metal 3D printing",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "SendCutSend",
+    "aliases": [
+      "sendcutsend",
+      "sendcutsend"
+    ],
+    "hq": "Reno, NV",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Hardware-as-a-Service",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Instant-quote automated sheet metal and CNC fabrication",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Freeform",
+    "aliases": [
+      "freeform",
+      "freeform"
+    ],
+    "hq": "Hawthorne, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Software-Enabled Factory / Roll-Up",
+    "supplyChainPosition": "Tier-2/3 Bottleneck Solver",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Founders Fund",
+      "AE Industrial Partners"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://freeform.co/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous multi-laser metal 3D printing factories",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Foundation Alloy",
+    "aliases": [
+      "foundation alloy",
+      "foundationalloy"
+    ],
+    "hq": "Boston, MA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-performance metal alloy design and parts manufacturing",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Cambium",
+    "aliases": [
+      "cambium",
+      "cambium"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Biomaterial and advanced defense composite manufacturing",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Redwood Materials",
+    "aliases": [
+      "redwood materials",
+      "redwoodmaterials"
+    ],
+    "hq": "Carson City, NV",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Amazon Climate Pledge Fund",
+      "Goldman Sachs"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.redwoodmaterials.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Closed-loop battery recycling and domestic cathode/anode refining",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "KoBold Metals",
+    "aliases": [
+      "kobold metals",
+      "koboldmetals"
+    ],
+    "hq": "Berkeley, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "Breakthrough Energy Ventures"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.koboldmetals.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-driven exploration for critical battery and defense minerals",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Electra",
+    "aliases": [
+      "electra",
+      "electra"
+    ],
+    "hq": "Boulder, CO",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Electrochemical low-temperature pure iron refining",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Hertha Metals",
+    "aliases": [
+      "hertha metals",
+      "herthametals"
+    ],
+    "hq": "Houston, TX",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Single-step clean steel and high-purity iron production",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "General Flash",
+    "aliases": [
+      "general flash",
+      "generalflash"
+    ],
+    "hq": "Houston, TX",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Commodity / Early Materials",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Solid-state flash electrolysis converting oxides into critical metals",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Valar Atomics",
+    "aliases": [
+      "valar atomics",
+      "valaratomics"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Mass-manufactured modular nuclear fission reactors for industrial energy",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Instrumental",
+    "aliases": [
+      "instrumental",
+      "instrumental"
+    ],
+    "hq": "Palo Alto, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI manufacturing quality optimization and failure discovery",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Sight Machine",
+    "aliases": [
+      "sight machine",
+      "sightmachine"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Non-Pure-Play Manufacturing",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Industrial AI data platform and factory digital twins",
+    "diligenceRisks": [
+      "Capex, utilization, and working-capital execution",
+      "Quality certification and repeat-customer retention"
+    ]
+  },
+  {
+    "name": "Anduril",
+    "aliases": [
+      "anduril",
+      "anduril"
+    ],
+    "hq": "Costa Mesa, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Founders Fund",
+      "Andreessen Horowitz (a16z)"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.anduril.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous defense systems, drones, and Lattice OS",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Shield AI",
+    "aliases": [
+      "shield ai",
+      "shieldai"
+    ],
+    "hq": "San Diego, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "5Y Capital"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://shield.ai/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Hivemind AI pilot for GPS- and comms-denied autonomous aircraft",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Saronic",
+    "aliases": [
+      "saronic",
+      "saronic"
+    ],
+    "hq": "Austin, TX",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "General Catalyst"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.saronic.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous surface vessels and naval shipbuilding",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Skydio",
+    "aliases": [
+      "skydio",
+      "skydio"
+    ],
+    "hq": "San Mateo, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "IVP"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.skydio.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous computer-vision defense and enterprise drones",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Helsing",
+    "aliases": [
+      "helsing",
+      "helsing"
+    ],
+    "hq": "Munich, Germany",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "European defense AI and autonomous strike drones",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Quantum Systems",
+    "aliases": [
+      "quantum systems",
+      "quantumsystems"
+    ],
+    "hq": "Gilching, Germany",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Multi-domain AI reconnaissance and eVTOL drones",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Forterra",
+    "aliases": [
+      "forterra",
+      "forterra"
+    ],
+    "hq": "Clarksburg, MD",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous ground vehicle systems for defense and logistics",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Overland AI",
+    "aliases": [
+      "overland ai",
+      "overlandai"
+    ],
+    "hq": "Seattle, WA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Off-road autonomous ground vehicles for military operations",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Saildrone",
+    "aliases": [
+      "saildrone",
+      "saildrone"
+    ],
+    "hq": "Alameda, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous ocean surveillance and maritime data vessels",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Neros Technologies",
+    "aliases": [
+      "neros technologies",
+      "nerostechnologies"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-volume FPV drones and autonomous interceptors",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Performance Drone Works (PDW)",
+    "aliases": [
+      "performance drone works (pdw)",
+      "performancedroneworkspdw"
+    ],
+    "hq": "Huntsville, AL",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Tactical military drone manufacturing",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Merlin",
+    "aliases": [
+      "merlin",
+      "merlin"
+    ],
+    "hq": "Boston, MA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous flight pilot systems for military transport aircraft",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "TEKEVER",
+    "aliases": [
+      "tekever",
+      "tekever"
+    ],
+    "hq": "Lisbon, Portugal",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Long-endurance autonomous surveillance drones",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "STARK Defence",
+    "aliases": [
+      "stark defence",
+      "starkdefence"
+    ],
+    "hq": "Berlin, Germany",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-enabled unmanned systems and munitions production",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "HavocAI",
+    "aliases": [
+      "havocai",
+      "havocai"
+    ],
+    "hq": "Providence, RI",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Collaborative autonomous maritime vessels",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Harmattan AI",
+    "aliases": [
+      "harmattan ai",
+      "harmattanai"
+    ],
+    "hq": "Paris, France",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-powered autonomous defense systems",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Allen Control Systems",
+    "aliases": [
+      "allen control systems",
+      "allencontrolsystems"
+    ],
+    "hq": "Austin, TX",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous robotic counter-drone weapon stations",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Gecko Robotics",
+    "aliases": [
+      "gecko robotics",
+      "geckorobotics"
+    ],
+    "hq": "Pittsburgh, PA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Wall-climbing industrial/defense inspection robots and AI",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Applied Intuition",
+    "aliases": [
+      "applied intuition",
+      "appliedintuition"
+    ],
+    "hq": "Mountain View, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "Lux Capital"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.appliedintuition.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomy simulation and vehicle operating systems",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Figure AI",
+    "aliases": [
+      "figure ai",
+      "figureai"
+    ],
+    "hq": "Sunnyvale, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Microsoft",
+      "OpenAI Startup Fund"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.figure.ai/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "General-purpose humanoid robots for manufacturing",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Agility Robotics",
+    "aliases": [
+      "agility robotics",
+      "agilityrobotics"
+    ],
+    "hq": "Salem, OR",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Amazon Industrial Innovation Fund",
+      "DCVC"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.agilityrobotics.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Digit bipedal robots for factory and warehouse logistics",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Apptronik",
+    "aliases": [
+      "apptronik",
+      "apptronik"
+    ],
+    "hq": "Austin, TX",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Apollo humanoid robots for industrial workflows",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Covariant",
+    "aliases": [
+      "covariant",
+      "covariant"
+    ],
+    "hq": "Emeryville, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI robotics foundation models for automated manipulation",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Zipline",
+    "aliases": [
+      "zipline",
+      "zipline"
+    ],
+    "hq": "South San Francisco, CA",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous commercial and medical drone logistics",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "Beta Technologies",
+    "aliases": [
+      "beta technologies",
+      "betatechnologies"
+    ],
+    "hq": "South Burlington, VT",
+    "pillar": "Autonomy",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "All-electric autonomous-ready aircraft and charging infrastructure",
+    "diligenceRisks": [
+      "Field reliability and degraded-environment performance",
+      "Contract concentration and production scaling"
+    ]
+  },
+  {
+    "name": "SpaceX",
+    "aliases": [
+      "spacex",
+      "spacex"
+    ],
+    "hq": "Hawthorne, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Reusable orbital launch and Starlink communications",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Castelion",
+    "aliases": [
+      "castelion",
+      "castelion"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "Lavrock Ventures"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://castelion.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Rapidly manufactured, low-cost hypersonic strike missiles",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Impulse Space",
+    "aliases": [
+      "impulse space",
+      "impulsespace"
+    ],
+    "hq": "Redondo Beach, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Founders Fund",
+      "Lux Capital"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.impulsespace.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-agility orbital transfer vehicles and in-space logistics",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Apex",
+    "aliases": [
+      "apex",
+      "apex"
+    ],
+    "hq": "Los Angeles, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Andreessen Horowitz (a16z)",
+      "Y Combinator"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.apexspace.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Standardized, mass-manufactured satellite buses",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "K2 Space",
+    "aliases": [
+      "k2 space",
+      "k2space"
+    ],
+    "hq": "Torrance, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-power, large-class satellite platforms",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Rocket Lab",
+    "aliases": [
+      "rocket lab",
+      "rocketlab"
+    ],
+    "hq": "Long Beach, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Khosla Ventures",
+      "Bessemer Venture Partners"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.rocketlabusa.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Electron/Neutron launch vehicles and end-to-end space systems",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Firefly Aerospace",
+    "aliases": [
+      "firefly aerospace",
+      "fireflyaerospace"
+    ],
+    "hq": "Cedar Park, TX",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Orbital launch vehicles and lunar landers",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Stoke Space",
+    "aliases": [
+      "stoke space",
+      "stokespace"
+    ],
+    "hq": "Kent, WA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Breakthrough Energy Ventures",
+      "University of Michigan"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.stokespace.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "100% reusable orbital rockets",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Relativity Space",
+    "aliases": [
+      "relativity space",
+      "relativityspace"
+    ],
+    "hq": "Long Beach, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Large-scale 3D-printed orbital rockets",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Isar Aerospace",
+    "aliases": [
+      "isar aerospace",
+      "isaraerospace"
+    ],
+    "hq": "Ottobrunn, Germany",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "European orbital launch vehicles",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "True Anomaly",
+    "aliases": [
+      "true anomaly",
+      "trueanomaly"
+    ],
+    "hq": "Centennial, CO",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Autonomous spacecraft for orbital defense and space domain awareness",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Muon Space",
+    "aliases": [
+      "muon space",
+      "muonspace"
+    ],
+    "hq": "Mountain View, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "National security satellite constellations and intelligence payloads",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Astranis",
+    "aliases": [
+      "astranis",
+      "astranis"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Small, low-cost geostationary telecommunications satellites",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "ICEYE",
+    "aliases": [
+      "iceye",
+      "iceye"
+    ],
+    "hq": "Espoo, Finland",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Synthetic aperture radar satellite constellation",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "HawkEye 360",
+    "aliases": [
+      "hawkeye 360",
+      "hawkeye360"
+    ],
+    "hq": "Herndon, VA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Radio-frequency geolocation intelligence satellites",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Capella Space",
+    "aliases": [
+      "capella space",
+      "capellaspace"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Commercial SAR reconnaissance satellites",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Planet Labs",
+    "aliases": [
+      "planet labs",
+      "planetlabs"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Daily Earth-imaging satellite data feeds",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Northwood Space",
+    "aliases": [
+      "northwood space",
+      "northwoodspace"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Phased-array satellite ground stations and command links",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "CesiumAstro",
+    "aliases": [
+      "cesiumastro",
+      "cesiumastro"
+    ],
+    "hq": "Austin, TX",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Active phased-array communications for space and defense",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Epirus",
+    "aliases": [
+      "epirus",
+      "epirus"
+    ],
+    "hq": "Torrance, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [
+      "8VC",
+      "Bedrock"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.epirusinc.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Solid-state high-power microwave counter-drone systems",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Mach Industries",
+    "aliases": [
+      "mach industries",
+      "machindustries"
+    ],
+    "hq": "Huntington Beach, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [
+      "Sequoia Capital",
+      "Bedrock"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.machindustries.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Hydrogen-powered tactical defense systems and propulsion",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Hermeus",
+    "aliases": [
+      "hermeus",
+      "hermeus"
+    ],
+    "hq": "Atlanta, GA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [
+      "Khosla Ventures",
+      "Sam Altman"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.hermeus.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Reusable hypersonic aircraft development",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Ursa Major",
+    "aliases": [
+      "ursa major",
+      "ursamajor"
+    ],
+    "hq": "Berthoud, CO",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Liquid rocket propulsion and hypersonic engines",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Firehawk Aerospace",
+    "aliases": [
+      "firehawk aerospace",
+      "firehawkaerospace"
+    ],
+    "hq": "Addison, TX",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Heavy Automation / Digital Twin",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "3D-printed solid rocket propellant and tactical missiles",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Covenant",
+    "aliases": [
+      "covenant",
+      "covenant"
+    ],
+    "hq": "Los Angeles, CA",
+    "pillar": "Defense & Aerospace",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Supporting Firmware / Analytics",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Low-cost, long-range precision strike munitions",
+    "diligenceRisks": [
+      "Launch or production schedule risk",
+      "Qualification, certification, and customer concentration"
+    ]
+  },
+  {
+    "name": "Palantir",
+    "aliases": [
+      "palantir",
+      "palantir"
+    ],
+    "hq": "Denver, CO",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Founders Fund",
+      "In-Q-Tel"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://www.palantir.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Gotham, Foundry, and AIP battlefield/industrial operating systems",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "CHAOS Industries",
+    "aliases": [
+      "chaos industries",
+      "chaosindustries"
+    ],
+    "hq": "Los Angeles, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Coherent distributed radar and multi-domain defense sensing",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Scale AI",
+    "aliases": [
+      "scale ai",
+      "scaleai"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Accel",
+      "Index Ventures"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://scale.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Defense AI data infrastructure and Donovan mission LLM platform",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Nominal",
+    "aliases": [
+      "nominal",
+      "nominal"
+    ],
+    "hq": "Los Angeles, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Software testing and telemetry observability for hardware engineering",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Second Front Systems",
+    "aliases": [
+      "second front systems",
+      "secondfrontsystems"
+    ],
+    "hq": "Arlington, VA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [
+      "Lux Capital",
+      "Battle Investment Group"
+    ],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": "https://secondfront.com/",
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Game Warden DevSecOps platform for accredited DoD software",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Primer AI",
+    "aliases": [
+      "primer ai",
+      "primerai"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "NLP intelligence analysis and mission decision software",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Vannevar Labs",
+    "aliases": [
+      "vannevar labs",
+      "vannevarlabs"
+    ],
+    "hq": "Palo Alto, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI intelligence collection and operational software for defense",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Rebellion Defense",
+    "aliases": [
+      "rebellion defense",
+      "rebelliondefense"
+    ],
+    "hq": "Washington, DC",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Mission-focused AI software for national security",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Air Space Intelligence",
+    "aliases": [
+      "air space intelligence",
+      "airspaceintelligence"
+    ],
+    "hq": "Boston, MA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI dynamic planning and command-and-control software",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Govini",
+    "aliases": [
+      "govini",
+      "govini"
+    ],
+    "hq": "Arlington, VA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Defense acquisition and supply chain intelligence platform",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Exiger",
+    "aliases": [
+      "exiger",
+      "exiger"
+    ],
+    "hq": "McLean, VA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI supply chain risk management and third-party diligence",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Shift5",
+    "aliases": [
+      "shift5",
+      "shift5"
+    ],
+    "hq": "Arlington, VA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Operational technology cybersecurity for defense and rail fleets",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "CX2",
+    "aliases": [
+      "cx2",
+      "cx2"
+    ],
+    "hq": "El Segundo, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Next-generation electronic warfare and spectrum dominance systems",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Echodyne",
+    "aliases": [
+      "echodyne",
+      "echodyne"
+    ],
+    "hq": "Kirkland, WA",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Metamaterial electronically scanned array radar",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "SensoFusion",
+    "aliases": [
+      "sensofusion",
+      "sensofusion"
+    ],
+    "hq": "Vantaa, Finland",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Counter-drone RF detection and electronic warfare",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Array Labs",
+    "aliases": [
+      "array labs",
+      "arraylabs"
+    ],
+    "hq": "Palo Alto, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "High-resolution 3D radar imaging satellites and sensing",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Mesa Quantum",
+    "aliases": [
+      "mesa quantum",
+      "mesaquantum"
+    ],
+    "hq": "Boulder, CO",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Hardware / Materials",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Minimal Software",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": true,
+    "isDualUse": false,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Chip-scale quantum sensors for GPS-denied navigation",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "GetReal Security",
+    "aliases": [
+      "getreal security",
+      "getrealsecurity"
+    ],
+    "hq": "San Mateo, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-generated media and deepfake detection for national security",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Keychain",
+    "aliases": [
+      "keychain",
+      "keychain"
+    ],
+    "hq": "New York, NY",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-native manufacturing ERP and supplier sourcing platform",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Acerta AI",
+    "aliases": [
+      "acerta ai",
+      "acertaai"
+    ],
+    "hq": "Kitchener, Canada",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Machine learning quality diagnostics for precision manufacturing",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Averroes.ai",
+    "aliases": [
+      "averroes.ai",
+      "averroesai"
+    ],
+    "hq": "Santa Clara, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Growth (Series B/C+ / Active DoD Contracts)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI visual defect inspection for semiconductors and industrial lines",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "AutoPCB",
+    "aliases": [
+      "autopcb",
+      "autopcb"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "AI-automated printed circuit board routing and hardware design",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Nimble Precision",
+    "aliases": [
+      "nimble precision",
+      "nimbleprecision"
+    ],
+    "hq": "San Francisco, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Software workflows for electronic circuit manufacturing",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "SirenOpt",
+    "aliases": [
+      "sirenopt",
+      "sirenopt"
+    ],
+    "hq": "Berkeley, CA",
+    "pillar": "Defense Software",
+    "businessModel": "Pure Software / AI OS",
+    "supplyChainPosition": "Critical Sub-System / Propulsion",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Emerging (Series A / Pilots)",
+    "hasCertifiedMoat": false,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Manufacturing intelligence for nanoscale materials and batteries",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  },
+  {
+    "name": "Flock Safety",
+    "aliases": [
+      "flock safety",
+      "flocksafety"
+    ],
+    "hq": "Atlanta, GA",
+    "pillar": "Defense Software",
+    "businessModel": "Full-Stack Neo-Prime",
+    "supplyChainPosition": "Final System Integrator",
+    "softwareDepth": "Core AI / Autonomy / OS",
+    "tractionStage": "Scale ($100M+ ARR / Program of Record)",
+    "hasCertifiedMoat": true,
+    "isDualUse": true,
+    "keyInvestors": [],
+    "lastVerified": "Dec 2026",
+    "sourceUrl": null,
+    "fundingHighlight": "Funding details not specified in provided research brief",
+    "thesisSummary": "Public safety sensor networks and operating system",
+    "diligenceRisks": [
+      "Procurement conversion and accreditation",
+      "Model accuracy, data security, and adoption"
+    ]
+  }
 ]
