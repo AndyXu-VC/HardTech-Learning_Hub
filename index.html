@@ -383,6 +383,37 @@
     }
     .underwriter-score { margin: 0; font-size: clamp(2.4rem, 7vw, 4.2rem); line-height: 1; }
     .underwriter-archetype { color: var(--muted); margin: 8px 0 15px; }
+    .underwriter-controls-row {
+      display: flex;
+      align-items: end;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 14px 0;
+    }
+    .underwriter-controls-row .underwriter-select { flex: 1 1 220px; }
+    .underwriter-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .underwriter-meta { display: flex; flex-wrap: wrap; gap: 7px; margin: 12px 0; }
+    .underwriter-meta .attribute-tag { color: var(--text); }
+    .underwriter-source { color: var(--cyan); font-size: .72rem; font-weight: 750; }
+    .delta-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+      margin: 14px 0;
+    }
+    .delta-pill {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .025);
+      padding: 9px;
+      text-align: center;
+      font-size: .68rem;
+      color: var(--muted);
+    }
+    .delta-pill strong { display: block; margin-top: 4px; font-size: .82rem; }
+    .delta-pill.positive strong { color: var(--green); }
+    .delta-pill.negative strong { color: #fb7185; }
+    .delta-pill.neutral strong { color: var(--muted); }
     .underwriter-chart { height: 300px; }
     .underwriter-memo {
       margin: 16px 0 0;
@@ -806,6 +837,11 @@
       .reader-heading { flex-basis: 100%; }
       .reader-scroll { padding: 30px 22px 60px; }
       .author-actions { justify-content: flex-start; }
+      .underwriter-controls-row { align-items: stretch; }
+      .underwriter-controls-row .underwriter-select { flex-basis: 100%; }
+      .underwriter-actions { width: 100%; }
+      .underwriter-actions .evaluator-button { flex: 1 1 180px; }
+      .delta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
   </style>
 </head>
@@ -860,7 +896,7 @@
         <div class="paper-library" id="paperLibrary" aria-label="Research papers"></div>
       </section>
 
-      <section id="startup-underwriter">
+      <section id="underwriter">
         <div class="section-head">
           <div><div class="eyebrow">100-company VC rubric</div><h2>Startup Underwriter</h2></div>
           <p>Search the 100-company database, or enter a one-line pitch for a deterministic live heuristic estimate. Manual 0–25 overrides remain available.</p>
@@ -885,14 +921,27 @@
             <div class="underwriter-label" id="startupMatchLabel">Live Heuristic Estimate</div>
             <p class="underwriter-score" id="underwriterScore">0 / 100</p>
             <p class="underwriter-archetype" id="underwriterArchetype">Traditional CapEx-Heavy Hardware</p>
+            <div class="underwriter-controls-row">
+              <div class="underwriter-select">
+                <label for="compareCompanySelect">Compare vs:</label>
+                <select id="compareCompanySelect">
+                  <option value="">None (Single View)</option>
+                </select>
+              </div>
+              <div class="underwriter-actions">
+                <button class="evaluator-button primary" id="copyDiligenceMemo" type="button">Copy Diligence Memo</button>
+                <button class="evaluator-button" id="copyShareableLink" type="button">Copy Shareable Link</button>
+              </div>
+            </div>
+            <div class="underwriter-meta" id="underwriterMeta"></div>
             <div class="attribute-tags" id="attributeTags"></div>
             <details class="scoring-formula" id="scoringFormula">
               <summary>Scoring Formula</summary>
               <div class="formula-breakdown" id="formulaBreakdown"></div>
             </details>
             <div class="underwriter-chart"><canvas id="underwriterRadarChart" aria-label="Startup rubric radar chart"></canvas></div>
+            <div class="delta-strip" id="deltaStrip" aria-live="polite"></div>
             <div class="underwriter-memo" id="underwriterMemo">Enter a company or description to generate a diligence memo.</div>
-            <button class="evaluator-button primary" id="copyDiligenceMemo" type="button">Copy Diligence Memo</button>
           </div>
         </div>
       </section>
@@ -925,7 +974,7 @@
           <p>Separate verified source claims from analytical theses. Every row shows the evidence status and its source attribution.</p>
         </div>
         <div class="evidence-controls" id="evidenceFilters" aria-label="Filter evidence claims"></div>
-        <div class="evidence-table-wrap">
+        <div class="evidence-table-wrap" style="overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%;">
           <table class="evidence-table">
             <thead>
               <tr>
@@ -1086,6 +1135,7 @@
       container.querySelectorAll('code.language-mermaid').forEach(code => {
         const mermaidContainer = document.createElement('div');
         mermaidContainer.className = 'mermaid';
+        mermaidContainer.style.cssText = 'overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%;';
         mermaidContainer.textContent = code.textContent.trim();
         const block = code.closest('pre') || code;
         block.replaceWith(mermaidContainer);
@@ -1199,6 +1249,9 @@
         tractionStage: 'Scale ($100M+ ARR / Program of Record)',
         hasCertifiedMoat: true,
         isDualUse: true,
+        keyInvestors: ['Andreessen Horowitz (a16z)', 'Lightspeed Venture Partners'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://www.prnewswire.com/news-releases/amca-raises-960m-to-engineer-what-america-needs-302961302.html',
         fundingHighlight: '$960M Series C ($3.65B valuation)',
         thesisSummary: 'AI-enabled roll-up and modernization of Tier-2/3 defense/aero parts suppliers.',
         diligenceRisks: ['Post-merger integration execution', 'Capital intensity and debt service management']
@@ -1214,6 +1267,9 @@
         tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
         hasCertifiedMoat: true,
         isDualUse: true,
+        keyInvestors: ['Founders Fund', 'a16z'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://hadrian.co/',
         fundingHighlight: 'Automated CNC factory platform',
         thesisSummary: 'Automated precision CNC factories for space and defense hardware.',
         diligenceRisks: ['Factory utilization and yield', 'Repeat-customer qualification']
@@ -1229,6 +1285,9 @@
         tractionStage: 'Scale ($100M+ ARR / Program of Record)',
         hasCertifiedMoat: true,
         isDualUse: true,
+        keyInvestors: ['Founders Fund', 'Andreessen Horowitz (a16z)'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://www.anduril.com/',
         fundingHighlight: 'Lattice OS and autonomous systems',
         thesisSummary: 'Autonomous defense systems, drones, and Lattice OS.',
         diligenceRisks: ['Field reliability and production scaling', 'Contract concentration']
@@ -1244,6 +1303,9 @@
         tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
         hasCertifiedMoat: true,
         isDualUse: true,
+        keyInvestors: ['Andreessen Horowitz (a16z)', '5Y Capital'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://shield.ai/',
         fundingHighlight: 'Hivemind AI pilot',
         thesisSummary: 'Hivemind AI pilot for GPS- and comms-denied autonomous aircraft.',
         diligenceRisks: ['Degraded-environment reliability', 'Defense contract conversion']
@@ -1259,6 +1321,9 @@
         tractionStage: 'Growth (Series B/C+ / Active DoD Contracts)',
         hasCertifiedMoat: true,
         isDualUse: false,
+        keyInvestors: ['Andreessen Horowitz (a16z)', 'Lavrock Ventures'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://castelion.com/',
         fundingHighlight: 'Affordable hypersonic strike systems',
         thesisSummary: 'Rapidly manufactured, low-cost hypersonic strike missiles.',
         diligenceRisks: ['Qualification and test schedule', 'Production and customer concentration']
@@ -1274,6 +1339,9 @@
         tractionStage: 'Scale ($100M+ ARR / Program of Record)',
         hasCertifiedMoat: true,
         isDualUse: true,
+        keyInvestors: ['Founders Fund', 'T. Rowe Price'],
+        lastVerified: 'Dec 2026',
+        sourceUrl: 'https://www.palantir.com/',
         fundingHighlight: 'Gotham, Foundry, and AIP',
         thesisSummary: 'Gotham, Foundry, and AIP battlefield and industrial operating systems.',
         diligenceRisks: ['Procurement conversion', 'Data security and adoption']
@@ -1370,7 +1438,7 @@
       const company = companyDatabase.find(item => item.name === button.dataset.loadCompany);
       if (!company) return;
       loadCompanyUnderwriter(company);
-      document.getElementById('startup-underwriter').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      document.getElementById('underwriter').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
 
     async function loadCompanyDatabase() {
@@ -1385,6 +1453,48 @@
       }
       renderFilterPills();
       renderCompanies();
+      populateComparisonSelect();
+      applyDeepLink();
+    }
+
+    function populateComparisonSelect() {
+      const sortedCompanies = [...companyDatabase].sort((a, b) => a.name.localeCompare(b.name));
+      compareCompanySelect.innerHTML = '<option value="">None (Single View)</option>' +
+        sortedCompanies.map(company => `<option value="${company.name}">${company.name}</option>`).join('');
+      compareCompanySelect.value = comparisonCompany ? comparisonCompany.name : '';
+    }
+
+    function updateCompanyUrl() {
+      const url = new URL(window.location.href);
+      if (activeCompany) url.searchParams.set('company', activeCompany.name);
+      else url.searchParams.delete('company');
+      if (comparisonCompany) url.searchParams.set('compare', comparisonCompany.name);
+      else url.searchParams.delete('compare');
+      window.history.replaceState({}, '', `${url.pathname}${url.search}${url.hash}`);
+    }
+
+    function applyDeepLink() {
+      const params = new URLSearchParams(window.location.search);
+      const primaryName = params.get('company');
+      const comparisonName = params.get('compare');
+      const primary = primaryName
+        ? companyDatabase.find(company => company.name.toLowerCase() === primaryName.toLowerCase())
+        : null;
+      const comparison = comparisonName
+        ? companyDatabase.find(company => company.name.toLowerCase() === comparisonName.toLowerCase())
+        : null;
+
+      if (primary) {
+        loadCompanyUnderwriter(primary, false);
+        if (comparison) {
+          comparisonCompany = comparison;
+          compareCompanySelect.value = comparison.name;
+          renderUnderwriter();
+        }
+        if (window.location.hash.toLowerLowerCase() === '#underwriter') {
+          document.getElementById('underwriter').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      }
     }
 
     const startupSearchInput = document.getElementById('startupSearchInput');
@@ -1397,6 +1507,9 @@
     const attributeTags = document.getElementById('attributeTags');
     const formulaBreakdown = document.getElementById('formulaBreakdown');
     const scoringFormula = document.getElementById('scoringFormula');
+    const compareCompanySelect = document.getElementById('compareCompanySelect');
+    const deltaStrip = document.getElementById('deltaStrip');
+    const underwriterMeta = document.getElementById('underwriterMeta');
     const scoreSelectIds = [
       'unitEconomicsOverride',
       'supplyChainMoatOverride',
@@ -1405,6 +1518,7 @@
     ];
     const scoreSelects = scoreSelectIds.map(id => document.getElementById(id));
     let memoText = '';
+    let comparisonCompany = null;
 
     scoreSelects.forEach(select => {
       for (let score = 0; score <= 25; score += 1) {
@@ -1460,7 +1574,7 @@
 
       const unitEconomicsBase = businessModelPoints[company.businessModel];
       const supplyChainMoatBase = supplyChainPoints[company.supplyChainPosition];
-      const softwareLeverage = softwareDepthPoints[company.softwareDepth];
+      const softwareLeverageBase = softwareDepthPoints[company.softwareDepth];
       const demandVelocityBase = tractionStagePoints[company.tractionStage];
       const unitEconomics = Math.min(25, unitEconomicsBase + (company.isDualUse ? 1 : 0));
       const supplyChainMoat = Math.min(25, supplyChainMoatBase + (company.hasCertifiedMoat ? 4 : 0));
@@ -1472,10 +1586,10 @@
         subScores,
         totalScore,
         breakdown: {
-          unitEconomics: `${unitEconomicsBase} business model + ${company.isDualUse ? 1 : 0} dual-use`,
-          supplyChainMoat: `${supplyChainMoatBase} supply position + ${company.hasCertifiedMoat ? 4 : 0} certified moat`,
-          softwareLeverage: `${softwareLeverage} software depth`,
-          demandVelocity: `${demandVelocityBase} traction stage + ${company.isDualUse ? 2 : 0} dual-use`
+          unitEconomics: `${unitEconomicsBase} pts (${company.businessModel})${company.isDualUse ? ' + 1 pt (Dual-Use)' : ''} = ${unitEconomics}/25`,
+          supplyChainMoat: `${supplyChainMoatBase} pts (${company.supplyChainPosition})${company.hasCertifiedMoat ? ' + 4 pts (Certified Moat)' : ''} = ${supplyChainMoat}/25`,
+          softwareLeverage: `${softwareLeverageBase} pts (${company.softwareDepth}) = ${softwareLeverageBase}/25`,
+          demandVelocity: `${demandVelocityBase} pts (${company.tractionStage})${company.isDualUse ? ' + 2 pts (Dual-Use)' : ''} = ${demandVelocity}/25`
         }
       };
     }
@@ -1512,11 +1626,17 @@
           activeCompany.tractionStage.replace(' ($100M+ ARR / Program of Record)', ' Stage'),
           activeCompany.isDualUse ? 'Dual-Use' : 'Defense-Only'
         ].map(tag => `<span class="attribute-tag">${tag}</span>`).join('');
+        const investors = Array.isArray(activeCompany.keyInvestors) ? activeCompany.keyInvestors : [];
+        underwriterMeta.innerHTML = [
+          investors.length ? `<span class="attribute-tag">Backed by: ${investors.join(', ')}</span>` : '',
+          activeCompany.lastVerified ? `<span class="attribute-tag">Verified: ${activeCompany.lastVerified}</span>` : '',
+          activeCompany.sourceUrl ? `<a class="underwriter-source" href="${activeCompany.sourceUrl}" target="_blank" rel="noopener">Source ↗</a>` : ''
+        ].filter(Boolean).join('');
         formulaBreakdown.innerHTML = `
-          <p><strong>Unit Economics:</strong> ${modelScore.breakdown.unitEconomics} = ${modelScore.subScores.unitEconomics}/25</p>
-          <p><strong>Supply Chain Moat:</strong> ${modelScore.breakdown.supplyChainMoat} = ${modelScore.subScores.supplyChainMoat}/25</p>
-          <p><strong>Software Leverage:</strong> ${modelScore.breakdown.softwareLeverage} = ${modelScore.subScores.softwareLeverage}/25</p>
-          <p><strong>Demand Velocity:</strong> ${modelScore.breakdown.demandVelocity} = ${modelScore.subScores.demandVelocity}/25</p>
+          <p><strong>Unit Economics:</strong> ${modelScore.breakdown.unitEconomics}</p>
+          <p><strong>Supply Chain Moat:</strong> ${modelScore.breakdown.supplyChainMoat}</p>
+          <p><strong>Software Leverage:</strong> ${modelScore.breakdown.softwareLeverage}</p>
+          <p><strong>Demand Velocity:</strong> ${modelScore.breakdown.demandVelocity}</p>
           <p><strong>Total:</strong> ${modelScore.totalScore}/100</p>
         `;
         scoringFormula.hidden = false;
@@ -1524,33 +1644,54 @@
         attributeTags.innerHTML = '';
         formulaBreakdown.innerHTML = '';
         scoringFormula.hidden = true;
+        underwriterMeta.innerHTML = '';
       }
 
       const companyName = activeCompany ? activeCompany.name : (startupSearchInput.value.trim() || 'Unknown startup');
       const riskSummary = activeCompany
         ? activeCompany.diligenceRisks.join('; ')
         : 'Validate the bottleneck, proof of recurring revenue, and production evidence.';
-      memoText = `${companyName} — ${total}/100 VC Thesis Fit\nArchetype: ${archetype}\nUnit Economics: ${scores.unitEconomics}/25\nSupply Chain Moat: ${scores.supplyChainMoat}/25\nSoftware Leverage: ${scores.softwareLeverage}/25\nDemand Velocity: ${scores.demandVelocity}/25\nKey diligence risks: ${riskSummary}`;
+      const primaryModel = activeCompany ? calculateCompanyScore(activeCompany) : null;
+      const comparisonModel = comparisonCompany ? calculateCompanyScore(comparisonCompany) : null;
+      let comparisonMemo = '';
+      if (primaryModel && comparisonModel) {
+        comparisonMemo = `\nComparison vs ${comparisonCompany.name}: Total ${primaryModel.totalScore - comparisonModel.totalScore > 0 ? '+' : ''}${primaryModel.totalScore - comparisonModel.totalScore}; Unit Economics ${primaryModel.subScores.unitEconomics - comparisonModel.subScores.unitEconomics > 0 ? '+' : ''}${primaryModel.subScores.unitEconomics - comparisonModel.subScores.unitEconomics}; Supply Chain Moat ${primaryModel.subScores.supplyChainMoat - comparisonModel.subScores.supplyChainMoat > 0 ? '+' : ''}${primaryModel.subScores.supplyChainMoat - comparisonModel.subScores.supplyChainMoat}; Software Leverage ${primaryModel.subScores.softwareLeverage - comparisonModel.subScores.softwareLeverage > 0 ? '+' : ''}${primaryModel.subScores.softwareLeverage - comparisonModel.subScores.softwareLeverage}; Demand Velocity ${primaryModel.subScores.demandVelocity - comparisonModel.subScores.demandVelocity > 0 ? '+' : ''}${primaryModel.subScores.demandVelocity - comparisonModel.subScores.demandVelocity}.`;
+      }
+      const metadataMemo = activeCompany
+        ? `\nInvestors: ${(activeCompany.keyInvestors || []).join(', ') || 'Not specified'}\nVerified: ${activeCompany.lastVerified || 'Not specified'}\nSource: ${activeCompany.sourceUrl || 'Not specified'}`
+        : '';
+      const formulaMemo = primaryModel
+        ? `\nScoring formula:\nUnit Economics: ${primaryModel.breakdown.unitEconomics}\nSupply Chain Moat: ${primaryModel.breakdown.supplyChainMoat}\nSoftware Leverage: ${primaryModel.breakdown.softwareLeverage}\nDemand Velocity: ${primaryModel.breakdown.demandVelocity}`
+        : '';
+      memoText = `${companyName} — ${total}/100 VC Thesis Fit\nArchetype: ${archetype}\nUnit Economics: ${scores.unitEconomics}/25\nSupply Chain Moat: ${scores.supplyChainMoat}/25\nSoftware Leverage: ${scores.softwareLeverage}/25\nDemand Velocity: ${scores.demandVelocity}/25\nKey diligence risks: ${riskSummary}${metadataMemo}${formulaMemo}${comparisonMemo}`;
       underwriterMemo.innerHTML = `<strong>${companyName} — ${total}/100</strong><br>${archetype}<br><br>${memoText.split('\n').slice(2).join('<br>')}`;
 
       if (radarChart) radarChart.destroy();
+      const datasets = [{
+        label: companyName,
+        data: [scores.unitEconomics, scores.supplyChainMoat, scores.softwareLeverage, scores.demandVelocity],
+        borderColor: '#10b981',
+        backgroundColor: 'rgba(16, 185, 129, 0.22)',
+        pointBackgroundColor: '#10b981',
+        borderWidth: 2
+      }];
+      if (comparisonCompany) {
+        const comparisonScores = calculateCompanyScore(comparisonCompany).subScores;
+        datasets.push({
+          label: comparisonCompany.name,
+          data: [comparisonScores.unitEconomics, comparisonScores.supplyChainMoat, comparisonScores.softwareLeverage, comparisonScores.demandVelocity],
+          borderColor: '#f59e0b',
+          backgroundColor: 'rgba(245, 158, 11, 0.18)',
+          pointBackgroundColor: '#f59e0b',
+          borderWidth: 2,
+          borderDash: [5, 5]
+        });
+      }
       radarChart = new Chart(document.getElementById('underwriterRadarChart'), {
         type: 'radar',
         data: {
           labels: ['Unit Economics', 'Supply Chain Moat', 'Software Leverage', 'Demand Velocity'],
-          datasets: [{
-            label: companyName,
-            data: [
-              scores.unitEconomics,
-              scores.supplyChainMoat,
-              scores.softwareLeverage,
-              scores.demandVelocity
-            ],
-            borderColor: color,
-            backgroundColor: `${color}33`,
-            pointBackgroundColor: color,
-            borderWidth: 2
-          }]
+          datasets
         },
         options: {
           responsive: true,
@@ -1566,9 +1707,31 @@
               pointLabels: { color: '#edf4ff', font: { size: 11 } }
             }
           },
-          plugins: { legend: { display: false } }
+          plugins: { legend: { display: Boolean(comparisonCompany) } }
         }
       });
+
+      renderComparisonDeltas(primaryModel, comparisonModel);
+    }
+
+    function renderComparisonDeltas(primaryModel, comparisonModel) {
+      if (!primaryModel || !comparisonModel) {
+        deltaStrip.innerHTML = '';
+        return;
+      }
+      const rows = [
+        ['Total Score', primaryModel.totalScore, comparisonModel.totalScore],
+        ['Unit Economics', primaryModel.subScores.unitEconomics, comparisonModel.subScores.unitEconomics],
+        ['Supply Chain Moat', primaryModel.subScores.supplyChainMoat, comparisonModel.subScores.supplyChainMoat],
+        ['Software Leverage', primaryModel.subScores.softwareLeverage, comparisonModel.subScores.softwareLeverage],
+        ['Demand Velocity', primaryModel.subScores.demandVelocity, comparisonModel.subScores.demandVelocity]
+      ];
+      deltaStrip.innerHTML = rows.map(([label, primary, comparison]) => {
+        const delta = primary - comparison;
+        const tone = delta > 0 ? 'positive' : delta < 0 ? 'negative' : 'neutral';
+        const sign = delta > 0 ? '+' : '';
+        return `<div class="delta-pill ${tone}">${label}<strong>${sign}${delta} pts</strong></div>`;
+      }).join('');
     }
 
     function inferUnknownScores() {
@@ -1608,13 +1771,14 @@
       renderUnderwriter();
     }
 
-    function loadCompanyUnderwriter(company) {
+    function loadCompanyUnderwriter(company, updateUrl = true) {
       activeCompany = company;
       startupSearchInput.value = company.name;
       startupPitchInput.value = '';
       startupAutocomplete.innerHTML = '';
       setUnderwriterScores(calculateCompanyScore(company).subScores);
       renderUnderwriter();
+      if (updateUrl) updateCompanyUrl();
     }
 
     function renderAutocomplete() {
@@ -1638,8 +1802,11 @@
 
     startupSearchInput.addEventListener('input', () => {
       activeCompany = null;
+      comparisonCompany = null;
+      compareCompanySelect.value = '';
       renderAutocomplete();
       inferUnknownScores();
+      updateCompanyUrl();
     });
     startupPitchInput.addEventListener('input', () => {
       activeCompany = null;
@@ -1650,6 +1817,13 @@
       if (!item) return;
       const company = companyDatabase.find(entry => entry.name === item.dataset.company);
       if (company) loadCompanyUnderwriter(company);
+    });
+    compareCompanySelect.addEventListener('change', () => {
+      comparisonCompany = compareCompanySelect.value
+        ? companyDatabase.find(company => company.name === compareCompanySelect.value)
+        : null;
+      renderUnderwriter();
+      updateCompanyUrl();
     });
     document.addEventListener('click', event => {
       if (!event.target.closest('.underwriter-input-wrap')) startupAutocomplete.innerHTML = '';
@@ -1671,6 +1845,26 @@
         fallback.remove();
       }
       button.textContent = 'Memo Copied!';
+      setTimeout(() => { button.textContent = originalText; }, 1800);
+    });
+
+    document.getElementById('copyShareableLink').addEventListener('click', async event => {
+      updateCompanyUrl();
+      const button = event.currentTarget;
+      const originalText = button.textContent;
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+      } catch (error) {
+        const fallback = document.createElement('textarea');
+        fallback.value = window.location.href;
+        fallback.style.position = 'fixed';
+        fallback.style.opacity = '0';
+        document.body.appendChild(fallback);
+        fallback.select();
+        document.execCommand('copy');
+        fallback.remove();
+      }
+      button.textContent = 'Link Copied!';
       setTimeout(() => { button.textContent = originalText; }, 1800);
     });
 
