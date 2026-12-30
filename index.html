@@ -1578,6 +1578,7 @@
       const demandVelocityBase = tractionStagePoints[company.tractionStage];
       const unitEconomics = Math.min(25, unitEconomicsBase + (company.isDualUse ? 1 : 0));
       const supplyChainMoat = Math.min(25, supplyChainMoatBase + (company.hasCertifiedMoat ? 4 : 0));
+      const softwareLeverage = softwareDepthPoints[company.softwareDepth];
       const demandVelocity = Math.min(25, demandVelocityBase + (company.isDualUse ? 2 : 0));
       const subScores = { unitEconomics, supplyChainMoat, softwareLeverage, demandVelocity };
       const totalScore = Object.values(subScores).reduce((sum, score) => sum + score, 0);
