@@ -855,6 +855,122 @@
       .underwriter-actions .evaluator-button { flex: 1 1 180px; }
       .delta-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+    @media print {
+      @page {
+        size: US Letter portrait;
+        margin: 0.35in;
+      }
+      * {
+        box-shadow: none !important;
+        text-shadow: none !important;
+      }
+      html, body {
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        background: #ffffff !important;
+        color: #111827 !important;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      body > *:not(.shell),
+      .shell > *:not(main),
+      main > section:not(#underwriter),
+      #underwriter .underwriter-controls,
+      #underwriter .underwriter-controls-row,
+      #underwriter .attribute-tags,
+      #underwriter .scoring-formula,
+      #underwriter .underwriter-actions,
+      #underwriter .underwriter-source,
+      #underwriter .underwriter-meta,
+      #underwriter .evaluator-button,
+      #underwriter .delta-strip,
+      #underwriter .underwriter-chart canvas,
+      #underwriter .underwriter-archetype,
+      #underwriter .underwriter-label {
+        display: none !important;
+      }
+      main,
+      #underwriter,
+      .underwriter-layout,
+      .underwriter-output {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+      }
+      #underwriter::before {
+        content: "HARD TECH RESEARCH LAB • VC DILIGENCE TEAR-SHEET • BY ANDY XU (UNTAPPED CAPITAL RESEARCH)";
+        display: block;
+        margin: 0 0 10px;
+        padding-bottom: 8px;
+        border-bottom: 2px solid #111827;
+        color: #111827;
+        font: 700 9pt/1.2 Arial, sans-serif;
+        letter-spacing: .06em;
+      }
+      #underwriter .underwriter-score,
+      #underwriter .underwriter-memo,
+      #underwriter .underwriter-meta,
+      #underwriter .underwriter-archetype,
+      #underwriter .underwriter-label {
+        color: #111827 !important;
+      }
+      #underwriter .underwriter-score {
+        display: block !important;
+        margin: 0 0 4px;
+        font-size: 28pt;
+        line-height: 1;
+      }
+      #underwriter .underwriter-memo {
+        display: block !important;
+        margin: 8px 0 0;
+        padding: 8px 10px;
+        border: 1px solid #d1d5db !important;
+        color: #111827 !important;
+        background: #ffffff !important;
+        font-size: 8pt;
+        line-height: 1.35;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      #underwriter .underwriter-archetype {
+        display: block !important;
+        margin: 0 0 10px;
+        font-size: 10pt;
+      }
+      #underwriter .underwriter-meta {
+        display: flex !important;
+        margin: 0 0 8px;
+      }
+      #underwriter .underwriter-meta .attribute-tag {
+        color: #111827 !important;
+        border-color: #d1d5db !important;
+      }
+      #underwriter .underwriter-chart {
+        display: block !important;
+        width: 100% !important;
+        height: 3.15in !important;
+        margin: 8px 0 0;
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      #underwriter .underwriter-chart canvas {
+        display: block !important;
+        width: 100% !important;
+        height: 100% !important;
+      }
+      #underwriter .underwriter-output {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+    }
   </style>
 </head>
 <body>
@@ -943,6 +1059,7 @@
               <div class="underwriter-actions">
                 <button class="evaluator-button primary" id="copyDiligenceMemo" type="button">Copy Diligence Memo</button>
                 <button class="evaluator-button" id="copyShareableLink" type="button">Copy Shareable Link</button>
+                <button class="evaluator-button" id="exportPdfMemoBtn" type="button">Export PDF Memo</button>
               </div>
             </div>
             <div class="underwriter-meta" id="underwriterMeta"></div>
@@ -2002,6 +2119,13 @@
       }
       button.textContent = 'Memo Copied!';
       setTimeout(() => { button.textContent = originalText; }, 1800);
+    });
+
+    document.getElementById('exportPdfMemoBtn').addEventListener('click', () => {
+      window.print();
+    });
+    window.addEventListener('beforeprint', () => {
+      if (radarChart) radarChart.resize();
     });
 
     document.getElementById('copyShareableLink').addEventListener('click', async event => {
