@@ -1572,7 +1572,7 @@
                 label: item => {
                   const company = item.raw.company;
                   const score = calculateCompanyScore(company).totalScore;
-                  return `${item.raw.trueX}, ${item.raw.trueY} • ${score}/100 • ${company.businessModel} — Click to Underwrite`;
+                  return `${company.name} (${score}/100) • Moat+Econ: ${item.raw.trueY}/50, Software+Demand: ${item.raw.trueX}/50 — Click to Underwrite`;
                 }
               }
             }
@@ -1581,14 +1581,14 @@
             x: {
               min: 15,
               max: 50,
-              title: { display: true, text: 'Software & Commercial Velocity →', color: '#91a2bd' },
+              title: { display: true, text: 'Software Leverage + Demand Velocity →', color: '#91a2bd' },
               grid: { color: 'rgba(148, 163, 184, .12)' },
               ticks: { color: '#91a2bd' }
             },
             y: {
               min: 15,
               max: 50,
-              title: { display: true, text: 'Physical Moat & Unit Economics →', color: '#91a2bd' },
+              title: { display: true, text: 'Supply Chain Moat + Unit Economics →', color: '#91a2bd' },
               grid: { color: 'rgba(148, 163, 184, .12)' },
               ticks: { color: '#91a2bd' }
             }
