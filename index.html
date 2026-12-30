@@ -415,6 +415,18 @@
     .delta-pill.negative strong { color: #fb7185; }
     .delta-pill.neutral strong { color: var(--muted); }
     .underwriter-chart { height: 300px; }
+    .landscape-chart-wrap {
+      max-width: 100%;
+      max-height: 440px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      background: rgba(13, 20, 36, .72);
+      padding: 12px;
+    }
+    .landscape-chart-wrap canvas { min-width: 620px; }
     .underwriter-memo {
       margin: 16px 0 0;
       padding: 14px;
@@ -946,6 +958,18 @@
         </div>
       </section>
 
+      <section id="landscape-matrix">
+        <div class="section-head">
+          <div><div class="eyebrow">Deterministic company landscape</div><h2>100-Company Hard Tech Landscape Matrix</h2></div>
+          <p>Every dot represents a company scored by our deterministic attribute rubric. Click any dot to load its full diligence memo in the Startup Underwriter above.</p>
+        </div>
+        <div class="panel">
+          <div class="landscape-chart-wrap">
+            <canvas id="quadrantScatterCanvas" height="360" aria-label="Hard tech company landscape scatter matrix"></canvas>
+          </div>
+        </div>
+      </section>
+
       <section id="company-explorer">
         <div class="section-head">
           <div><div class="eyebrow">2026 company & deal explorer</div><h2>Track the companies shaping the boom.</h2></div>
@@ -1352,6 +1376,7 @@
     let activeCompany = null;
     let showAllCompanies = false;
     let radarChart = null;
+    let landscapeQuadrantChart = null;
 
     const filterPills = document.getElementById('filterPills');
     const companySearch = document.getElementById('companySearch');
@@ -1455,6 +1480,118 @@
       renderCompanies();
       populateComparisonSelect();
       applyDeepLink();
+      renderLandscapeMatrix();
+    }
+
+    const quadrantPlugin = {
+      id: 'quadrantGuide',
+      afterDraw(chart) {
+        const xScale = chart.scales.x;
+        const yScale = chart.scales.y;
+        if (!xScale || !yScale) return;
+
+        const xCenter = xScale.getPixelForValue(25);
+        const yCenter = yScale.getPixelForValue(25);
+        const context = chart.ctx;
+        context.save();
+        context.strokeStyle = 'rgba(148, 163, 184, .28)';
+        context.lineWidth = 1;
+        context.setLineDash([5, 5]);
+        context.beginPath();
+        context.moveTo(xCenter, yScale.top);
+        context.lineTo(xCenter, yScale.bottom);
+        context.moveTo(xScale.left, yCenter);
+        context.lineTo(xScale.right, yCenter);
+        context.stroke();
+
+        context.setLineDash([]);
+        context.fillStyle = 'rgba(148, 163, 184, .72)';
+        context.font = '700 11px Inter, system-ui, sans-serif';
+        context.textAlign = 'right';
+        context.fillText('Category Leaders & Hybrid Compounders', xScale.right - 8, yScale.top + 16);
+        context.restore();
+      }
+    };
+
+    function renderLandscapeMatrix() {
+      if (landscapeQuadrantChart) {
+        landscapeQuadrantChart.destroy();
+      }
+
+      const pillarStyles = {
+        'Non-Pure-Play Manufacturing': '#10b981',
+        'Autonomy': '#06b6d4',
+        'Defense & Aerospace': '#f59e0b',
+        'Defense Software': '#8b5cf6'
+      };
+      const datasets = Object.entries(pillarStyles).map(([pillar, color]) => ({
+        label: pillar,
+        data: companyDatabase
+          .filter(company => company.pillar === pillar)
+          .map(company => {
+            const scores = calculateCompanyScore(company);
+            return {
+              x: scores.subScores.softwareLeverage + scores.subScores.demandVelocity,
+              y: scores.subScores.supplyChainMoat + scores.subScores.unitEconomics,
+              company
+            };
+          }),
+        backgroundColor: color,
+        borderColor: color,
+        pointRadius: 5,
+        pointHoverRadius: 8,
+        pointHoverBorderWidth: 2
+      }));
+
+      landscapeQuadrantChart = new Chart(document.getElementById('quadrantScatterCanvas'), {
+        type: 'scatter',
+        data: { datasets },
+        plugins: [quadrantPlugin],
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: 'nearest', intersect: true },
+          plugins: {
+            legend: {
+              display: true,
+              labels: { color: '#91a2bd', usePointStyle: true }
+            },
+            tooltip: {
+              callbacks: {
+                title: items => items.length ? items[0].raw.company.name : '',
+                label: item => {
+                  const company = item.raw.company;
+                  const score = calculateCompanyScore(company).totalScore;
+                  return `${score}/100 • ${company.businessModel} — Click to Underwrite`;
+                }
+              }
+            }
+          },
+          scales: {
+            x: {
+              min: 0,
+              max: 50,
+              title: { display: true, text: 'Software & Commercial Velocity →', color: '#91a2bd' },
+              grid: { color: 'rgba(148, 163, 184, .12)' },
+              ticks: { color: '#91a2bd' }
+            },
+            y: {
+              min: 0,
+              max: 50,
+              title: { display: true, text: 'Physical Moat & Unit Economics →', color: '#91a2bd' },
+              grid: { color: 'rgba(148, 163, 184, .12)' },
+              ticks: { color: '#91a2bd' }
+            }
+          },
+          onClick(event, elements) {
+            if (!elements.length) return;
+            const element = elements[0];
+            const company = landscapeQuadrantChart.data.datasets[element.datasetIndex].data[element.index].company;
+            loadCompanyUnderwriter(company);
+            document.getElementById('underwriter').scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        }
+      });
     }
 
     function populateComparisonSelect() {
